@@ -433,7 +433,25 @@ footer{background:#111820;color:#c3cad2;padding:30px 0}.foot{display:flex;justif
 .liveline{display:flex;align-items:center;gap:6px;margin-top:8px;padding-top:7px;border-top:1px solid var(--line);font-size:10px;color:var(--muted)}
 .liveline .livedot{width:7px;height:7px}
 @media(max-width:760px){.mast{flex-wrap:wrap}.headjoin{width:100%}}
-dialog#reader{border:0;padding:0;width:min(760px,94vw);max-height:92vh;background:var(--paper);color:var(--ink);box-shadow:0 24px 70px rgba(10,16,24,.35)}dialog#reader::backdrop{background:rgba(10,15,22,.62)}.reader{padding:26px clamp(18px,4vw,42px) 38px;max-height:92vh;overflow:auto}.reader img{width:100%;height:auto;display:block}.reader h2{font:700 clamp(26px,4.4vw,38px)/1.12 var(--serif);letter-spacing:-.02em;margin:12px 0}.reader p{font-size:15px;line-height:1.78;color:#2c343d}.reader .meta{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 14px}.closeBtn{position:sticky;top:0;float:right;z-index:2;background:var(--ink);color:#fff;border:0;padding:10px 15px;font:700 10px var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+main[hidden],footer[hidden],#articleView[hidden]{display:none}
+#articleView{padding:6px 0 52px}
+.backBtn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;border:0;padding:11px 18px;font:700 11px var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;margin-bottom:24px}
+.backBtn:hover{background:var(--blue)}
+.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:40px;align-items:start}
+.article-main>img{width:100%;height:auto;display:block}
+.article-main h1{font:700 clamp(28px,4.6vw,44px)/1.1 var(--serif);letter-spacing:-.02em;margin:12px 0}
+.article-main p{font-size:16.5px;line-height:1.8;color:#2c343d;max-width:68ch}
+.article-main .meta{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 16px}
+.article-main .article-note{font-size:.9rem;color:var(--muted)}
+.related{border-top:3px solid var(--ink);padding-top:14px}
+.related h2{font:700 21px var(--serif);margin:0 0 4px}
+.related .relsub{font-size:12px;line-height:1.5;color:var(--muted);margin:0 0 6px}
+.rel{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.rel img{width:96px;height:74px;object-fit:cover;display:block}
+.rel h4{font:700 15px/1.3 var(--serif);margin:2px 0 4px}
+.rel .meta{display:flex;gap:8px;flex-wrap:wrap}
+.rel:hover h4{color:var(--blue)}
+@media(max-width:850px){.article-layout{grid-template-columns:1fr}}
 :focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 @media(max-width:850px){.hero-grid,.lower{grid-template-columns:1fr}.hero{min-height:430px}.cards{grid-template-columns:repeat(2,1fr)}.undergrid{grid-template-columns:1fr}.newsletter{grid-template-columns:1fr}}
 @media(max-width:560px){.wrap{width:calc(100% - 30px)}.mast{padding:20px 0}.brand{font-size:44px}nav .wrap{display:block}.links{gap:21px}.links a{padding:14px 0}.search{width:100%;margin:0 0 8px}.hero{min-height:455px}.hero h1{font-size:37px}.cards{grid-template-columns:1fr}.card img{height:220px}.feed{grid-template-columns:1fr 100px;gap:12px}.feed img{width:100px;height:94px}.feed h3{font-size:18px}.newsletter{padding:23px 18px}.foot{align-items:flex-start;flex-direction:column}.top span:last-child{display:none}}
@@ -513,10 +531,17 @@ dialog#reader{border:0;padding:0;width:min(760px,94vw);max-height:92vh;backgroun
 
 <footer><div class="wrap"><div class="foot"><div><div class="footbrand">THE DAILY <span>SPARK</span></div><div class="tag">A sharper view of a changing world</div></div><div class="footlinks"><a href="#world">World</a><a href="#latest">Politics</a><a href="#tech">Technology</a><a href="#business">Business</a><a href="#sport">Sport</a><a href="#culture">Culture</a><a href="#opinion">Opinion</a></div></div><div class="footmeta">Newsroom: Los Angeles, California, United States · Friday, 27 November 2026 · Snapshot edition collected 9:16 AM PT</div><div class="copy">© 2026 The Daily Spark. Headline snapshot collected 27 Nov 2026, 9:16 AM PT (America/Los_Angeles) from DAWN live updates, Reuters, Nikkei, The Manila Times, AFP, Associated Press reporting via Manila Times, NDTV’s 27 Nov roundup, and Financial Times / TechRadar / Engadget reporting via Techmeme (26 Nov 2026), plus DAWN, The Business Standard (TBS News), Moneycontrol / Saudi Press Agency, Reuters via Arab News / Indian Express, New Straits Times and Jagran Josh (25–27 Nov 2026), and Al Jazeera / AFP, Times Now, Reuters and IANS (26–27 Nov 2026), and NBC News via Yeni Safak, Moneycontrol / The Economic Times, TechXplore and The Express Tribune (25–26 Nov 2026), and Associated Press via United News of Bangladesh, Firstpost, Sportstar / Press Trust of India, Cricbuzz and Gulf News (25–26 Nov 2026), and Gulf News / Moneycontrol, Palm Beach Post, Associated Press, Reuters, Gulf News / Saudi Press Agency, Al Jazeera and Outlook Business (26 Nov 2026), and The Standard, One Turn, The Week / PTI, Lokmat Times and CNN (25–27 Nov 2026), and Reuters, The Straits Times / Gulf News, Al Jazeera, CNN, TechCrunch, The Verge, Daily Mirror, The Business Standard and Barchart (25–27 Nov 2026), and Reuters, Anadolu Agency, Arab News, NDTV, The Business Standard, AP, News18, Fox Sports and BBC Sport (23–27 Nov 2026), and Saudi Gazette / Arab News, Al Jazeera via Dawn, Dunya News, Bloomberg via Reuters, CNBC and DJ Mag (23–27 Nov 2026), and The Times of Israel, Associated Press and CNN / USA Today (24–27 Nov 2026). Summaries are written from those headlines and reports; open a story for its source. Photos on this page are editorial illustrations created for this edition, not agency photographs of the events described.</div></div></footer>
 
-<dialog id="reader"><div class="reader">
-<button class="closeBtn" id="closeReader">Close ✕</button>
-<div id="readerContent"></div>
-</div></dialog>
+<section id="articleView" class="wrap" hidden aria-label="Story">
+<button class="backBtn" id="backToNews" type="button">← Back to all news</button>
+<div class="article-layout">
+<article class="article-main" id="articleContent"></article>
+<aside class="related" aria-label="Related stories">
+<h2>Related stories</h2>
+<p class="relsub">More coverage from this edition — the same section first, then the stories readers keep coming back to, however old.</p>
+<div id="relatedList"></div>
+</aside>
+</div>
+</section>
 
 <script>
 var ARTICLES=[
@@ -1056,21 +1081,68 @@ function attachBookmarks(){
     b.onclick=function(e){ e.stopPropagation(); b.classList.toggle('saved'); b.textContent=b.classList.contains('saved')?'★ Saved':'☆ Save for later'; };
   });
 }
-var dialog=document.getElementById('reader');
+// In-page article view: clicking any story swaps the front page for the
+// full story right here, in the same page and the same browser window —
+// no popup, no dialog element, no new tab or window. The "Back to all
+// news" button returns to the front page where the reader left it.
+var articleView=document.getElementById('articleView');
+var frontMain=document.querySelector('main');
+var pageFooter=document.querySelector('footer');
+var articleContent=document.getElementById('articleContent');
+var relatedList=document.getElementById('relatedList');
+var frontScrollY=0;
+function srcNameOf(a){ return (a.source||'').split('—')[0].trim(); }
+function storyDateText(a){
+  var m=/(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (202\d)/.exec(a.source||'');
+  return m?(m[1]+' '+m[2]+' '+m[3]):'27 Nov 2026';
+}
+// Suggestions for the story being read, in priority order: the freshest
+// stories from the same section first, then this edition's important
+// stories — the Most Read list (older stories included on purpose) and
+// the front page's lead stories — then the freshest stories overall.
+// ARTICLES is sorted newest-first, so each pass walks freshest to oldest.
+function pickRelated(idx){
+  var cur=ARTICLES[idx], picks=[], used={};
+  used[idx]=true;
+  function push(j){ if(j>=0 && j<ARTICLES.length && !used[j]){ used[j]=true; picks.push(j); } }
+  for(var j=0;j<ARTICLES.length && picks.length<3;j++){ if(ARTICLES[j].cat===cur.cat) push(j); }
+  document.querySelectorAll('.mostread li[data-open]').forEach(function(li){ push(parseInt(li.getAttribute('data-open'),10)); });
+  for(var k=0;k<5;k++) push(k);
+  for(var m=0;m<ARTICLES.length && picks.length<6;m++) push(m);
+  return picks.slice(0,6);
+}
 function openArticle(i){
   var a=ARTICLES[i]; if(!a) return;
-  document.getElementById('readerContent').innerHTML='<img src="'+esc(a.img)+'" alt="'+esc(a.alt)+'" width="1920" height="1280"><div class="eyebrow" style="margin-top:16px">'+esc(a.kicker)+'</div><h2>'+esc(a.title)+'</h2><div class="meta"><span>'+esc(a.source)+'</span><span>'+esc(a.mins)+'</span><span><time datetime="2026-11-27">27 Nov 2026</time> edition</span></div>'+a.body.map(function(p){return '<p>'+esc(p)+'</p>'}).join('')+'<p style="font-size:.9rem;color:var(--muted)">Photo: editorial illustration for this edition. Summary written from the cited source’s reporting in the 27 Nov 2026 snapshot.</p>';
-  if(typeof dialog.showModal==='function') dialog.showModal(); else dialog.setAttribute('open','');
+  if(articleView.hidden) frontScrollY=window.scrollY||window.pageYOffset||0;
+  articleContent.innerHTML='<img src="'+esc(a.img)+'" alt="'+esc(a.alt)+'" width="1920" height="1280"><div class="eyebrow" style="margin-top:16px">'+esc(a.kicker)+'</div><h1>'+esc(a.title)+'</h1><div class="meta"><span>'+esc(a.source)+'</span><span>'+esc(a.mins)+'</span><span>'+esc(storyDateText(a))+' edition</span></div>'+a.body.map(function(p){return '<p>'+esc(p)+'</p>';}).join('')+'<p class="article-note">Photo: editorial illustration for this edition. Summary written from the cited source’s reporting in the 27 Nov 2026 snapshot.</p>';
+  relatedList.innerHTML=pickRelated(i).map(function(j){
+    var r=ARTICLES[j];
+    return '<article class="rel" data-open="'+j+'" tabindex="0" role="button"><img src="'+esc(r.img)+'" alt="'+esc(r.alt)+'" loading="lazy" decoding="async"><div><div class="eyebrow">'+esc(r.kicker)+'</div><h4>'+esc(r.title)+'</h4><div class="meta"><span>'+esc(srcNameOf(r))+'</span><span>'+esc(r.mins)+'</span></div></div></article>';
+  }).join('');
+  frontMain.hidden=true;
+  pageFooter.hidden=true;
+  articleView.hidden=false;
+  attachOpen();
   window.scrollTo(0,0);
 }
+function closeArticleView(){
+  if(articleView.hidden) return;
+  articleView.hidden=true;
+  frontMain.hidden=false;
+  pageFooter.hidden=false;
+  window.scrollTo(0,frontScrollY);
+}
+document.getElementById('backToNews').onclick=closeArticleView;
+document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeArticleView(); });
+document.querySelectorAll('nav a, a.brand').forEach(function(link){
+  link.addEventListener('click',function(){ closeArticleView(); });
+});
 function attachOpen(){
   document.querySelectorAll('[data-open]').forEach(function(el){
     el.onclick=function(){ openArticle(parseInt(el.getAttribute('data-open'),10)); };
     el.onkeydown=function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); openArticle(parseInt(el.getAttribute('data-open'),10)); } };
   });
 }
-document.getElementById('closeReader').onclick=function(){ dialog.close(); };
-dialog.addEventListener('click',function(e){ if(e.target===dialog) dialog.close(); });
 
 document.getElementById('filters').addEventListener('click',function(e){
   if(e.target.tagName!=='BUTTON') return;
@@ -1079,11 +1151,31 @@ document.getElementById('filters').addEventListener('click',function(e){
 });
 document.getElementById('searchForm').addEventListener('submit',function(e){
   e.preventDefault(); currentSearch=document.getElementById('searchInput').value.trim().toLowerCase(); render();
+  closeArticleView();
   document.getElementById('latest').scrollIntoView({behavior:'smooth'});
 });
 document.getElementById('searchInput').addEventListener('input',function(e){ currentSearch=e.target.value.trim().toLowerCase(); render(); });
 
 render();
+
+// First-load reliability: this script sits at the end of the body, so the
+// render above normally fills the page on the very first load. As a safety
+// net, once the whole page has finished loading, check the two things
+// readers reported missing on a first visit — the Latest Dispatches cards
+// and the Most Read thumbnails — and fill in anything that is not there,
+// so nobody has to reload the page to see them.
+window.addEventListener('load',function(){
+  if(!cardsEl.children.length) render();
+  document.querySelectorAll('.mostread li[data-open]').forEach(function(li){
+    if(li.querySelector('img')) return;
+    var a=ARTICLES[parseInt(li.getAttribute('data-open'),10)];
+    if(!a||!a.img) return;
+    var img=document.createElement('img');
+    img.src=a.img; img.alt=a.alt||''; img.loading='lazy'; img.decoding='async';
+    var num=li.querySelector('b');
+    if(num&&num.nextSibling) li.insertBefore(img,num.nextSibling); else li.appendChild(img);
+  });
+});
 </script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
