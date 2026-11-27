@@ -376,7 +376,7 @@
 section[id],aside[id],article[id]{scroll-margin-top:72px}
 .top{height:34px;border-bottom:1px solid var(--line);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;justify-content:space-between;gap:14px}
 .mast{padding:25px 0 20px;border-bottom:3px solid var(--ink);display:flex;justify-content:space-between;align-items:center;gap:18px}.brand{font:800 clamp(36px,5vw,58px)/.95 var(--serif);letter-spacing:-.055em}.brand span{color:var(--blue)}.tag{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:10px}.edition{text-align:right;font-size:10px;line-height:1.8;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}.btn{display:inline-block;background:var(--ink);color:white;padding:12px 17px;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-left:15px}
-nav{position:sticky;top:0;z-index:9;background:#f5f4f0ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px}.links{display:flex;gap:clamp(14px,2.6vw,30px);overflow:auto;white-space:nowrap}.links a{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:19px 0}.links a:hover{color:var(--blue)}input{font:12px var(--sans)}.search{width:150px;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:8px;outline:0}form{margin:0}
+nav{position:sticky;top:0;z-index:9;background:#f5f4f0ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px}.links{display:flex;gap:clamp(14px,2.6vw,30px);overflow:auto;white-space:nowrap}.links a{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:19px 0}.links a:hover{color:var(--blue)}.links a.joinlink{color:var(--blue)}.links a.joinlink:hover{color:var(--ink)}input{font:12px var(--sans)}.search{width:150px;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:8px;outline:0}form{margin:0}
 .breaking{background:var(--ink);color:#fff;padding:26px 0;border-top:5px solid #a1121c;border-bottom:1px solid #0a0e13;box-shadow:0 12px 30px rgba(21,26,32,.25)}.breaking .wrap{display:flex;align-items:center;gap:28px}.breaking b{display:inline-flex;align-items:center;gap:12px;background:#b01218;color:#fff;text-transform:uppercase;flex:none;font:800 clamp(18px,2.4vw,26px)/1 var(--sans);letter-spacing:.16em;padding:14px 22px 14px 18px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25),0 4px 14px rgba(176,18,24,.45)}.breaking b::before{content:"";width:11px;height:11px;border-radius:50%;background:#fff;flex:none;animation:pulse 1.6s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.2}}
 .ticker-track{overflow:hidden;flex:1;min-width:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 30px,#000 calc(100% - 30px),transparent);mask-image:linear-gradient(90deg,transparent,#000 30px,#000 calc(100% - 30px),transparent)}.ticker-inner{display:flex;gap:26px;white-space:nowrap;width:max-content;animation:tick 55s linear infinite;font-size:clamp(23px,2.8vw,33px);font-weight:700;letter-spacing:.01em;line-height:1.3}.ticker-inner span{flex:none}.ticker-inner span:nth-child(even){color:#e79ea3;font-weight:400}.ticker-track:hover .ticker-inner{animation-play-state:paused}@keyframes tick{to{transform:translateX(-50%)}}
 @media(max-width:560px){.breaking{padding:18px 0}.breaking .wrap{gap:15px}.breaking b{padding:11px 14px 11px 12px;letter-spacing:.12em;gap:9px}.ticker-inner{font-size:24px;line-height:1.3}}
@@ -393,7 +393,7 @@ main{padding:32px 0 65px}.eyebrow{font-size:10px;font-weight:700;letter-spacing:
 .perspective{background:#e9edf4;padding:25px;border-top:4px solid var(--blue);align-self:start}.perspective h2{font:700 29px/1.1 var(--serif);margin:10px 0}.perspective p{font-size:13px;line-height:1.7;color:#4d5865}.quote{font:700 19px/1.4 var(--serif);border-left:2px solid var(--blue);padding-left:15px;margin:22px 0}.op{border-top:1px solid #c6d0df;margin-top:20px;padding-top:18px}.op h3{font:700 19px/1.3 var(--serif);margin:0 0 8px}.op p{margin:0}.byline{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:10px}
 .newsletter{margin-top:35px;background:#172231;color:white;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}.newsletter h2{font:700 30px var(--serif);margin:8px 0}.newsletter p{font-size:12px;line-height:1.7;color:#c4cbd4}.cta{display:flex;gap:10px;flex-wrap:wrap}.nbtn{display:inline-block;background:#b9ccff;color:#14213b;padding:13px 18px;font-weight:700;font-size:10px;letter-spacing:.1em;text-transform:uppercase}.nbtn.ghost{background:transparent;border:1px solid #657181;color:#fff}
 footer{background:#111820;color:#c3cad2;padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.footbrand{font:700 27px var(--serif);color:white}.footbrand span{color:#7ea2f0}footer .tag{color:#85909c}.footlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:10px;text-transform:uppercase;letter-spacing:.08em}.footlinks a:hover{color:#fff}.footmeta{font-size:10px;color:#85909c;margin-top:22px;letter-spacing:.08em;text-transform:uppercase;line-height:1.9}.copy{font-size:10px;color:#85909c;margin-top:10px;line-height:1.7}
-.account{display:grid;grid-template-columns:1.35fr .65fr;gap:34px;padding:6px 0 28px;margin-bottom:26px;border-bottom:1px solid #26313d}.account h2{font:700 28px var(--serif);color:#fff;margin:6px 0 8px}.account .eyebrow{color:#7ea2f0}.account p.lede{font-size:12.5px;line-height:1.7;color:#aeb8c2;margin:0 0 18px;max-width:520px}
+.account{display:grid;grid-template-columns:1.35fr .65fr;gap:34px;background:#111820;color:#c3cad2;padding:30px clamp(20px,3.5vw,38px);margin:34px 0 4px}.account h2{font:700 28px var(--serif);color:#fff;margin:6px 0 8px}.account .eyebrow{color:#7ea2f0}.account p.lede{font-size:12.5px;line-height:1.7;color:#aeb8c2;margin:0 0 18px;max-width:520px}
 .gbtn{display:inline-flex;align-items:center;gap:11px;background:#fff;color:#1f2733;border:0;padding:12px 20px;font:600 13px var(--sans);cursor:pointer;border-radius:2px}.gbtn:hover{background:#e8edf5}.gbtn svg{flex:none}
 .authdivider{display:flex;align-items:center;gap:12px;margin:18px 0 14px;color:#85909c;font-size:10px;letter-spacing:.12em;text-transform:uppercase}.authdivider:before,.authdivider:after{content:"";flex:1;height:1px;background:#2b3743}
 .authtoggle{display:inline-flex;border:1px solid #3a4756;margin-bottom:14px}.authtoggle button{background:transparent;border:0;color:#aeb8c2;font:700 10px var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:10px 16px;cursor:pointer}.authtoggle button.active{background:var(--blue);color:#fff}
@@ -416,18 +416,30 @@ dialog#reader{border:0;padding:0;width:min(760px,94vw);max-height:92vh;backgroun
 
 <header class="wrap mast"><div><a class="brand" href="#top">THE DAILY <span>SPARK</span></a><div class="tag">A sharper view of a changing world</div></div><div style="display:flex;align-items:center"><div class="edition">Snapshot edition · Los Angeles, California<br>Friday, 27 Nov 2026 · 9:16 AM PT</div></div></header>
 
-<nav><div class="wrap"><div class="links"><a href="#top">Home</a><a href="#world">World</a><a href="#latest">Politics</a><a href="#tech">Technology</a><a href="#business">Business</a><a href="#sport">Sport</a><a href="#culture">Culture</a><a href="#opinion">Opinion</a></div><form id="searchForm"><input class="search" id="searchInput" placeholder="Search stories…" type="search" aria-label="Search headlines"></form></div></nav>
+<nav><div class="wrap"><div class="links"><a href="#top">Home</a><a href="#world">World</a><a href="#latest">Politics</a><a href="#tech">Technology</a><a href="#business">Business</a><a href="#sport">Sport</a><a href="#culture">Culture</a><a href="#opinion">Opinion</a><a href="#account" class="joinlink">Join</a></div><form id="searchForm"><input class="search" id="searchInput" placeholder="Search stories…" type="search" aria-label="Search headlines"></form></div></nav>
 
-<div class="breaking"><div class="wrap"><b>Breaking</b><div class="ticker-track"><div class="ticker-inner" id="tickerInner"><span>Israel says it is ready to strike Iran ‘at any moment’, even without US support</span><span>•</span><span>War returns to Iran with US and Israeli strikes</span><span>•</span><span>Huge ‘king tide’ waves batter California’s coast</span><span>•</span><span>Saudis down missiles targeting Riyadh anew</span><span>•</span><span>US clears SpaceX to launch up to 1M orbital data-centre satellites</span><span>•</span><span>Rescuers seek missing Indonesian miners as death toll rises</span><span>•</span>
-    <span>Israel says it is ready to strike Iran ‘at any moment’, even without US support</span><span>•</span><span>War returns to Iran with US and Israeli strikes</span><span>•</span><span>Huge ‘king tide’ waves batter California’s coast</span><span>•</span><span>Saudis down missiles targeting Riyadh anew</span><span>•</span><span>US clears SpaceX to launch up to 1M orbital data-centre satellites</span><span>•</span><span>Rescuers seek missing Indonesian miners as death toll rises</span><span>•</span></div></div></div></div>
+<div class="breaking"><div class="wrap"><b>Breaking</b><div class="ticker-track"><div class="ticker-inner" id="tickerInner"><span>Switzerland confirms first AI-agent cyberattacks; four of five breached systems</span><span>•</span><span>Poland signs $300m Palantir deal for AI battlefield software</span><span>•</span><span>Copper surges most in 10 months, topping $12,600 a ton</span><span>•</span><span>Shah Rukh Khan and Kareena Kapoor reunite after 15 years in 'Daddy Cool' song from King</span><span>•</span><span>Harvard chip produces 120 times more UV light, a step towards smaller quantum computers</span><span>•</span><span>Antonelli leads Mercedes one-two in Qatar Grand Prix opening practice</span><span>•</span><span>Trump uses Thanksgiving message to attack foes and immigrants, calls for deportation of Somalis</span><span>•</span><span>Hamas weighs response to escalating Israeli strikes in Gaza</span><span>•</span><span>Switzerland confirms first AI-agent cyberattacks; four of five breached systems</span><span>•</span><span>Poland signs $300m Palantir deal for AI battlefield software</span><span>•</span><span>Copper surges most in 10 months, topping $12,600 a ton</span><span>•</span><span>Shah Rukh Khan and Kareena Kapoor reunite after 15 years in 'Daddy Cool' song from King</span><span>•</span><span>Harvard chip produces 120 times more UV light, a step towards smaller quantum computers</span><span>•</span><span>Antonelli leads Mercedes one-two in Qatar Grand Prix opening practice</span><span>•</span><span>Trump uses Thanksgiving message to attack foes and immigrants, calls for deportation of Somalis</span><span>•</span><span>Hamas weighs response to escalating Israeli strikes in Gaza</span><span>•</span></div></div></div></div>
 
 <main class="wrap" id="top">
-<section class="hero-grid"><article class="hero" data-open="28" tabindex="0" role="button" aria-label="Open lead story"><img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&q=80" alt="Large ocean wave at sunset" fetchpriority="high"><div class="hero-copy"><div class="eyebrow">The big story · World</div><h1>Huge ‘king tide’ waves batter California’s coast</h1><p>Powerful king-tide waves pounded stretches of the California coastline, flooding low-lying areas and drawing crowds to watch the spectacle.</p><div class="meta">The Manila Times / AFP · <time datetime="2026-11-27">27 Nov 2026</time> · 4 min read</div></div></article>
+<section class="hero-grid"><article class="hero" data-open="0" tabindex="0" role="button" aria-label="Open lead story"><img src="https://images.unsplash.com/photo-1520869562399-e772f042f422?w=800&q=80" alt="Ethernet cables plugged into a network switch" fetchpriority="high"><div class="hero-copy"><div class="eyebrow">The big story · Technology</div><h1>Switzerland confirms first AI-agent cyberattacks; four of five breached systems</h1><p>Switzerland's Federal Office for Cybersecurity confirmed five cyberattacks carried out with AI agents in recent days, with systems compromised in four of them; three targeted operators of critical infrastructure, though no major outages were reported.</p><div class="meta">Reuters · <time datetime="2026-11-27">27 Nov 2026</time> · 3 min read</div></div></article>
 <aside><div class="sidehead"><h2>Top Stories</h2><span class="meta">01—04</span></div>
-<article class="mini" data-open="29" tabindex="0" role="button"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&q=80" alt="Dubai skyline at dusk"><div><div class="eyebrow">Middle East</div><h3>Saudis down missiles targeting Riyadh anew</h3><div class="meta">The Manila Times · 3 min read</div></div></article>
-<article class="mini" data-open="30" tabindex="0" role="button"><img src="https://images.unsplash.com/photo-1501466044931-62695aada8e9?w=800&q=80" alt="The US Capitol at the end of an avenue"><div><div class="eyebrow">Diplomacy</div><h3>Trump, Rutte to Russia: Don’t widen Ukraine war</h3><div class="meta">The Manila Times · 3 min read</div></div></article>
-<article class="mini" data-open="31" tabindex="0" role="button"><img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800&q=80" alt="Container ship at a port"><div><div class="eyebrow">Asia</div><h3>Japan warns China ships to leave waters near disputed islands</h3><div class="meta">The Manila Times · 3 min read</div></div></article>
-<article class="mini" data-open="32" tabindex="0" role="button"><img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=800&q=80" alt="Earth and the International Space Station"><div><div class="eyebrow">Space &amp; Technology</div><h3>US clears SpaceX to launch up to 1M orbital data-centre satellites</h3><div class="meta">NDTV roundup · 5 min read</div></div></article></aside></section>
+<article class="mini" data-open="1" tabindex="0" role="button"><img src="https://images.unsplash.com/photo-1516110833967-0b5716ca1387?w=800&q=80" alt="Robotic arms with exposed wiring and cables"><div><div class="eyebrow">Defence</div><h3>Poland signs $300m Palantir deal for AI battlefield software</h3><div class="meta">Reuters · 3 min read</div></div></article>
+<article class="mini" data-open="2" tabindex="0" role="button"><img src="https://images.unsplash.com/photo-1618044733300-9472054094ee?w=800&q=80" alt="Stock market chart printed in a financial newspaper"><div><div class="eyebrow">Markets</div><h3>Copper surges most in 10 months, topping $12,600 a ton</h3><div class="meta">Bloomberg via Moneyweb · 2 min read</div></div></article>
+<article class="mini" data-open="3" tabindex="0" role="button"><img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80" alt="Concert crowd under colourful stage lights and confetti"><div><div class="eyebrow">Film</div><h3>Shah Rukh Khan and Kareena Kapoor reunite after 15 years in 'Daddy Cool' song from King</h3><div class="meta">Bollywood Hungama · 2 min read</div></div></article>
+<article class="mini" data-open="4" tabindex="0" role="button"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&q=80" alt="Scientist working in a research laboratory"><div><div class="eyebrow">Quantum Computing</div><h3>Harvard chip produces 120 times more UV light, a step towards smaller quantum computers</h3><div class="meta">Harvard SEAS · 3 min read</div></div></article></aside></section>
+
+<section class="account" id="account" aria-label="Your account"><div><div class="eyebrow">Your account</div><h2>Join The Daily Spark</h2><p class="lede">Create a free account to keep your reading in one place. Sign in with Google in one tap — no password to remember — or use your email and a password.</p>
+<div id="signedOutBox">
+<button class="gbtn" id="googleBtn" type="button"><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C36.9 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>Continue with Google</button>
+<div class="authdivider"><span>or use email</span></div>
+<div class="authtoggle" role="group" aria-label="Create account or sign in"><button type="button" id="modeCreate" class="active">Create account</button><button type="button" id="modeSignin">Sign in</button></div>
+<form class="authform" id="authForm"><input type="email" id="authEmail" placeholder="Email address" autocomplete="email" required aria-label="Email address"><input type="password" id="authPassword" placeholder="Password (6+ characters)" autocomplete="new-password" required aria-label="Password"><button class="authsubmit" id="authSubmit" type="submit">Create account</button></form>
+<p class="authmsg" id="authMsg" role="status" aria-live="polite"></p>
+</div>
+<div id="signedInBox" class="hidden"><div class="signedin"><span class="who">Signed in as <b id="userEmail"></b></span><button class="signout" id="signOutBtn" type="button">Sign out</button></div><p class="authmsg" id="authMsgIn" role="status" aria-live="polite"></p></div>
+</div>
+<aside class="livebox" aria-label="Live activity"><div class="liverow"><span class="livedot" aria-hidden="true"></span>Live activity</div><div class="livenum" id="onlineCount" aria-live="polite">–</div><p><span id="onlineLabel">people are reading The Daily Spark right now.</span> This number updates live as readers arrive and leave.</p></aside>
+</section>
 
 <section class="section" id="latest"><div class="sectionhead"><div><div class="eyebrow">What matters now</div><h2>Latest Dispatches</h2></div><p>All 314 stories in this edition — filter by section, or search above. Tap any story to read it in full.</p></div>
 <div class="filters" id="filters">
@@ -465,18 +477,7 @@ dialog#reader{border:0;padding:0;width:min(760px,94vw);max-height:92vh;backgroun
 
 </main>
 
-<footer><div class="wrap"><section class="account" id="account" aria-label="Your account"><div><div class="eyebrow">Your account</div><h2>Join The Daily Spark</h2><p class="lede">Create a free account to keep your reading in one place. Sign in with Google in one tap — no password to remember — or use your email and a password.</p>
-<div id="signedOutBox">
-<button class="gbtn" id="googleBtn" type="button"><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C36.9 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>Continue with Google</button>
-<div class="authdivider"><span>or use email</span></div>
-<div class="authtoggle" role="group" aria-label="Create account or sign in"><button type="button" id="modeCreate" class="active">Create account</button><button type="button" id="modeSignin">Sign in</button></div>
-<form class="authform" id="authForm"><input type="email" id="authEmail" placeholder="Email address" autocomplete="email" required aria-label="Email address"><input type="password" id="authPassword" placeholder="Password (6+ characters)" autocomplete="new-password" required aria-label="Password"><button class="authsubmit" id="authSubmit" type="submit">Create account</button></form>
-<p class="authmsg" id="authMsg" role="status" aria-live="polite"></p>
-</div>
-<div id="signedInBox" class="hidden"><div class="signedin"><span class="who">Signed in as <b id="userEmail"></b></span><button class="signout" id="signOutBtn" type="button">Sign out</button></div><p class="authmsg" id="authMsgIn" role="status" aria-live="polite"></p></div>
-</div>
-<aside class="livebox" aria-label="Live activity"><div class="liverow"><span class="livedot" aria-hidden="true"></span>Live activity</div><div class="livenum" id="onlineCount" aria-live="polite">–</div><p><span id="onlineLabel">people are reading The Daily Spark right now.</span> This number updates live as readers arrive and leave.</p></aside>
-</section><div class="foot"><div><div class="footbrand">THE DAILY <span>SPARK</span></div><div class="tag">A sharper view of a changing world</div></div><div class="footlinks"><a href="#world">World</a><a href="#latest">Politics</a><a href="#tech">Technology</a><a href="#business">Business</a><a href="#sport">Sport</a><a href="#culture">Culture</a><a href="#opinion">Opinion</a></div></div><div class="footmeta">Newsroom: Los Angeles, California, United States · Friday, 27 November 2026 · Snapshot edition collected 9:16 AM PT</div><div class="copy">© 2026 The Daily Spark. Headline snapshot collected 27 Nov 2026, 9:16 AM PT (America/Los_Angeles) from DAWN live updates, Reuters, Nikkei, The Manila Times, AFP, Associated Press reporting via Manila Times, NDTV’s 27 Nov roundup, and Financial Times / TechRadar / Engadget reporting via Techmeme (26 Nov 2026), plus DAWN, The Business Standard (TBS News), Moneycontrol / Saudi Press Agency, Reuters via Arab News / Indian Express, New Straits Times and Jagran Josh (25–27 Nov 2026), and Al Jazeera / AFP, Times Now, Reuters and IANS (26–27 Nov 2026), and NBC News via Yeni Safak, Moneycontrol / The Economic Times, TechXplore and The Express Tribune (25–26 Nov 2026), and Associated Press via United News of Bangladesh, Firstpost, Sportstar / Press Trust of India, Cricbuzz and Gulf News (25–26 Nov 2026), and Gulf News / Moneycontrol, Palm Beach Post, Associated Press, Reuters, Gulf News / Saudi Press Agency, Al Jazeera and Outlook Business (26 Nov 2026), and The Standard, One Turn, The Week / PTI, Lokmat Times and CNN (25–27 Nov 2026), and Reuters, The Straits Times / Gulf News, Al Jazeera, CNN, TechCrunch, The Verge, Daily Mirror, The Business Standard and Barchart (25–27 Nov 2026), and Reuters, Anadolu Agency, Arab News, NDTV, The Business Standard, AP, News18, Fox Sports and BBC Sport (23–27 Nov 2026), and Saudi Gazette / Arab News, Al Jazeera via Dawn, Dunya News, Bloomberg via Reuters, CNBC and DJ Mag (23–27 Nov 2026), and The Times of Israel, Associated Press and CNN / USA Today (24–27 Nov 2026). Summaries are written from those headlines and reports; open a story for its source. Photos on this page are editorial illustrations created for this edition, not agency photographs of the events described.</div></div></footer>
+<footer><div class="wrap"><div class="foot"><div><div class="footbrand">THE DAILY <span>SPARK</span></div><div class="tag">A sharper view of a changing world</div></div><div class="footlinks"><a href="#world">World</a><a href="#latest">Politics</a><a href="#tech">Technology</a><a href="#business">Business</a><a href="#sport">Sport</a><a href="#culture">Culture</a><a href="#opinion">Opinion</a></div></div><div class="footmeta">Newsroom: Los Angeles, California, United States · Friday, 27 November 2026 · Snapshot edition collected 9:16 AM PT</div><div class="copy">© 2026 The Daily Spark. Headline snapshot collected 27 Nov 2026, 9:16 AM PT (America/Los_Angeles) from DAWN live updates, Reuters, Nikkei, The Manila Times, AFP, Associated Press reporting via Manila Times, NDTV’s 27 Nov roundup, and Financial Times / TechRadar / Engadget reporting via Techmeme (26 Nov 2026), plus DAWN, The Business Standard (TBS News), Moneycontrol / Saudi Press Agency, Reuters via Arab News / Indian Express, New Straits Times and Jagran Josh (25–27 Nov 2026), and Al Jazeera / AFP, Times Now, Reuters and IANS (26–27 Nov 2026), and NBC News via Yeni Safak, Moneycontrol / The Economic Times, TechXplore and The Express Tribune (25–26 Nov 2026), and Associated Press via United News of Bangladesh, Firstpost, Sportstar / Press Trust of India, Cricbuzz and Gulf News (25–26 Nov 2026), and Gulf News / Moneycontrol, Palm Beach Post, Associated Press, Reuters, Gulf News / Saudi Press Agency, Al Jazeera and Outlook Business (26 Nov 2026), and The Standard, One Turn, The Week / PTI, Lokmat Times and CNN (25–27 Nov 2026), and Reuters, The Straits Times / Gulf News, Al Jazeera, CNN, TechCrunch, The Verge, Daily Mirror, The Business Standard and Barchart (25–27 Nov 2026), and Reuters, Anadolu Agency, Arab News, NDTV, The Business Standard, AP, News18, Fox Sports and BBC Sport (23–27 Nov 2026), and Saudi Gazette / Arab News, Al Jazeera via Dawn, Dunya News, Bloomberg via Reuters, CNBC and DJ Mag (23–27 Nov 2026), and The Times of Israel, Associated Press and CNN / USA Today (24–27 Nov 2026). Summaries are written from those headlines and reports; open a story for its source. Photos on this page are editorial illustrations created for this edition, not agency photographs of the events described.</div></div></footer>
 
 <dialog id="reader"><div class="reader">
 <button class="closeBtn" id="closeReader">Close ✕</button>
@@ -911,6 +912,73 @@ ARTICLES = nineSixteenUpdates.concat(ARTICLES);
     return Date.UTC(+m[3],months[m[2]],+m[1],0,mins,0);
   }
   ARTICLES=ARTICLES.map(function(a,i){return {a:a,t:storyDate(a),i:i};}).sort(function(x,y){return (y.t-x.t)||(x.i-y.i);}).map(function(x){return x.a;});
+})();
+
+// The front page leads with the freshest stories: the hero, the Top
+// Stories rail and the breaking ticker are rendered here from ARTICLES
+// (sorted newest-first above) instead of being fixed in the page by hand,
+// so whenever a new edition adds stories they take over the top of the
+// page automatically — hero = ARTICLES[0], Top Stories = the next four,
+// ticker = the eight freshest headlines.
+(function(){
+  function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+  var months={Jan:'01',Feb:'02',Mar:'03',Apr:'04',May:'05',Jun:'06',Jul:'07',Aug:'08',Sep:'09',Oct:'10',Nov:'11',Dec:'12'};
+  function srcName(a){return (a.source||'').split('—')[0].trim();}
+  function srcDate(a){
+    var m=/(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (202\d)/.exec(a.source||'');
+    if(!m) return null;
+    return {text:m[1]+' '+m[2]+' '+m[3], iso:m[3]+'-'+months[m[2]]+'-'+('0'+m[1]).slice(-2)};
+  }
+  function topic(a){
+    var parts=(a.kicker||'').split('•');
+    return (parts.length>1?parts[1]:parts[0]).trim();
+  }
+  if(!ARTICLES.length) return;
+  // Hero — the single freshest story.
+  var lead=ARTICLES[0];
+  var hero=document.querySelector('.hero');
+  if(hero){
+    hero.setAttribute('data-open','0');
+    var himg=hero.querySelector('img');
+    if(himg){ himg.src=lead.img; himg.alt=lead.alt; }
+    var hey=hero.querySelector('.eyebrow');
+    if(hey) hey.textContent='The big story · '+((lead.kicker||'').split('•')[0].trim());
+    var hh=hero.querySelector('h1');
+    if(hh) hh.textContent=lead.title;
+    var hp=hero.querySelector('.hero-copy p');
+    if(hp) hp.textContent=lead.excerpt;
+    var hm=hero.querySelector('.meta');
+    if(hm){
+      var d=srcDate(lead);
+      hm.innerHTML=esc(srcName(lead))+(d?' · <time datetime="'+d.iso+'">'+esc(d.text)+'</time>':'')+' · '+esc(lead.mins);
+    }
+  }
+  // Top Stories — the next four freshest stories.
+  var minis=document.querySelectorAll('.hero-grid .mini');
+  for(var k=0;k<minis.length && k+1<ARTICLES.length;k++){
+    (function(el,a,idx){
+      el.setAttribute('data-open',String(idx));
+      var img=el.querySelector('img');
+      if(img){ img.src=a.img; img.alt=a.alt; }
+      var ey=el.querySelector('.eyebrow');
+      if(ey) ey.textContent=topic(a);
+      var h=el.querySelector('h3');
+      if(h) h.textContent=a.title;
+      var mt=el.querySelector('.meta');
+      if(mt) mt.textContent=srcName(a)+' · '+a.mins;
+    })(minis[k],ARTICLES[k+1],k+1);
+  }
+  // Breaking ticker — the eight freshest headlines, listed twice so the
+  // scrolling loop stays seamless.
+  var ticker=document.getElementById('tickerInner');
+  if(ticker){
+    var heads=ARTICLES.slice(0,8).map(function(a){return a.title;});
+    var html='';
+    for(var r=0;r<2;r++){
+      heads.forEach(function(t){ html+='<span>'+esc(t)+'</span><span>•</span>'; });
+    }
+    ticker.innerHTML=html;
+  }
 })();
 
 var cardsEl=document.getElementById('cards');
