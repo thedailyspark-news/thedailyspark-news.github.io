@@ -7,6 +7,39 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T15:02:00-08:00</news:publication_date>
+      <news:title>Nottingham Forest beat Chelsea 3-2 as Gibbs-White scores twice</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T14:31:00-08:00</news:publication_date>
+      <news:title>Doha Film Festival concludes as 'A Girl Unknown' wins top prize</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T12:39:00-08:00</news:publication_date>
+      <news:title>Putin unveils new nuclear-powered submarine Perm with hypersonic missiles</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T10:42:00-08:00</news:publication_date>
       <news:title>Russian strike on Nizhyn kills three and injures seven as rescue teams search rubble</news:title>
     </news:news>
@@ -20,6 +53,17 @@
       </news:publication>
       <news:publication_date>2026-11-27T10:39:00-08:00</news:publication_date>
       <news:title>Trump keeps Vance and Rubio guessing on 2028 endorsement while praising Hegseth for doing a 'great job'</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T10:28:00-08:00</news:publication_date>
+      <news:title>OpenAI countersues Apple, accusing it of stealing trade secrets</news:title>
     </news:news>
   </url>
   <url>
@@ -75,6 +119,17 @@
       </news:publication>
       <news:publication_date>2026-11-27T09:00:00-08:00</news:publication_date>
       <news:title>Ukraine strikes missile-fuel plant in Russia's Tula region and Novoshakhtinsk refinery as Azov's 'Hell-3' destroys fuel depot</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T08:58:00-08:00</news:publication_date>
+      <news:title>Pizza Hut co-founder Dan Carney dies at 95</news:title>
     </news:news>
   </url>
   <url>
@@ -1043,61 +1098,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T03:00:00-08:00</news:publication_date>
       <news:title>Russia warns UK over G20 presidency after London says Putin won't come to its summit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T03:00:00-08:00</news:publication_date>
-      <news:title>Mahershala Ali says he struggles to find acting work in Hollywood</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T03:00:00-08:00</news:publication_date>
-      <news:title>At least 14 killed in RSF attacks on Sudan's East Darfur, West Kordofan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T03:00:00-08:00</news:publication_date>
-      <news:title>Iran claims air defences forced US F-16 to retreat near Hengam Island</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T03:00:00-08:00</news:publication_date>
-      <news:title>Iran claims navy recovered two tankers 'stolen' by US military</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T03:00:00-08:00</news:publication_date>
-      <news:title>Zelenskyy says Ukraine coordinates strikes on Russian ships with partners</news:title>
     </news:news>
   </url>
 </urlset>
