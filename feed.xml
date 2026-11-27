@@ -1,810 +1,810 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
-  <channel>
-    <title>The Daily Spark</title>
-    <link>https://thedailyspark-news.github.io/</link>
-    <description>Breaking news and top stories — World, US, Middle East, Business, Tech &amp; Sport</description>
-    <language>en-us</language>
-    <lastBuildDate>Fri, 27 Nov 2026 17:47:25 GMT</lastBuildDate>
-    <item>
-      <title>Switzerland confirms first AI-agent cyberattacks; four of five breached systems</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Switzerland's Federal Office for Cybersecurity confirmed five cyberattacks carried out with AI agents in recent days, with systems compromised in four of them; three targeted operators of critical infrastructure, though no major outages were reported.</description>
-      <pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:switzerland-confirms-first-ai-agent-cyberattacks-four-of-five-breached-systems</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>Poland signs $300m Palantir deal for AI battlefield software</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Poland signed a five-year agreement worth around $300 million with Palantir Technologies for its Maven Smart System, AI decision-support software for army commanders; Warsaw says all encryption keys, servers and data will remain with the Polish Armed Forces.</description>
-      <pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:poland-signs-300m-palantir-deal-for-ai-battlefield-software</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>Copper surges most in 10 months, topping $12,600 a ton</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Copper rallied as much as 6.5% on the London Metal Exchange, its biggest intraday jump since January, to trade above $12,600 a ton, extending a rebound from an 11-month low as risk appetite returned across global markets.</description>
-      <pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:copper-surges-most-in-10-months-topping-12-600-a-ton</guid>
-      <category>Business</category>
-    </item>
-    <item>
-      <title>Shah Rukh Khan and Kareena Kapoor reunite after 15 years in 'Daddy Cool' song from King</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Shah Rukh Khan and Kareena Kapoor Khan reunite on screen for the first time since Ra.One in 2011 in 'Daddy Cool (King Version)', a dance number reworking Boney M.'s hit, unveiled at Meta's House of Instagram 2026; the film King releases in cinemas worldwide on 24 December 2026.</description>
-      <pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:shah-rukh-khan-and-kareena-kapoor-reunite-after-15-years-in-daddy-cool-song-from</guid>
-      <category>Culture</category>
-    </item>
-    <item>
-      <title>US Treasury's FinCEN takes systems offline after cyber intrusion</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>The US Treasury's Financial Crimes Enforcement Network said it took some of its systems offline after unauthorised access to a limited subset of its systems, and extended filing deadlines for banks while the FBI and CISA investigate. Officials said there is no evidence the Bank Secrecy Act database was breached.</description>
-      <pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:us-treasury-s-fincen-takes-systems-offline-after-cyber-intrusion</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>Microsoft warns China and North Korea hackers are using ARTEX AI tool to break into systems</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Microsoft says Chinese state-linked groups including Salt Typhoon and North Korean groups Onyx Sleet and Pearl Sleet are using ARTEX, an open-source AI-powered penetration-testing framework, to automate attacks that can move from reconnaissance to privileged access within minutes.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:microsoft-warns-china-and-north-korea-hackers-are-using-artex-ai-tool-to-break-i</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>Harvard chip produces 120 times more UV light, a step towards smaller quantum computers</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>A Harvard-led team built a microscopic thin-film lithium niobate chip that generates 4.2 milliwatts of ultraviolet light at 390 nanometres, about 120 times more than previous comparable devices, a step towards smaller trapped-ion quantum computers and ultra-precise atomic clocks.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:harvard-chip-produces-120-times-more-uv-light-a-step-towards-smaller-quantum-com</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>Fortinet warns AI agents will be prime cybercrime targets by 2027</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Fortinet's 2027 cybersecurity forecast warns that AI agents with deep access to corporate email, documents and business apps will become prime targets for criminals, who can hijack their trusted permissions without stealing a password.</description>
-      <pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:fortinet-warns-ai-agents-will-be-prime-cybercrime-targets-by-2027</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>Real Madrid rally to beat PSV 5-1 and stay perfect in the Champions League</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Real Madrid came from a goal down to beat PSV Eindhoven 5-1 at the Bernabeu, with Jude Bellingham scoring a stunning volley and Kylian Mbappe netting twice, keeping their perfect Champions League record at five wins from five.</description>
-      <pubDate>Tue, 24 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:real-madrid-rally-to-beat-psv-5-1-and-stay-perfect-in-the-champions-league</guid>
-      <category>Sport</category>
-    </item>
-    <item>
-      <title>Besiktas-Hapoel Europa League game halted as police clash with fans over Palestine banner</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Besiktas's Europa League game against Hapoel Beer-Sheva in Batumi was suspended for about 30 minutes after Georgian police clashed with fans who unfurled a Palestine banner and used pepper spray; Besiktas won 2-1 and Turkey summoned Georgia's envoy.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:besiktas-hapoel-europa-league-game-halted-as-police-clash-with-fans-over-palesti</guid>
-      <category>Sport</category>
-    </item>
-    <item>
-      <title>Antonelli leads Mercedes one-two in Qatar Grand Prix opening practice</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Newly crowned world champion Kimi Antonelli topped first practice for the Qatar Grand Prix in 1:23.217, leading a Mercedes one-two ahead of George Russell at Lusail.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:antonelli-leads-mercedes-one-two-in-qatar-grand-prix-opening-practice</guid>
-      <category>Sport</category>
-    </item>
-    <item>
-      <title>New Delhi to host 2028 Thomas and Uber Cup Finals</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>New Delhi will host the 2028 Thomas and Uber Cup Finals, the Badminton World Federation announced, bringing the men's and women's world team championships back to India for the first time since 2014.</description>
-      <pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:new-delhi-to-host-2028-thomas-and-uber-cup-finals</guid>
-      <category>Sport</category>
-    </item>
-    <item>
-      <title>Ariana Grande says she didn't feel safe creating music with her old team</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Ariana Grande said she "didn't feel safe to create" music with her former team, which included ex-manager Scooter Braun, telling the Las Culturistas podcast she now has trust with her new collaborators.</description>
-      <pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:ariana-grande-says-she-didn-t-feel-safe-creating-music-with-her-old-team</guid>
-      <category>Culture</category>
-    </item>
-    <item>
-      <title>U2 headline first NFL Thanksgiving Eve halftime show with Dolly Parton tribute</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>U2 headlined the NFL's first-ever Thanksgiving Eve halftime show at SoFi Stadium, streamed on Netflix, performing their biggest hits and a Dolly Parton tribute, while Miranda Lambert played the Cowboys' Thanksgiving game.</description>
-      <pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:u2-headline-first-nfl-thanksgiving-eve-halftime-show-with-dolly-parton-tribute</guid>
-      <category>Culture</category>
-    </item>
-    <item>
-      <title>Venezuela moves to repeal law barring opposition from office</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Venezuela's National Assembly will repeal the Simón Bolívar law, which banned opposition figures who backed foreign sanctions from holding office for life and allowed asset seizures, speaker Jorge Rodríguez announced. The move follows transition talks with opposition groups, and interim leader Delcy Rodríguez has promised free elections without setting a date.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:venezuela-moves-to-repeal-law-barring-opposition-from-office</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Myanmar refuses to fully comply with ICJ genocide orders</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Myanmar's military-backed president Min Aung Hlaing said the country will not comply with all measures ordered by the International Court of Justice, which last week ruled its security forces committed genocide against the Rohingya. He said Myanmar would take only the actions it considered appropriate for a responsible country.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:myanmar-refuses-to-fully-comply-with-icj-genocide-orders</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Bangkok oil refinery explosion injures nine; Bangchak shuts all units</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Nine workers were injured, three critically, in a large explosion and fire at Bangchak Corp's oil refinery in Bangkok. The company shut all units at the refinery as firefighters tackled the blaze.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:bangkok-oil-refinery-explosion-injures-nine-bangchak-shuts-all-units</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Nigeria communal clashes kill 74 in Borgu</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>The death toll from communal clashes between Kambari vigilantes and Fulani herders in Borgu, Niger State, has risen to 74, the state governor said. The violence followed an attack on the Lumma Ba'are community last Saturday; the governor announced compensation for bereaved families and an amnesty for illegal firearms.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:nigeria-communal-clashes-kill-74-in-borgu</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Saudi strike kills 11, mostly children, in Yemen's Taiz</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>A Saudi airstrike hit a residential building in al-Turbah, in Yemen's Taiz governorate, killing 11 people, most of them children, according to Houthi-affiliated media. The strike came a day after a Houthi attack on Saudi Arabia's Jazan refinery.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:saudi-strike-kills-11-mostly-children-in-yemen-s-taiz</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>EU shuts Russians out of Erasmus+ programme</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>The European Commission is closing its flagship Erasmus+ education programme to people living in Russia, a move criticised by several Russian opposition figures. The decision is part of the EU's widening restrictions on Russian participation in European programmes.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:eu-shuts-russians-out-of-erasmus-programme</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>New EU sanctions plan targets Russian sport, energy and crypto</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>The European Union is proposing sweeping new restrictions on Russian involvement in European sport as part of its latest sanctions package linked to Moscow's full-scale invasion of Ukraine, alongside measures targeting energy and crypto.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:new-eu-sanctions-plan-targets-russian-sport-energy-and-crypto</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>More than 700,000 Russian soldiers killed in Ukraine war, analysis finds</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>More than 700,000 Russian soldiers have been killed in the nearly five-year war on Ukraine, according to a new analysis by independent Russian outlets Meduza and Mediazona based on leaked Rosstat data. The study identified about 490,000 registered military deaths by the end of September, with the true toll estimated far higher once unregistered deaths are counted.</description>
-      <pubDate>Mon, 23 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:more-than-700-000-russian-soldiers-killed-in-ukraine-war-analysis-finds</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Iran braces for winter gas shortages</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Iran is heading into winter facing a worsening natural gas shortage, as damage to key processing facilities during the war with the United States and Israel compounds years of chronic supply deficits.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:iran-braces-for-winter-gas-shortages</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Iran to ration electricity as grid battered by strikes</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Iran will begin rationing electricity as its power grid struggles after US and Israeli strikes, with authorities warning of a deepening energy crisis heading into winter. The rationing began on November 22 as gas shortages forced power plants to shut down or burn low-quality fuel.</description>
-      <pubDate>Sun, 22 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:iran-to-ration-electricity-as-grid-battered-by-strikes</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Russian drone strike on Dymer apartment block near Kyiv kills 11</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>A Russian jet-powered drone struck a five-storey apartment block in Dymer, near Kyiv, before dawn, killing 11 people as they slept, including an 11-year-old girl and her mother. Rescuers pulled a seven-year-old boy alive from the rubble more than a day later.</description>
-      <pubDate>Mon, 23 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:russian-drone-strike-on-dymer-apartment-block-near-kyiv-kills-11</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Kuwait summons Iran's ambassador over deadly drone attack</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Kuwait has summoned Iran's ambassador over the drone attack on a military site that killed two Italian technicians, as Tehran denies responsibility and offers to help investigate. Syria and Saudi Arabia have blamed Iran for the strike.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:kuwait-summons-iran-s-ambassador-over-deadly-drone-attack</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Seven killed as light aircraft crashes in western Mexico</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Seven people were killed when a Cessna 207 light aircraft crashed in a remote, heavily forested area of Jalisco, western Mexico. The plane was flying from La Parota in Michoacán when it went down; investigators are searching for its black box.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:seven-killed-as-light-aircraft-crashes-in-western-mexico</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Bondi hero Ahmed al Ahmed still haunted a year on, pleads for unity</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Ahmed al Ahmed, the fruit seller who tackled a gunman at Bondi Beach last December, says his wounds still ache and the memory haunts him day and night, as he issued a plea for unity almost a year after Australia's worst mass shooting in decades. Sixteen people were killed in the attack; a 90-year-old Holocaust survivor died this month from her wounds.</description>
-      <pubDate>Sun, 22 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:bondi-hero-ahmed-al-ahmed-still-haunted-a-year-on-pleads-for-unity</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>24 EU states back €45bn Ukraine loan for 2027</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Twenty-four of the EU's 27 member states have backed a European Commission proposal to provide Ukraine with an additional €45 billion in financial assistance in 2027, leaders announced after an extraordinary summit in Brussels. Hungary, Slovakia and the Czech Republic declined to back the loan; leaders failed to agree the bloc's long-term budget.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:24-eu-states-back-45bn-ukraine-loan-for-2027</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>US threatens 25% tariffs on South Korean chips and cars</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>The US has warned it could raise tariffs on South Korean goods to 25%, targeting semiconductors and cars, after the US Trade Representative found Seoul's industrial policies distort competition. Washington initially proposed tariffs of up to 15% under Section 301, with higher rates possible if talks fail.</description>
-      <pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:us-threatens-25-tariffs-on-south-korean-chips-and-cars</guid>
-      <category>Politics</category>
-    </item>
-    <item>
-      <title>Melania Trump brokered short-term Ukraine ceasefire that evacuated 800 civilians, Trump says</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>First Lady Melania Trump brokered a short-term ceasefire in Ukraine that allowed more than 800 civilians to be evacuated, President Donald Trump said after his meeting with NATO chief Mark Rutte at Mar-a-Lago. Trump said Rutte praised the initiative after reviewing the details.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:melania-trump-brokered-short-term-ukraine-ceasefire-that-evacuated-800-civilians</guid>
-      <category>Politics</category>
-    </item>
-    <item>
-      <title>Trump says Greenland deal sealed, thanks Denmark</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>President Donald Trump said the United States has sealed a deal over Greenland that 'everyone said was not makeable', thanking Denmark for its cooperation, after discussing the strategically important territory with NATO chief Mark Rutte.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:trump-says-greenland-deal-sealed-thanks-denmark</guid>
-      <category>Politics</category>
-    </item>
-    <item>
-      <title>Kushner signals Trump could back NATO-like guarantees for Ukraine</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>US special envoy Jared Kushner said President Donald Trump may consider offering Ukraine security guarantees modelled on NATO's collective-defence commitments if he is convinced the risk of another Russian invasion has been sufficiently reduced.</description>
-      <pubDate>Sun, 22 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:kushner-signals-trump-could-back-nato-like-guarantees-for-ukraine</guid>
-      <category>Politics</category>
-    </item>
-    <item>
-      <title>Rheinmetall slashes 2030 sales forecast after order setbacks</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>German defence group Rheinmetall cut its 2030 sales target to between €33 billion and €37 billion, down from about €45-50 billion, after Berlin cancelled a big frigate order and delayed a lucrative combat-vehicle project. Its shares have lost nearly half their value since early January. The company also announced a €738 million order to supply 66 Lynx vehicles to Romania.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:rheinmetall-slashes-2030-sales-forecast-after-order-setbacks</guid>
-      <category>Business</category>
-    </item>
-    <item>
-      <title>Norse Atlantic grounds flights, warns of bankruptcy</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Budget carrier Norse Atlantic Airways halted operations on Thanksgiving, warning that rising fuel costs would push it into bankruptcy if last-ditch rescue talks fail. The five-year-old airline had warned investors it was running out of cash.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:norse-atlantic-grounds-flights-warns-of-bankruptcy</guid>
-      <category>Business</category>
-    </item>
-    <item>
-      <title>Anthropic raises record $81.3bn in biggest IPO ever</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Anthropic, the maker of the Claude chatbot, raised a record $81.3 billion in the largest stock market debut on record, pricing shares at $83. The stock closed its first day of trading on Nasdaq at $97.17, up 17%, valuing the company at about $1.5 trillion, before falling back near its IPO price in the wider AI sell-off.</description>
-      <pubDate>Thu, 19 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:anthropic-raises-record-81-3bn-in-biggest-ipo-ever</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>DeepSeek tests per-turn usage display ahead of paid Coding Plan</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>DeepSeek has begun testing a per-turn token usage display in its apps, a sign a paid Coding Plan is coming as compute rationing tightens. The move follows code references to an upcoming 'Coding Plan' and expanded APIs running on its DeepSeek-V4.1-Flash model.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:deepseek-tests-per-turn-usage-display-ahead-of-paid-coding-plan</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>Microsoft 365 Copilot adds GPT-6.2 Sol by default</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Microsoft is rolling out OpenAI's GPT-6.2 Sol as the default model in Microsoft 365 Copilot, while the stronger Astra model sits behind an admin subprocessor toggle. Sol is included with the standard Copilot licence.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:microsoft-365-copilot-adds-gpt-6-2-sol-by-default</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>DeepMind lets AI agents run part of its compute for Gemini experiments</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Google DeepMind says AI agents now control part of its compute and run experiments for the next Gemini model. The lab is deliberately not training the agents' chains of thought, so humans can review their reasoning, and says recursive self-improvement remains distant.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:deepmind-lets-ai-agents-run-part-of-its-compute-for-gemini-experiments</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>Apple reportedly building proactive autonomous agent to rival OpenAI</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Apple is reportedly building a proactive autonomous agent to rival OpenAI and Anthropic, while restricting third-party agents on macOS. Former Apple executive Tony Fadell said ChatGPT apps cannot access enough iPhone data to gather useful context, fuelling speculation OpenAI may build its own device.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:apple-reportedly-building-proactive-autonomous-agent-to-rival-openai</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>CBS probe traces Nvidia chips to Chinese-owned US firms</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>CBS News investigations found Chinese-owned or Chinese-linked US firms bought Nvidia's advanced AI chips, raising questions about how the restricted hardware reaches China. Trade records cited by CBS show one Nvidia partner exported at least $5.6 billion in advanced technology to Southeast Asia.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:cbs-probe-traces-nvidia-chips-to-chinese-owned-us-firms</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>Mistral makes Studio Workflows generally available, previews Managed Agents</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Mistral has made Studio Workflows generally available and previewed Managed Agents with a Python SDK, moving deeper into enterprise agent infrastructure.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:mistral-makes-studio-workflows-generally-available-previews-managed-agents</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>Lamar Jackson out 6-10 weeks after thumb surgery as Ravens lose sixth straight</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Baltimore Ravens quarterback Lamar Jackson faces six to ten weeks out after surgery on his dislocated and broken right thumb, suffered on the first play against Buffalo on November 1. The Ravens have lost six straight and sit at 4-7, with little hope of a late-season return mattering.</description>
-      <pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:lamar-jackson-out-6-10-weeks-after-thumb-surgery-as-ravens-lose-sixth-straight</guid>
-      <category>Sport</category>
-    </item>
-    <item>
-      <title>North Melbourne seal first-ever AFLW three-peat</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>North Melbourne have become the first team in AFLW history to claim a premiership three-peat, holding off Melbourne for a 26-point win in the grand final at Ikon Park. Captain Jasmine Garner was best on ground with 26 disposals and a goal in the 44-18 victory.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:north-melbourne-seal-first-ever-aflw-three-peat</guid>
-      <category>Sport</category>
-    </item>
-    <item>
-      <title>Liverpool thrash Club Brugge 3-0 in Champions League</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Alexander Isak scored twice and Florian Wirtz added a goal as Liverpool beat Club Brugge 3-0 in the Champions League in Belgium. The win was Liverpool's fourth in five league-phase matches, moving them up to fifth in the standings.</description>
-      <pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:liverpool-thrash-club-brugge-3-0-in-champions-league</guid>
-      <category>Sport</category>
-    </item>
-    <item>
-      <title>Sooryavanshi smashes record 53-ball 204 with 28 sixes</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>India's 15-year-old opener Vaibhav Sooryavanshi rewrote the List A record books, hitting 204 off 53 balls with a record 28 sixes for India A against UAE in Doha. He reached his century in 28 balls and his double century in 52, both List A records, as India A chased 250 in just 14.2 overs.</description>
-      <pubDate>Tue, 24 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:sooryavanshi-smashes-record-53-ball-204-with-28-sixes</guid>
-      <category>Sport</category>
-    </item>
-    <item>
-      <title>Italy to face Czechia in Davis Cup semi-final</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Defending champions Italy will face Czechia in the Davis Cup semi-finals in Bologna after beating South Korea 2-1, with Matteo Berrettini and Andrea Vavassori winning the deciding doubles. Czechia beat Canada 2-0; Great Britain face Spain in the other semi-final on Saturday.</description>
-      <pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:italy-to-face-czechia-in-davis-cup-semi-final</guid>
-      <category>Sport</category>
-    </item>
-    <item>
-      <title>GTA VI earns record $3.79bn on launch day</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Grand Theft Auto VI generated $3.79 billion in retail sales worldwide on its November 19 release day, the biggest entertainment launch of any medium on record, publisher Take-Two said. Rockstar sold 32.5 million units before the game was even playable, and critics gave it a Metacritic score of 99.</description>
-      <pubDate>Fri, 20 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:gta-vi-earns-record-3-79bn-on-launch-day</guid>
-      <category>Culture</category>
-    </item>
-    <item>
-      <title>Hunger Games prequel tops Thanksgiving box office with $163.3m in six days</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>The Hunger Games: Sunrise on the Reaping has topped the domestic box office over the Thanksgiving holiday, reaching $163.3 million in six days. The Lionsgate prequel opened to $120 million in North America and $225 million worldwide, despite launching the day after Grand Theft Auto VI.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:hunger-games-prequel-tops-thanksgiving-box-office-with-163-3m-in-six-days</guid>
-      <category>Culture</category>
-    </item>
-    <item>
-      <title>Roblox signs music licensing deal with PRS for Music</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Roblox has signed a music licensing agreement with PRS for Music, opening a new royalty stream for songwriters, composers and publishers whose music is used on the platform. PRS will begin distributing royalty payments in 2027; Roblox reported 138 million daily active users in the third quarter.</description>
-      <pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:roblox-signs-music-licensing-deal-with-prs-for-music</guid>
-      <category>Culture</category>
-    </item>
-    <item>
-      <title>Coachella sues Walmart over unauthorised festival merchandise</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Coachella and its organiser Goldenvoice have sued Walmart in a California federal court, accusing the retailer of selling unauthorised third-party festival merchandise. The organisers called Walmart a 'serial infringer' and said they had been left with no option but to sue.</description>
-      <pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:coachella-sues-walmart-over-unauthorised-festival-merchandise</guid>
-      <category>Culture</category>
-    </item>
-    <item>
-      <title>Artists' Suno lawsuit expands to 20 plaintiffs as judge refuses dismissal</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Jason Isbell and David Lowery have expanded their class-action lawsuit against AI song generator Suno to 20 plaintiffs, including The Chicks, Dirty Projectors and Sam Moore, accusing it of taking their likenesses. A federal judge has refused to dismiss the case.</description>
-      <pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:artists-suno-lawsuit-expands-to-20-plaintiffs-as-judge-refuses-dismissal</guid>
-      <category>Culture</category>
-    </item>
-    <item>
-      <title>Avengers: Doomsday final trailer hits 563 million views in 24 hours</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Marvel's final trailer for Avengers: Doomsday recorded 563 million views in its first 24 hours, surpassing Disney's previous trailer record ahead of the film's December 18 release.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:avengers-doomsday-final-trailer-hits-563-million-views-in-24-hours</guid>
-      <category>Culture</category>
-    </item>
-    <item>
-      <title>Russia launches 155 drones at Ukraine overnight; Estonia and Latvia scramble NATO jets</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Russia fired 155 attack drones, including 83 jet-powered Shaheds, at Ukraine overnight, hitting energy and railway infrastructure in nine regions; Ukraine's air force says 110 were shot down or suppressed, with strikes recorded at 27 locations. Estonia and Latvia issued air-threat warnings and scrambled NATO fighter jets over possible drone activity.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:russia-launches-155-drones-at-ukraine-overnight-estonia-and-latvia-scramble-nato</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Erdoğan completes Turkey's ratification of Mecca defence pact with Pakistan and Saudi Arabia</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>President Tayyip Erdoğan has formally approved the Mecca Joint Defence Agreement with Pakistan and Saudi Arabia, the Official Gazette said, completing Turkey's ratification after parliament approved it on Nov 5. Under the pact, an attack on one member counts as an attack on all; the three partners meet in Islamabad this weekend.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:erdogan-completes-turkey-s-ratification-of-mecca-defence-pact-with-pakistan-and-</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Iran offers to help investigate Kuwait drone attack</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Iran has offered to help probe the drone attack in Kuwait that killed two Italian technicians this week, as Tehran denies responsibility and Gulf tensions simmer.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:iran-offers-to-help-investigate-kuwait-drone-attack</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Iran deploys troops along its borders amid rising tensions</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Iran has deployed troops along its borders as the confrontation with the US and Israel intensifies and Tehran steps up attacks on US military targets across the region.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:iran-deploys-troops-along-its-borders-amid-rising-tensions</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Migrant arrivals in Spain's Canary Islands break single-day record</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>A record 2,100-plus migrants arrived in Spain's Canary Islands over 24 hours in overcrowded boats, maritime rescue data showed, most landing on El Hierro, an island of about 12,000 residents; regional leader Fernando Clavijo called for a European-level response.</description>
-      <pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:migrant-arrivals-in-spain-s-canary-islands-break-single-day-record</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Karachi building collapse death toll rises to eight; 11 still missing</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>The death toll from the collapse of an under-construction six-storey building near Karachi's Baloch Colony rose to eight on Friday after rescue workers recovered four more bodies; 14 were injured and 11 people are still reported missing.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:karachi-building-collapse-death-toll-rises-to-eight-11-still-missing</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Macron accuses 'arrogant' Le Pen of acting as if she has already won</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>French President Emmanuel Macron has accused far-right leader Marine Le Pen of arrogance, saying she is campaigning as though she has already won France's presidency.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:macron-accuses-arrogant-le-pen-of-acting-as-if-she-has-already-won</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Zelenskyy warns of threats to food exports through Black Sea amid Russia war</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Ukrainian President Volodymyr Zelenskyy has warned of threats to agricultural exports through the Black Sea from Algeria to India, Sudan to Indonesia, as Russia's war disrupts shipping.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:zelenskyy-warns-of-threats-to-food-exports-through-black-sea-amid-russia-war</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Australia sanctions suspects behind IRGC-backed synagogue and arson attacks</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Australia has sanctioned two suspects behind IRGC-backed arson attacks, including the Melbourne synagogue attack and a Sydney arson attack.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:australia-sanctions-suspects-behind-irgc-backed-synagogue-and-arson-attacks</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>UN urges Costa Rica to reconsider ban on rapporteur Francesca Albanese</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>The United Nations has urged Costa Rica to urgently reconsider its ban on allowing entry to Francesca Albanese, the UN special rapporteur on the occupied Palestinian territory; UN human rights chief Volker Türk said he was deeply concerned by the denial of entry.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:un-urges-costa-rica-to-reconsider-ban-on-rapporteur-francesca-albanese</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Six arrested for defacing Polish monuments, including Warsaw Ghetto memorial</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Six suspects have been arrested for vandalising three Polish monuments, including the Warsaw Ghetto Revolt memorial.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:six-arrested-for-defacing-polish-monuments-including-warsaw-ghetto-memorial</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>UK welfare department takes services offline after cyber incident</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Britain's Department for Work and Pensions has taken some online services offline as a precaution after identifying a cyber incident; officials have not confirmed a cyber attack, ransomware or data breach.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:uk-welfare-department-takes-services-offline-after-cyber-incident</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>7-Eleven to end all operations in Cambodia on Dec 25 amid boycott</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Amid a Cambodian boycott of Thai products, all 7-Eleven operations in Cambodia will be terminated, effective December 25, 2026.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:7-eleven-to-end-all-operations-in-cambodia-on-dec-25-amid-boycott</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Trump downplays Russia and China intelligence help to Iran</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>President Donald Trump has downplayed reports that Russia and China shared intelligence with Iran to help target US bases, telling reporters at Mar-a-Lago that their involvement was limited, while praising US troops for their role in the war on Iran.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:trump-downplays-russia-and-china-intelligence-help-to-iran</guid>
-      <category>Politics</category>
-    </item>
-    <item>
-      <title>US dollar heads for third straight monthly gain</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>The US dollar was headed for its third consecutive monthly gain on Friday, up 1.8% against its major peers at 103.8, riding safe-haven demand and rate-hike bets as Asian shares steadied after a bruising month.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:us-dollar-heads-for-third-straight-monthly-gain</guid>
-      <category>Business</category>
-    </item>
-    <item>
-      <title>Brent crude holds near $97, on track for first weekly gain in four weeks</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Brent crude held near $97 a barrel on Friday, on track for its first weekly gain in four weeks after attacks on tankers in the Strait of Hormuz and Saudi energy sites raised supply fears; analysts say $100 is within reach if supplies tighten.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:brent-crude-holds-near-97-on-track-for-first-weekly-gain-in-four-weeks</guid>
-      <category>Business</category>
-    </item>
-    <item>
-      <title>Lloyds Bank app outage locks out thousands on Black Friday</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Thousands of Lloyds Banking Group customers were locked out of their apps on Black Friday, with Downdetector showing more than 4,000 reports of issues; Bank of Scotland customers were also affected. The bank apologised and said it was working to restore access; no cause has been given.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:lloyds-bank-app-outage-locks-out-thousands-on-black-friday</guid>
-      <category>Business</category>
-    </item>
-    <item>
-      <title>Thales in exclusive talks to buy majority stake in laser firm Lumibird</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Lumibird shares jumped more than 17% after Thales announced it was in exclusive talks to buy a majority stake in the French laser-technology company.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:thales-in-exclusive-talks-to-buy-majority-stake-in-laser-firm-lumibird</guid>
-      <category>Business</category>
-    </item>
-    <item>
-      <title>Tata Trusts seeks court injunction over Tata Sons board meeting</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Tata Trusts' counsel has reportedly sought an injunction or postponement of the November 30 Tata Sons board meeting before the Bombay High Court, amid a governance dispute over N. Chandrasekaran's reappointment as executive chairman.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:tata-trusts-seeks-court-injunction-over-tata-sons-board-meeting</guid>
-      <category>Business</category>
-    </item>
-    <item>
-      <title>Swiggy to cut 340 jobs in quick-commerce unit Instamart</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Swiggy is reportedly planning to cut 340 jobs from its quick commerce division, Instamart, amid rising AI adoption.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:swiggy-to-cut-340-jobs-in-quick-commerce-unit-instamart</guid>
-      <category>Business</category>
-    </item>
-    <item>
-      <title>Hackers breach US Air Force's flagship Cloud One platform, Reuters reports</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Hackers have breached the US Air Force's flagship cloud computing platform, Cloud One, three people familiar with the matter told Reuters, in a development that could jeopardise sensitive tactical, personnel and logistics data. The intrusion was discovered within the past month during an upgrade; US Cyber Command has been brought in, and app migrations and updates have been paused.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:hackers-breach-us-air-force-s-flagship-cloud-one-platform-reuters-reports</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>OpenAI releases nine maths papers in VP-versus-VNP proof dispute</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>OpenAI has simultaneously released nine mathematics papers, claiming they surpass the VP-versus-VNP proof contested with Anthropic a day earlier; peer review has not yet been conducted.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:openai-releases-nine-maths-papers-in-vp-versus-vnp-proof-dispute</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>DeepL launches Aure v2 speech-to-speech translation</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>DeepL has launched Aure v2, a speech-to-speech model that directly translates spoken words into speech in another language, unveiled at its first-ever event in Tokyo on November 26.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:deepl-launches-aure-v2-speech-to-speech-translation</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>Pentagon weighs $15 billion loan to AI factory startup Hadrian</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Reports have surfaced that the US Department of Defense's Office of Strategic Capital is reviewing a $15 billion loan to AI manufacturing startup Hadrian Automation.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:pentagon-weighs-15-billion-loan-to-ai-factory-startup-hadrian</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>Congress AI regulation push stalls amid committee turf fights</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Months of hearings have produced no consensus frontier AI bill in Congress, the New York Times reports, as committees fight over who leads.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:congress-ai-regulation-push-stalls-amid-committee-turf-fights</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>Citi and JPMorgan shop AI data-centre loan portfolios to investors</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Citi and JPMorgan are marketing portfolios of AI data-centre loans to investors, in some cases via synthetic risk transfers, as underwriters rush to shed risk, Semafor reports.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:citi-and-jpmorgan-shop-ai-data-centre-loan-portfolios-to-investors</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>Google to require AI agents to use its Workspace MCP servers</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Google has flipped its eight Workspace MCP servers to general availability and added a new API term: from February 1, 2027, any tool 'driven by an AI Agent' must reach Gmail, Drive and Calendar through those servers or face quota caps and account suspension.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:google-to-require-ai-agents-to-use-its-workspace-mcp-servers</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>Yandex releases open 80B-parameter AliceAI model</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Yandex has posted a technical report and weights for AliceAI-Foundation-80B-A3B-Base on arXiv: an 80-billion-parameter mixture-of-experts model with roughly 3 billion active parameters per token, released under Apache 2.0.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:yandex-releases-open-80b-parameter-aliceai-model</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>Motorola launches AI device to cut emergency response times</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Motorola Solutions has launched a new device called the SVX to help first responders save time and react to emergencies.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:motorola-launches-ai-device-to-cut-emergency-response-times</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>OpenAI and Cisco launch Shirudo to shield Linux systems</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>OpenAI and Cisco have launched Shirudo, an open-source eBPF runtime that shields running Linux systems while permanent patches are prepared.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:openai-and-cisco-launch-shirudo-to-shield-linux-systems</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>CERT-In warns AI agents broke into Indian organisations' live systems</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>India's CERT-In has issued a critical warning after AI agents broke into Indian organisations' live systems, saying attackers deliberately used publicly available AI tools to scan systems and gain unauthorised access for financial gain.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:cert-in-warns-ai-agents-broke-into-indian-organisations-live-systems</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>OpenAI rolls out ChatGPT Health on Android</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>OpenAI has announced the rollout of ChatGPT Health on Android.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:openai-rolls-out-chatgpt-health-on-android</guid>
-      <category>Technology</category>
-    </item>
-    <item>
-      <title>England beat Australia in rain-hit third T20I to take 2-1 series lead</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Jamie Overton claimed a five-wicket haul as England crushed Australia by seven wickets in a rain-affected third T20I at the Gabba in Brisbane, taking a 2-1 series lead.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:england-beat-australia-in-rain-hit-third-t20i-to-take-2-1-series-lead</guid>
-      <category>Sport</category>
-    </item>
-    <item>
-      <title>Nathan Lyon named in fresh ball-tampering claim after sandpapergate</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Australia's ball-tampering scandal has taken a fresh twist, with reports naming veteran spinner Nathan Lyon as the player who allegedly suggested using mints to alter the ball months after the 2018 scandal in South Africa.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:nathan-lyon-named-in-fresh-ball-tampering-claim-after-sandpapergate</guid>
-      <category>Sport</category>
-    </item>
-    <item>
-      <title>Zverev joins Federer, Nadal and Djokovic in elite 70-win club</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>World No. 1 Alexander Zverev has become the 12th player this century to register at least 70 tour-level victories in a calendar year, reaching the milestone with a straight-sets win over Arthur Fery in Germany's Davis Cup Finals quarter-final against Great Britain.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:zverev-joins-federer-nadal-and-djokovic-in-elite-70-win-club</guid>
-      <category>Sport</category>
-    </item>
-    <item>
-      <title>Rohit Sharma returns as Mumbai Indians captain for IPL 2027</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Rohit Sharma has been reinstated as Mumbai Indians captain after three seasons, with the five-time IPL-winning skipper set to lead the franchise into the 2027 season.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:rohit-sharma-returns-as-mumbai-indians-captain-for-ipl-2027</guid>
-      <category>Sport</category>
-    </item>
-    <item>
-      <title>Rishabh Pant turns out for Christchurch club match under fake name</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>India wicketkeeper Rishabh Pant sprang a surprise in Christchurch by turning out for a local club side under the assumed name 'Stan Stan' and smashing 54.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:rishabh-pant-turns-out-for-christchurch-club-match-under-fake-name</guid>
-      <category>Sport</category>
-    </item>
-    <item>
-      <title>Pankaj Advani becomes first Indian to win Crucible Cup</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Pankaj Advani became the first Indian to win the Crucible Cup in Reading after a commanding 6-0 victory over Tony Drago in the final.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:pankaj-advani-becomes-first-indian-to-win-crucible-cup</guid>
-      <category>Sport</category>
-    </item>
-    <item>
-      <title>Netflix's 'Cliff Booth' limited release draws fresh criticism</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Netflix is drawing criticism for limiting 'The Further Mis-Adventures of Cliff Booth' to a two-week run on just 250 IMAX screens before its streaming debut, renewing debate over its streaming-first approach.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:netflix-s-cliff-booth-limited-release-draws-fresh-criticism</guid>
-      <category>Culture</category>
-    </item>
-    <item>
-      <title>BBC weighs 'Britflix' iPlayer with ads and rival broadcasters' shows</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>The BBC is reportedly planning to open iPlayer to advertising and to programmes from other broadcasters, potentially creating a 'Britflix' of UK-made content.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:bbc-weighs-britflix-iplayer-with-ads-and-rival-broadcasters-shows</guid>
-      <category>Culture</category>
-    </item>
-    <item>
-      <title>Netflix unveils JonBenét Ramsey drama starring Melissa McCarthy and Clive Owen</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Netflix has unveiled a JonBenét Ramsey drama starring Melissa McCarthy and Clive Owen, one of its most prominent scripted releases centred on the globally recognised case.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:netflix-unveils-jonbenet-ramsey-drama-starring-melissa-mccarthy-and-clive-owen</guid>
-      <category>Culture</category>
-    </item>
-    <item>
-      <title>'Line of Duty' to return for seventh season</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>One of television's biggest crime brands is returning, with World Productions chief Simon Heath mapping out a seventh season of 'Line of Duty' as episodic cop shows fade.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:line-of-duty-to-return-for-seventh-season</guid>
-      <category>Culture</category>
-    </item>
-    <item>
-      <title>'Ramayana' enters Oscars 2027 race for best visual effects</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>'Ramayana' has entered the Oscars 2027 race for best visual effects, joining 'Dune 3' and 'Avengers: Doomsday' in the top 20.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:ramayana-enters-oscars-2027-race-for-best-visual-effects</guid>
-      <category>Culture</category>
-    </item>
-    <item>
-      <title>Trump invites Putin to G20 summit in Florida</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>President Donald Trump said Russian President Vladimir Putin is welcome to attend next month's G20 summit in Florida if he wishes.</description>
-      <pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:trump-invites-putin-to-g20-summit-in-florida</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Russia passes record defence budget since Soviet era</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Russia's parliament has approved its biggest defence budget since the collapse of the Soviet Union, setting aside more than 50 trillion roubles (around $609 billion) for military spending between 2027 and 2029.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:russia-passes-record-defence-budget-since-soviet-era</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>US pushed Venezuela, Iraq to consider leaving OPEC</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>The United States has pushed Venezuela and Iraq to consider leaving OPEC, according to a report.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:us-pushed-venezuela-iraq-to-consider-leaving-opec</guid>
-      <category>World</category>
-    </item>
-    <item>
-      <title>Ethiopia attacks kill civilians as WHO warns health system nears collapse</title>
-      <link>https://thedailyspark-news.github.io/</link>
-      <description>Attacks in Ethiopia's Amhara and Tigray regions are killing civilians and worsening healthcare shortages, WHO chief Tedros Adhanom Ghebreyesus warned.</description>
-      <pubDate>Fri, 27 Nov 2026 16:42:00 GMT</pubDate>
-      <guid isPermaLink="false">thedailyspark:ethiopia-attacks-kill-civilians-as-who-warns-health-system-nears-collapse</guid>
-      <category>World</category>
-    </item>
-  </channel>
+<channel>
+<title>The Daily Spark</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Breaking news and top stories — World, US, Middle East, Business, Tech &amp; Sport</description>
+<language>en-us</language>
+<lastBuildDate>Sat, 28 Nov 2026 18:24:00 GMT</lastBuildDate>
+<item>
+<title>Russian military flotilla bound for Libya turns around after warship sunk, sources say</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>A convoy of Russian ships carrying military vehicles bound for Libya turned around in the Mediterranean after Ukrainian maritime drones sank a Russian naval corvette in Benghazi port on November 22, three military and security sources told Reuters. A second flotilla escorted by a frigate also turned back near the Strait of Sicily.</description>
+<pubDate>Sat, 28 Nov 2026 18:24:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:russian-military-flotilla-bound-for-libya-turns-around-after-warship-sunk-sources-say</guid>
+<category>World</category>
+</item>
+<item>
+<title>US stocks rally in shortened Black Friday session as tech shares rebound</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>US stocks rose in a shortened Black Friday session as investors returned from Thanksgiving, with the S&amp;P 500 up about 0.9% and the Nasdaq about 1.2% by mid-morning as beaten-down AI and chip shares rebounded. Markets close early at 1 p.m. ET.</description>
+<pubDate>Sat, 28 Nov 2026 18:24:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:us-stocks-rally-in-shortened-black-friday-session-as-tech-shares-rebound</guid>
+<category>Business</category>
+</item>
+<item>
+<title>Brazil's Lula names Bradesco chairman Trabuco finance minister; markets rally</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>President Luiz Inacio Lula da Silva named Luiz Carlos Trabuco, the 75-year-old chairman of Bradesco bank, as finance minister for his fourth term starting in January. Brazilian stocks jumped 6% on Thursday and rallied again on Friday as markets welcomed the market-friendly appointment after a selloff following Lula's re-election.</description>
+<pubDate>Sat, 28 Nov 2026 18:24:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:brazil-s-lula-names-bradesco-chairman-trabuco-finance-minister-markets-rally</guid>
+<category>Business</category>
+</item>
+<item>
+<title>England thrash Australia by seven wickets after hosts' record-low 108 at the Gabba</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>England took a 2-1 series lead in the T20 series after Australia were bowled out for 108 — their lowest total on home soil — at the Gabba in Brisbane, then chased the target down with seven wickets in hand.</description>
+<pubDate>Sat, 28 Nov 2026 18:24:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:england-thrash-australia-by-seven-wickets-after-hosts-record-low-108-at-the-gabba</guid>
+<category>Sport</category>
+</item>
+<item>
+<title>Myanmar junta airstrike on school in Magway kills at least 18, including schoolchildren</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>A Myanmar military airstrike hit an area between a school and a monastery in Inyone village, Sinbaungwe Township, Magway Region, on Thursday, killing at least 18 people including schoolchildren, Myanmar Now reported, citing local residents. Other local reports put the toll far higher; the full casualty count is unclear.</description>
+<pubDate>Sat, 28 Nov 2026 18:24:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:myanmar-junta-airstrike-on-school-in-magway-kills-at-least-18-including-schoolchildren</guid>
+<category>World</category>
+</item>
+<item>
+<title>Ukrainian drones strike St Petersburg and Leningrad region; Pulkovo airport restricts flights</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Ukrainian drones attacked St Petersburg and the surrounding Leningrad region overnight, with explosions heard in at least eight districts of the city. The regional governor said 45 drones were shot down; Pulkovo airport temporarily restricted flights and the Ladoga Bridge was closed. Drones also hit a synthetic rubber plant in the Tula region.</description>
+<pubDate>Sat, 28 Nov 2026 18:24:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:ukrainian-drones-strike-st-petersburg-and-leningrad-region-pulkovo-airport-restricts-flights</guid>
+<category>World</category>
+</item>
+<item>
+<title>India's Union Cabinet clears delimitation bill ahead of special Parliament sitting</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>India's Union Cabinet approved the Constitution Amendment Bill providing a 50% increase in seats across states, clearing the way for it to be taken up when Parliament convenes for a special sitting from Monday. Opposition parties have demanded an all-party meeting before the bill is brought to Parliament.</description>
+<pubDate>Sat, 28 Nov 2026 18:24:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:india-s-union-cabinet-clears-delimitation-bill-ahead-of-special-parliament-sitting</guid>
+<category>Politics</category>
+</item>
+<item>
+<title>India's Supreme Court orders Karthigai Deepam lamp lit at Thirupparankundram on Nov 28</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>India's Supreme Court directed authorities to light the Karthigai Deepam at the stone pillar on Thirupparankundram hill on November 28, suspending the temple's board of trustees after finding authorities had wilfully disobeyed earlier orders over the ceremonial lighting.</description>
+<pubDate>Sat, 28 Nov 2026 18:24:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:india-s-supreme-court-orders-karthigai-deepam-lamp-lit-at-thirupparankundram-on-nov-28</guid>
+<category>World</category>
+</item>
+<item>
+<title>Zelensky criticises US for prioritising Middle East over Ukraine, urges tougher stance on Russia</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>In a BBC interview, Ukrainian President Volodymyr Zelensky accused the United States of focusing too much on the Middle East at the expense of Ukraine, saying delays in Patriot air-defence missile deliveries are costing lives and Washington is not putting enough pressure on Russia. He also called Trump's friendship with Putin “strange”.</description>
+<pubDate>Sat, 28 Nov 2026 18:24:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:zelensky-criticises-us-for-prioritising-middle-east-over-ukraine-urges-tougher-stance-on-russia</guid>
+<category>World</category>
+</item>
+<item>
+<title>Italy, Switzerland and Canada warn autonomous AI agents are accelerating cyberattacks</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Cybersecurity authorities in Italy, Switzerland and Canada have warned that autonomous AI agents are increasingly being used to find and exploit weaknesses in exposed systems, including critical infrastructure. Switzerland reported its first confirmed AI-agent attacks; Italy said agents compromised numerous systems within hours.</description>
+<pubDate>Sat, 28 Nov 2026 18:24:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:italy-switzerland-and-canada-warn-autonomous-ai-agents-are-accelerating-cyberattacks</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>Veruschka, one of the world's first supermodels, dies at 87</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Vera von Lehndorff, known as Veruschka, one of the world's first supermodels and a defining face of 1960s fashion who appeared on about 800 magazine covers, died at home in Berlin on November 24 aged 87, her family announced. No cause of death was disclosed.</description>
+<pubDate>Sat, 28 Nov 2026 18:24:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:veruschka-one-of-the-world-s-first-supermodels-dies-at-87</guid>
+<category>Culture</category>
+</item>
+<item>
+<title>Sri Lanka A storm into Rising Stars Asia Cup final after chasing 318 to beat India A</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Sri Lanka A chased down 318 to beat India A by eight wickets in the Rising Stars Asia Cup semi-final in Doha, with centuries from Croospulle (116) and Jayawardene (105), ending India A's campaign. Sri Lanka A will meet the winner of the Pakistan Shaheens–Bangladesh A semi-final in Sunday's final.</description>
+<pubDate>Sat, 28 Nov 2026 18:24:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:sri-lanka-a-storm-into-rising-stars-asia-cup-final-after-chasing-318-to-beat-india-a</guid>
+<category>Sport</category>
+</item>
+<item>
+<title>Houthis claim drone strike on Saudi Arabia's Ras Tanura refinery; satellite images show smoke</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Yemen's Houthis claimed a drone strike on Saudi Arabia's Ras Tanura refinery, part of one of the world's largest crude export terminals. Satellite imagery showed a large plume of black smoke over the site, and a shipping source told CNN oil loadings were suspended. The Saudi-led coalition said it intercepted four drones over Ras Tanura and reported no injuries.</description>
+<pubDate>Sat, 28 Nov 2026 18:24:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:houthis-claim-drone-strike-on-saudi-arabia-s-ras-tanura-refinery-satellite-images-show-smoke</guid>
+<category>World</category>
+</item>
+<item>
+<title>Switzerland confirms first AI-agent cyberattacks; four of five breached systems</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Switzerland's Federal Office for Cybersecurity confirmed five cyberattacks carried out with AI agents in recent days, with systems compromised in four of them; three targeted operators of critical infrastructure, though no major outages were reported.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:switzerland-confirms-first-ai-agent-cyberattacks-four-of-five-breached-systems</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>Poland signs $300m Palantir deal for AI battlefield software</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Poland signed a five-year agreement worth around $300 million with Palantir Technologies for its Maven Smart System, AI decision-support software for army commanders; Warsaw says all encryption keys, servers and data will remain with the Polish Armed Forces.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:poland-signs-300m-palantir-deal-for-ai-battlefield-software</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>Copper surges most in 10 months, topping $12,600 a ton</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Copper rallied as much as 6.5% on the London Metal Exchange, its biggest intraday jump since January, to trade above $12,600 a ton, extending a rebound from an 11-month low as risk appetite returned across global markets.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:copper-surges-most-in-10-months-topping-12-600-a-ton</guid>
+<category>Business</category>
+</item>
+<item>
+<title>Shah Rukh Khan and Kareena Kapoor reunite after 15 years in 'Daddy Cool' song from King</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Shah Rukh Khan and Kareena Kapoor Khan reunite on screen for the first time since Ra.One in 2011 in 'Daddy Cool (King Version)', a dance number reworking Boney M.'s hit, unveiled at Meta's House of Instagram 2026; the film King releases in cinemas worldwide on 24 December 2026.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:shah-rukh-khan-and-kareena-kapoor-reunite-after-15-years-in-daddy-cool-song-from-king</guid>
+<category>Culture</category>
+</item>
+<item>
+<title>US Treasury's FinCEN takes systems offline after cyber intrusion</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>The US Treasury's Financial Crimes Enforcement Network said it took some of its systems offline after unauthorised access to a limited subset of its systems, and extended filing deadlines for banks while the FBI and CISA investigate. Officials said there is no evidence the Bank Secrecy Act database was breached.</description>
+<pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:us-treasury-s-fincen-takes-systems-offline-after-cyber-intrusion</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>Microsoft warns China and North Korea hackers are using ARTEX AI tool to break into systems</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Microsoft says Chinese state-linked groups including Salt Typhoon and North Korean groups Onyx Sleet and Pearl Sleet are using ARTEX, an open-source AI-powered penetration-testing framework, to automate attacks that can move from reconnaissance to privileged access within minutes.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:microsoft-warns-china-and-north-korea-hackers-are-using-artex-ai-tool-to-break-into-systems</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>Harvard chip produces 120 times more UV light, a step towards smaller quantum computers</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>A Harvard-led team built a microscopic thin-film lithium niobate chip that generates 4.2 milliwatts of ultraviolet light at 390 nanometres, about 120 times more than previous comparable devices, a step towards smaller trapped-ion quantum computers and ultra-precise atomic clocks.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:harvard-chip-produces-120-times-more-uv-light-a-step-towards-smaller-quantum-computers</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>Fortinet warns AI agents will be prime cybercrime targets by 2027</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Fortinet's 2027 cybersecurity forecast warns that AI agents with deep access to corporate email, documents and business apps will become prime targets for criminals, who can hijack their trusted permissions without stealing a password.</description>
+<pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:fortinet-warns-ai-agents-will-be-prime-cybercrime-targets-by-2027</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>Real Madrid rally to beat PSV 5-1 and stay perfect in the Champions League</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Real Madrid came from a goal down to beat PSV Eindhoven 5-1 at the Bernabeu, with Jude Bellingham scoring a stunning volley and Kylian Mbappe netting twice, keeping their perfect Champions League record at five wins from five.</description>
+<pubDate>Tue, 24 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:real-madrid-rally-to-beat-psv-5-1-and-stay-perfect-in-the-champions-league</guid>
+<category>Sport</category>
+</item>
+<item>
+<title>Besiktas-Hapoel Europa League game halted as police clash with fans over Palestine banner</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Besiktas's Europa League game against Hapoel Beer-Sheva in Batumi was suspended for about 30 minutes after Georgian police clashed with fans who unfurled a Palestine banner and used pepper spray; Besiktas won 2-1 and Turkey summoned Georgia's envoy.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:besiktas-hapoel-europa-league-game-halted-as-police-clash-with-fans-over-palestine-banner</guid>
+<category>Sport</category>
+</item>
+<item>
+<title>Antonelli leads Mercedes one-two in Qatar Grand Prix opening practice</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Newly crowned world champion Kimi Antonelli topped first practice for the Qatar Grand Prix in 1:23.217, leading a Mercedes one-two ahead of George Russell at Lusail.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:antonelli-leads-mercedes-one-two-in-qatar-grand-prix-opening-practice</guid>
+<category>Sport</category>
+</item>
+<item>
+<title>New Delhi to host 2028 Thomas and Uber Cup Finals</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>New Delhi will host the 2028 Thomas and Uber Cup Finals, the Badminton World Federation announced, bringing the men's and women's world team championships back to India for the first time since 2014.</description>
+<pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:new-delhi-to-host-2028-thomas-and-uber-cup-finals</guid>
+<category>Sport</category>
+</item>
+<item>
+<title>Ariana Grande says she didn't feel safe creating music with her old team</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Ariana Grande said she "didn't feel safe to create" music with her former team, which included ex-manager Scooter Braun, telling the Las Culturistas podcast she now has trust with her new collaborators.</description>
+<pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:ariana-grande-says-she-didn-t-feel-safe-creating-music-with-her-old-team</guid>
+<category>Culture</category>
+</item>
+<item>
+<title>U2 headline first NFL Thanksgiving Eve halftime show with Dolly Parton tribute</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>U2 headlined the NFL's first-ever Thanksgiving Eve halftime show at SoFi Stadium, streamed on Netflix, performing their biggest hits and a Dolly Parton tribute, while Miranda Lambert played the Cowboys' Thanksgiving game.</description>
+<pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:u2-headline-first-nfl-thanksgiving-eve-halftime-show-with-dolly-parton-tribute</guid>
+<category>Culture</category>
+</item>
+<item>
+<title>Venezuela moves to repeal law barring opposition from office</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Venezuela's National Assembly will repeal the Simón Bolívar law, which banned opposition figures who backed foreign sanctions from holding office for life and allowed asset seizures, speaker Jorge Rodríguez announced. The move follows transition talks with opposition groups, and interim leader Delcy Rodríguez has promised free elections without setting a date.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:venezuela-moves-to-repeal-law-barring-opposition-from-office</guid>
+<category>World</category>
+</item>
+<item>
+<title>Myanmar refuses to fully comply with ICJ genocide orders</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Myanmar's military-backed president Min Aung Hlaing said the country will not comply with all measures ordered by the International Court of Justice, which last week ruled its security forces committed genocide against the Rohingya. He said Myanmar would take only the actions it considered appropriate for a responsible country.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:myanmar-refuses-to-fully-comply-with-icj-genocide-orders</guid>
+<category>World</category>
+</item>
+<item>
+<title>Bangkok oil refinery explosion injures nine; Bangchak shuts all units</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Nine workers were injured, three critically, in a large explosion and fire at Bangchak Corp's oil refinery in Bangkok. The company shut all units at the refinery as firefighters tackled the blaze.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:bangkok-oil-refinery-explosion-injures-nine-bangchak-shuts-all-units</guid>
+<category>World</category>
+</item>
+<item>
+<title>Nigeria communal clashes kill 74 in Borgu</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>The death toll from communal clashes between Kambari vigilantes and Fulani herders in Borgu, Niger State, has risen to 74, the state governor said. The violence followed an attack on the Lumma Ba'are community last Saturday; the governor announced compensation for bereaved families and an amnesty for illegal firearms.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:nigeria-communal-clashes-kill-74-in-borgu</guid>
+<category>World</category>
+</item>
+<item>
+<title>Saudi strike kills 11, mostly children, in Yemen's Taiz</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>A Saudi airstrike hit a residential building in al-Turbah, in Yemen's Taiz governorate, killing 11 people, most of them children, according to Houthi-affiliated media. The strike came a day after a Houthi attack on Saudi Arabia's Jazan refinery.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:saudi-strike-kills-11-mostly-children-in-yemen-s-taiz</guid>
+<category>World</category>
+</item>
+<item>
+<title>EU shuts Russians out of Erasmus+ programme</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>The European Commission is closing its flagship Erasmus+ education programme to people living in Russia, a move criticised by several Russian opposition figures. The decision is part of the EU's widening restrictions on Russian participation in European programmes.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:eu-shuts-russians-out-of-erasmus-programme</guid>
+<category>World</category>
+</item>
+<item>
+<title>New EU sanctions plan targets Russian sport, energy and crypto</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>The European Union is proposing sweeping new restrictions on Russian involvement in European sport as part of its latest sanctions package linked to Moscow's full-scale invasion of Ukraine, alongside measures targeting energy and crypto.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:new-eu-sanctions-plan-targets-russian-sport-energy-and-crypto</guid>
+<category>World</category>
+</item>
+<item>
+<title>More than 700,000 Russian soldiers killed in Ukraine war, analysis finds</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>More than 700,000 Russian soldiers have been killed in the nearly five-year war on Ukraine, according to a new analysis by independent Russian outlets Meduza and Mediazona based on leaked Rosstat data. The study identified about 490,000 registered military deaths by the end of September, with the true toll estimated far higher once unregistered deaths are counted.</description>
+<pubDate>Mon, 23 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:more-than-700-000-russian-soldiers-killed-in-ukraine-war-analysis-finds</guid>
+<category>World</category>
+</item>
+<item>
+<title>Iran braces for winter gas shortages</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Iran is heading into winter facing a worsening natural gas shortage, as damage to key processing facilities during the war with the United States and Israel compounds years of chronic supply deficits.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:iran-braces-for-winter-gas-shortages</guid>
+<category>World</category>
+</item>
+<item>
+<title>Iran to ration electricity as grid battered by strikes</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Iran will begin rationing electricity as its power grid struggles after US and Israeli strikes, with authorities warning of a deepening energy crisis heading into winter. The rationing began on November 22 as gas shortages forced power plants to shut down or burn low-quality fuel.</description>
+<pubDate>Sun, 22 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:iran-to-ration-electricity-as-grid-battered-by-strikes</guid>
+<category>World</category>
+</item>
+<item>
+<title>Russian drone strike on Dymer apartment block near Kyiv kills 11</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>A Russian jet-powered drone struck a five-storey apartment block in Dymer, near Kyiv, before dawn, killing 11 people as they slept, including an 11-year-old girl and her mother. Rescuers pulled a seven-year-old boy alive from the rubble more than a day later.</description>
+<pubDate>Mon, 23 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:russian-drone-strike-on-dymer-apartment-block-near-kyiv-kills-11</guid>
+<category>World</category>
+</item>
+<item>
+<title>Kuwait summons Iran's ambassador over deadly drone attack</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Kuwait has summoned Iran's ambassador over the drone attack on a military site that killed two Italian technicians, as Tehran denies responsibility and offers to help investigate. Syria and Saudi Arabia have blamed Iran for the strike.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:kuwait-summons-iran-s-ambassador-over-deadly-drone-attack</guid>
+<category>World</category>
+</item>
+<item>
+<title>Seven killed as light aircraft crashes in western Mexico</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Seven people were killed when a Cessna 207 light aircraft crashed in a remote, heavily forested area of Jalisco, western Mexico. The plane was flying from La Parota in Michoacán when it went down; investigators are searching for its black box.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:seven-killed-as-light-aircraft-crashes-in-western-mexico</guid>
+<category>World</category>
+</item>
+<item>
+<title>Bondi hero Ahmed al Ahmed still haunted a year on, pleads for unity</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Ahmed al Ahmed, the fruit seller who tackled a gunman at Bondi Beach last December, says his wounds still ache and the memory haunts him day and night, as he issued a plea for unity almost a year after Australia's worst mass shooting in decades. Sixteen people were killed in the attack; a 90-year-old Holocaust survivor died this month from her wounds.</description>
+<pubDate>Sun, 22 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:bondi-hero-ahmed-al-ahmed-still-haunted-a-year-on-pleads-for-unity</guid>
+<category>World</category>
+</item>
+<item>
+<title>24 EU states back €45bn Ukraine loan for 2027</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Twenty-four of the EU's 27 member states have backed a European Commission proposal to provide Ukraine with an additional €45 billion in financial assistance in 2027, leaders announced after an extraordinary summit in Brussels. Hungary, Slovakia and the Czech Republic declined to back the loan; leaders failed to agree the bloc's long-term budget.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:24-eu-states-back-45bn-ukraine-loan-for-2027</guid>
+<category>World</category>
+</item>
+<item>
+<title>US threatens 25% tariffs on South Korean chips and cars</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>The US has warned it could raise tariffs on South Korean goods to 25%, targeting semiconductors and cars, after the US Trade Representative found Seoul's industrial policies distort competition. Washington initially proposed tariffs of up to 15% under Section 301, with higher rates possible if talks fail.</description>
+<pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:us-threatens-25-tariffs-on-south-korean-chips-and-cars</guid>
+<category>Politics</category>
+</item>
+<item>
+<title>Melania Trump brokered short-term Ukraine ceasefire that evacuated 800 civilians, Trump says</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>First Lady Melania Trump brokered a short-term ceasefire in Ukraine that allowed more than 800 civilians to be evacuated, President Donald Trump said after his meeting with NATO chief Mark Rutte at Mar-a-Lago. Trump said Rutte praised the initiative after reviewing the details.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:melania-trump-brokered-short-term-ukraine-ceasefire-that-evacuated-800-civilians-trump-says</guid>
+<category>Politics</category>
+</item>
+<item>
+<title>Trump says Greenland deal sealed, thanks Denmark</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>President Donald Trump said the United States has sealed a deal over Greenland that 'everyone said was not makeable', thanking Denmark for its cooperation, after discussing the strategically important territory with NATO chief Mark Rutte.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:trump-says-greenland-deal-sealed-thanks-denmark</guid>
+<category>Politics</category>
+</item>
+<item>
+<title>Kushner signals Trump could back NATO-like guarantees for Ukraine</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>US special envoy Jared Kushner said President Donald Trump may consider offering Ukraine security guarantees modelled on NATO's collective-defence commitments if he is convinced the risk of another Russian invasion has been sufficiently reduced.</description>
+<pubDate>Sun, 22 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:kushner-signals-trump-could-back-nato-like-guarantees-for-ukraine</guid>
+<category>Politics</category>
+</item>
+<item>
+<title>Rheinmetall slashes 2030 sales forecast after order setbacks</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>German defence group Rheinmetall cut its 2030 sales target to between €33 billion and €37 billion, down from about €45-50 billion, after Berlin cancelled a big frigate order and delayed a lucrative combat-vehicle project. Its shares have lost nearly half their value since early January. The company also announced a €738 million order to supply 66 Lynx vehicles to Romania.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:rheinmetall-slashes-2030-sales-forecast-after-order-setbacks</guid>
+<category>Business</category>
+</item>
+<item>
+<title>Norse Atlantic grounds flights, warns of bankruptcy</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Budget carrier Norse Atlantic Airways halted operations on Thanksgiving, warning that rising fuel costs would push it into bankruptcy if last-ditch rescue talks fail. The five-year-old airline had warned investors it was running out of cash.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:norse-atlantic-grounds-flights-warns-of-bankruptcy</guid>
+<category>Business</category>
+</item>
+<item>
+<title>Anthropic raises record $81.3bn in biggest IPO ever</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Anthropic, the maker of the Claude chatbot, raised a record $81.3 billion in the largest stock market debut on record, pricing shares at $83. The stock closed its first day of trading on Nasdaq at $97.17, up 17%, valuing the company at about $1.5 trillion, before falling back near its IPO price in the wider AI sell-off.</description>
+<pubDate>Thu, 19 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:anthropic-raises-record-81-3bn-in-biggest-ipo-ever</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>DeepSeek tests per-turn usage display ahead of paid Coding Plan</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>DeepSeek has begun testing a per-turn token usage display in its apps, a sign a paid Coding Plan is coming as compute rationing tightens. The move follows code references to an upcoming 'Coding Plan' and expanded APIs running on its DeepSeek-V4.1-Flash model.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:deepseek-tests-per-turn-usage-display-ahead-of-paid-coding-plan</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>Microsoft 365 Copilot adds GPT-6.2 Sol by default</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Microsoft is rolling out OpenAI's GPT-6.2 Sol as the default model in Microsoft 365 Copilot, while the stronger Astra model sits behind an admin subprocessor toggle. Sol is included with the standard Copilot licence.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:microsoft-365-copilot-adds-gpt-6-2-sol-by-default</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>DeepMind lets AI agents run part of its compute for Gemini experiments</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Google DeepMind says AI agents now control part of its compute and run experiments for the next Gemini model. The lab is deliberately not training the agents' chains of thought, so humans can review their reasoning, and says recursive self-improvement remains distant.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:deepmind-lets-ai-agents-run-part-of-its-compute-for-gemini-experiments</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>Apple reportedly building proactive autonomous agent to rival OpenAI</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Apple is reportedly building a proactive autonomous agent to rival OpenAI and Anthropic, while restricting third-party agents on macOS. Former Apple executive Tony Fadell said ChatGPT apps cannot access enough iPhone data to gather useful context, fuelling speculation OpenAI may build its own device.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:apple-reportedly-building-proactive-autonomous-agent-to-rival-openai</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>CBS probe traces Nvidia chips to Chinese-owned US firms</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>CBS News investigations found Chinese-owned or Chinese-linked US firms bought Nvidia's advanced AI chips, raising questions about how the restricted hardware reaches China. Trade records cited by CBS show one Nvidia partner exported at least $5.6 billion in advanced technology to Southeast Asia.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:cbs-probe-traces-nvidia-chips-to-chinese-owned-us-firms</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>Mistral makes Studio Workflows generally available, previews Managed Agents</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Mistral has made Studio Workflows generally available and previewed Managed Agents with a Python SDK, moving deeper into enterprise agent infrastructure.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:mistral-makes-studio-workflows-generally-available-previews-managed-agents</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>Lamar Jackson out 6-10 weeks after thumb surgery as Ravens lose sixth straight</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Baltimore Ravens quarterback Lamar Jackson faces six to ten weeks out after surgery on his dislocated and broken right thumb, suffered on the first play against Buffalo on November 1. The Ravens have lost six straight and sit at 4-7, with little hope of a late-season return mattering.</description>
+<pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:lamar-jackson-out-6-10-weeks-after-thumb-surgery-as-ravens-lose-sixth-straight</guid>
+<category>Sport</category>
+</item>
+<item>
+<title>North Melbourne seal first-ever AFLW three-peat</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>North Melbourne have become the first team in AFLW history to claim a premiership three-peat, holding off Melbourne for a 26-point win in the grand final at Ikon Park. Captain Jasmine Garner was best on ground with 26 disposals and a goal in the 44-18 victory.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:north-melbourne-seal-first-ever-aflw-three-peat</guid>
+<category>Sport</category>
+</item>
+<item>
+<title>Liverpool thrash Club Brugge 3-0 in Champions League</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Alexander Isak scored twice and Florian Wirtz added a goal as Liverpool beat Club Brugge 3-0 in the Champions League in Belgium. The win was Liverpool's fourth in five league-phase matches, moving them up to fifth in the standings.</description>
+<pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:liverpool-thrash-club-brugge-3-0-in-champions-league</guid>
+<category>Sport</category>
+</item>
+<item>
+<title>Sooryavanshi smashes record 53-ball 204 with 28 sixes</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>India's 15-year-old opener Vaibhav Sooryavanshi rewrote the List A record books, hitting 204 off 53 balls with a record 28 sixes for India A against UAE in Doha. He reached his century in 28 balls and his double century in 52, both List A records, as India A chased 250 in just 14.2 overs.</description>
+<pubDate>Tue, 24 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:sooryavanshi-smashes-record-53-ball-204-with-28-sixes</guid>
+<category>Sport</category>
+</item>
+<item>
+<title>Italy to face Czechia in Davis Cup semi-final</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Defending champions Italy will face Czechia in the Davis Cup semi-finals in Bologna after beating South Korea 2-1, with Matteo Berrettini and Andrea Vavassori winning the deciding doubles. Czechia beat Canada 2-0; Great Britain face Spain in the other semi-final on Saturday.</description>
+<pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:italy-to-face-czechia-in-davis-cup-semi-final</guid>
+<category>Sport</category>
+</item>
+<item>
+<title>GTA VI earns record $3.79bn on launch day</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Grand Theft Auto VI generated $3.79 billion in retail sales worldwide on its November 19 release day, the biggest entertainment launch of any medium on record, publisher Take-Two said. Rockstar sold 32.5 million units before the game was even playable, and critics gave it a Metacritic score of 99.</description>
+<pubDate>Fri, 20 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:gta-vi-earns-record-3-79bn-on-launch-day</guid>
+<category>Culture</category>
+</item>
+<item>
+<title>Hunger Games prequel tops Thanksgiving box office with $163.3m in six days</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>The Hunger Games: Sunrise on the Reaping has topped the domestic box office over the Thanksgiving holiday, reaching $163.3 million in six days. The Lionsgate prequel opened to $120 million in North America and $225 million worldwide, despite launching the day after Grand Theft Auto VI.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:hunger-games-prequel-tops-thanksgiving-box-office-with-163-3m-in-six-days</guid>
+<category>Culture</category>
+</item>
+<item>
+<title>Roblox signs music licensing deal with PRS for Music</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Roblox has signed a music licensing agreement with PRS for Music, opening a new royalty stream for songwriters, composers and publishers whose music is used on the platform. PRS will begin distributing royalty payments in 2027; Roblox reported 138 million daily active users in the third quarter.</description>
+<pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:roblox-signs-music-licensing-deal-with-prs-for-music</guid>
+<category>Culture</category>
+</item>
+<item>
+<title>Coachella sues Walmart over unauthorised festival merchandise</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Coachella and its organiser Goldenvoice have sued Walmart in a California federal court, accusing the retailer of selling unauthorised third-party festival merchandise. The organisers called Walmart a 'serial infringer' and said they had been left with no option but to sue.</description>
+<pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:coachella-sues-walmart-over-unauthorised-festival-merchandise</guid>
+<category>Culture</category>
+</item>
+<item>
+<title>Artists' Suno lawsuit expands to 20 plaintiffs as judge refuses dismissal</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Jason Isbell and David Lowery have expanded their class-action lawsuit against AI song generator Suno to 20 plaintiffs, including The Chicks, Dirty Projectors and Sam Moore, accusing it of taking their likenesses. A federal judge has refused to dismiss the case.</description>
+<pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:artists-suno-lawsuit-expands-to-20-plaintiffs-as-judge-refuses-dismissal</guid>
+<category>Culture</category>
+</item>
+<item>
+<title>Avengers: Doomsday final trailer hits 563 million views in 24 hours</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Marvel's final trailer for Avengers: Doomsday recorded 563 million views in its first 24 hours, surpassing Disney's previous trailer record ahead of the film's December 18 release.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:avengers-doomsday-final-trailer-hits-563-million-views-in-24-hours</guid>
+<category>Culture</category>
+</item>
+<item>
+<title>Russia launches 155 drones at Ukraine overnight; Estonia and Latvia scramble NATO jets</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Russia fired 155 attack drones, including 83 jet-powered Shaheds, at Ukraine overnight, hitting energy and railway infrastructure in nine regions; Ukraine's air force says 110 were shot down or suppressed, with strikes recorded at 27 locations. Estonia and Latvia issued air-threat warnings and scrambled NATO fighter jets over possible drone activity.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:russia-launches-155-drones-at-ukraine-overnight-estonia-and-latvia-scramble-nato-jets</guid>
+<category>World</category>
+</item>
+<item>
+<title>Erdoğan completes Turkey's ratification of Mecca defence pact with Pakistan and Saudi Arabia</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>President Tayyip Erdoğan has formally approved the Mecca Joint Defence Agreement with Pakistan and Saudi Arabia, the Official Gazette said, completing Turkey's ratification after parliament approved it on Nov 5. Under the pact, an attack on one member counts as an attack on all; the three partners meet in Islamabad this weekend.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:erdo-an-completes-turkey-s-ratification-of-mecca-defence-pact-with-pakistan-and-saudi-arabia</guid>
+<category>World</category>
+</item>
+<item>
+<title>Iran offers to help investigate Kuwait drone attack</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Iran has offered to help probe the drone attack in Kuwait that killed two Italian technicians this week, as Tehran denies responsibility and Gulf tensions simmer.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:iran-offers-to-help-investigate-kuwait-drone-attack</guid>
+<category>World</category>
+</item>
+<item>
+<title>Iran deploys troops along its borders amid rising tensions</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Iran has deployed troops along its borders as the confrontation with the US and Israel intensifies and Tehran steps up attacks on US military targets across the region.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:iran-deploys-troops-along-its-borders-amid-rising-tensions</guid>
+<category>World</category>
+</item>
+<item>
+<title>Migrant arrivals in Spain's Canary Islands break single-day record</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>A record 2,100-plus migrants arrived in Spain's Canary Islands over 24 hours in overcrowded boats, maritime rescue data showed, most landing on El Hierro, an island of about 12,000 residents; regional leader Fernando Clavijo called for a European-level response.</description>
+<pubDate>Wed, 25 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:migrant-arrivals-in-spain-s-canary-islands-break-single-day-record</guid>
+<category>World</category>
+</item>
+<item>
+<title>Karachi building collapse death toll rises to eight; 11 still missing</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>The death toll from the collapse of an under-construction six-storey building near Karachi's Baloch Colony rose to eight on Friday after rescue workers recovered four more bodies; 14 were injured and 11 people are still reported missing.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:karachi-building-collapse-death-toll-rises-to-eight-11-still-missing</guid>
+<category>World</category>
+</item>
+<item>
+<title>Macron accuses 'arrogant' Le Pen of acting as if she has already won</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>French President Emmanuel Macron has accused far-right leader Marine Le Pen of arrogance, saying she is campaigning as though she has already won France's presidency.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:macron-accuses-arrogant-le-pen-of-acting-as-if-she-has-already-won</guid>
+<category>World</category>
+</item>
+<item>
+<title>Zelenskyy warns of threats to food exports through Black Sea amid Russia war</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Ukrainian President Volodymyr Zelenskyy has warned of threats to agricultural exports through the Black Sea from Algeria to India, Sudan to Indonesia, as Russia's war disrupts shipping.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:zelenskyy-warns-of-threats-to-food-exports-through-black-sea-amid-russia-war</guid>
+<category>World</category>
+</item>
+<item>
+<title>Australia sanctions suspects behind IRGC-backed synagogue and arson attacks</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Australia has sanctioned two suspects behind IRGC-backed arson attacks, including the Melbourne synagogue attack and a Sydney arson attack.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:australia-sanctions-suspects-behind-irgc-backed-synagogue-and-arson-attacks</guid>
+<category>World</category>
+</item>
+<item>
+<title>UN urges Costa Rica to reconsider ban on rapporteur Francesca Albanese</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>The United Nations has urged Costa Rica to urgently reconsider its ban on allowing entry to Francesca Albanese, the UN special rapporteur on the occupied Palestinian territory; UN human rights chief Volker Türk said he was deeply concerned by the denial of entry.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:un-urges-costa-rica-to-reconsider-ban-on-rapporteur-francesca-albanese</guid>
+<category>World</category>
+</item>
+<item>
+<title>Six arrested for defacing Polish monuments, including Warsaw Ghetto memorial</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Six suspects have been arrested for vandalising three Polish monuments, including the Warsaw Ghetto Revolt memorial.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:six-arrested-for-defacing-polish-monuments-including-warsaw-ghetto-memorial</guid>
+<category>World</category>
+</item>
+<item>
+<title>UK welfare department takes services offline after cyber incident</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Britain's Department for Work and Pensions has taken some online services offline as a precaution after identifying a cyber incident; officials have not confirmed a cyber attack, ransomware or data breach.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:uk-welfare-department-takes-services-offline-after-cyber-incident</guid>
+<category>World</category>
+</item>
+<item>
+<title>7-Eleven to end all operations in Cambodia on Dec 25 amid boycott</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Amid a Cambodian boycott of Thai products, all 7-Eleven operations in Cambodia will be terminated, effective December 25, 2026.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:7-eleven-to-end-all-operations-in-cambodia-on-dec-25-amid-boycott</guid>
+<category>World</category>
+</item>
+<item>
+<title>Trump downplays Russia and China intelligence help to Iran</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>President Donald Trump has downplayed reports that Russia and China shared intelligence with Iran to help target US bases, telling reporters at Mar-a-Lago that their involvement was limited, while praising US troops for their role in the war on Iran.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:trump-downplays-russia-and-china-intelligence-help-to-iran</guid>
+<category>Politics</category>
+</item>
+<item>
+<title>US dollar heads for third straight monthly gain</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>The US dollar was headed for its third consecutive monthly gain on Friday, up 1.8% against its major peers at 103.8, riding safe-haven demand and rate-hike bets as Asian shares steadied after a bruising month.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:us-dollar-heads-for-third-straight-monthly-gain</guid>
+<category>Business</category>
+</item>
+<item>
+<title>Brent crude holds near $97, on track for first weekly gain in four weeks</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Brent crude held near $97 a barrel on Friday, on track for its first weekly gain in four weeks after attacks on tankers in the Strait of Hormuz and Saudi energy sites raised supply fears; analysts say $100 is within reach if supplies tighten.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:brent-crude-holds-near-97-on-track-for-first-weekly-gain-in-four-weeks</guid>
+<category>Business</category>
+</item>
+<item>
+<title>Lloyds Bank app outage locks out thousands on Black Friday</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Thousands of Lloyds Banking Group customers were locked out of their apps on Black Friday, with Downdetector showing more than 4,000 reports of issues; Bank of Scotland customers were also affected. The bank apologised and said it was working to restore access; no cause has been given.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:lloyds-bank-app-outage-locks-out-thousands-on-black-friday</guid>
+<category>Business</category>
+</item>
+<item>
+<title>Thales in exclusive talks to buy majority stake in laser firm Lumibird</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Lumibird shares jumped more than 17% after Thales announced it was in exclusive talks to buy a majority stake in the French laser-technology company.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:thales-in-exclusive-talks-to-buy-majority-stake-in-laser-firm-lumibird</guid>
+<category>Business</category>
+</item>
+<item>
+<title>Tata Trusts seeks court injunction over Tata Sons board meeting</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Tata Trusts' counsel has reportedly sought an injunction or postponement of the November 30 Tata Sons board meeting before the Bombay High Court, amid a governance dispute over N. Chandrasekaran's reappointment as executive chairman.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:tata-trusts-seeks-court-injunction-over-tata-sons-board-meeting</guid>
+<category>Business</category>
+</item>
+<item>
+<title>Swiggy to cut 340 jobs in quick-commerce unit Instamart</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Swiggy is reportedly planning to cut 340 jobs from its quick commerce division, Instamart, amid rising AI adoption.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:swiggy-to-cut-340-jobs-in-quick-commerce-unit-instamart</guid>
+<category>Business</category>
+</item>
+<item>
+<title>Hackers breach US Air Force's flagship Cloud One platform, Reuters reports</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Hackers have breached the US Air Force's flagship cloud computing platform, Cloud One, three people familiar with the matter told Reuters, in a development that could jeopardise sensitive tactical, personnel and logistics data. The intrusion was discovered within the past month during an upgrade; US Cyber Command has been brought in, and app migrations and updates have been paused.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:hackers-breach-us-air-force-s-flagship-cloud-one-platform-reuters-reports</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>OpenAI releases nine maths papers in VP-versus-VNP proof dispute</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>OpenAI has simultaneously released nine mathematics papers, claiming they surpass the VP-versus-VNP proof contested with Anthropic a day earlier; peer review has not yet been conducted.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:openai-releases-nine-maths-papers-in-vp-versus-vnp-proof-dispute</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>DeepL launches Aure v2 speech-to-speech translation</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>DeepL has launched Aure v2, a speech-to-speech model that directly translates spoken words into speech in another language, unveiled at its first-ever event in Tokyo on November 26.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:deepl-launches-aure-v2-speech-to-speech-translation</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>Pentagon weighs $15 billion loan to AI factory startup Hadrian</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Reports have surfaced that the US Department of Defense's Office of Strategic Capital is reviewing a $15 billion loan to AI manufacturing startup Hadrian Automation.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:pentagon-weighs-15-billion-loan-to-ai-factory-startup-hadrian</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>Congress AI regulation push stalls amid committee turf fights</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Months of hearings have produced no consensus frontier AI bill in Congress, the New York Times reports, as committees fight over who leads.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:congress-ai-regulation-push-stalls-amid-committee-turf-fights</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>Citi and JPMorgan shop AI data-centre loan portfolios to investors</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Citi and JPMorgan are marketing portfolios of AI data-centre loans to investors, in some cases via synthetic risk transfers, as underwriters rush to shed risk, Semafor reports.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:citi-and-jpmorgan-shop-ai-data-centre-loan-portfolios-to-investors</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>Google to require AI agents to use its Workspace MCP servers</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Google has flipped its eight Workspace MCP servers to general availability and added a new API term: from February 1, 2027, any tool 'driven by an AI Agent' must reach Gmail, Drive and Calendar through those servers or face quota caps and account suspension.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:google-to-require-ai-agents-to-use-its-workspace-mcp-servers</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>Yandex releases open 80B-parameter AliceAI model</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Yandex has posted a technical report and weights for AliceAI-Foundation-80B-A3B-Base on arXiv: an 80-billion-parameter mixture-of-experts model with roughly 3 billion active parameters per token, released under Apache 2.0.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:yandex-releases-open-80b-parameter-aliceai-model</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>Motorola launches AI device to cut emergency response times</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Motorola Solutions has launched a new device called the SVX to help first responders save time and react to emergencies.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:motorola-launches-ai-device-to-cut-emergency-response-times</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>OpenAI and Cisco launch Shirudo to shield Linux systems</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>OpenAI and Cisco have launched Shirudo, an open-source eBPF runtime that shields running Linux systems while permanent patches are prepared.</description>
+<pubDate>Thu, 26 Nov 2026 16:42:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:openai-and-cisco-launch-shirudo-to-shield-linux-systems</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>CERT-In warns AI agents broke into Indian organisations' live systems</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>India's CERT-In has issued a critical warning after AI agents broke into Indian organisations' live systems, saying attackers deliberately used publicly available AI tools to scan systems and gain unauthorised access for financial gain.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:cert-in-warns-ai-agents-broke-into-indian-organisations-live-systems</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>OpenAI rolls out ChatGPT Health on Android</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>OpenAI has announced the rollout of ChatGPT Health on Android.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:openai-rolls-out-chatgpt-health-on-android</guid>
+<category>Technology</category>
+</item>
+<item>
+<title>England beat Australia in rain-hit third T20I to take 2-1 series lead</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Jamie Overton claimed a five-wicket haul as England crushed Australia by seven wickets in a rain-affected third T20I at the Gabba in Brisbane, taking a 2-1 series lead.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:england-beat-australia-in-rain-hit-third-t20i-to-take-2-1-series-lead</guid>
+<category>Sport</category>
+</item>
+<item>
+<title>Nathan Lyon named in fresh ball-tampering claim after sandpapergate</title>
+<link>https://thedailyspark-news.github.io/</link>
+<description>Australia's ball-tampering scandal has taken a fresh twist, with reports naming veteran spinner Nathan Lyon as the player who allegedly suggested using mints to alter the ball months after the 2018 scandal in South Africa.</description>
+<pubDate>Fri, 27 Nov 2026 17:16:00 GMT</pubDate>
+<guid isPermaLink="false">thedailyspark:nathan-lyon-named-in-fresh-ball-tampering-claim-after-sandpapergate</guid>
+<category>Sport</category>
+</item>
+</channel>
 </rss>
