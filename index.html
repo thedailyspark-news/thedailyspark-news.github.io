@@ -388,7 +388,7 @@ main{padding:32px 0 65px}.eyebrow{font-size:10px;font-weight:700;letter-spacing:
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}.filters button{font:600 10px var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:9px 15px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}.filters button:hover{border-color:var(--blue);color:var(--blue)}.filters button.active{background:var(--ink);color:#fff}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{min-width:0;cursor:pointer}.frame{overflow:hidden;background:#dce0e5}.card img{width:100%;height:205px;object-fit:cover;display:block;transition:.5s}.card:hover img{transform:scale(1.04)}.card .eyebrow{margin-top:14px}.card h3{font:700 23px/1.15 var(--serif);margin:8px 0}.card p,.feed p{font-size:12px;line-height:1.65;color:var(--muted)}.card .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}.bookmark{margin-top:12px;background:none;border:0;padding:0;font:700 10px var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--blue);cursor:pointer}.bookmark.saved{color:var(--ink)}
 .empty{padding:34px 10px;text-align:center;color:var(--muted);font-size:13px;border:1px dashed var(--line)}.hidden{display:none}
-.undergrid{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:26px;margin-top:34px}.box{border-top:2px solid var(--ink);padding-top:14px;min-width:0}.box h3{font:700 20px var(--serif);margin:0 0 10px}.mostread{list-style:none;margin:0;padding:0}.mostread li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:13px;line-height:1.45}.mostread li:last-child{border-bottom:0}.mostread b{font:800 24px/1 var(--serif);color:var(--blue)}.mostread li:hover span{color:var(--blue)}.brief{list-style:none;margin:0;padding:0;font-size:12.5px;line-height:1.6;color:#39424d}.brief li{padding:8px 0;border-bottom:1px solid var(--line)}.brief li:last-child{border-bottom:0}.boxnote{color:var(--muted);font-size:11px;line-height:1.6;margin:10px 0 0}.pick{font:600 15.5px/1.5 var(--serif);margin:0}
+.undergrid{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:26px;margin-top:34px}.box{border-top:2px solid var(--ink);padding-top:14px;min-width:0}.box h3{font:700 20px var(--serif);margin:0 0 10px}.mostread{list-style:none;margin:0;padding:0}.mostread li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:13px;line-height:1.45}.mostread li:last-child{border-bottom:0}.mostread b{font:800 24px/1 var(--serif);color:var(--blue)}.mostread li img{width:58px;height:44px;object-fit:cover;flex:none;border-radius:3px}.mostread li:hover span{color:var(--blue)}.brief{list-style:none;margin:0;padding:0;font-size:12.5px;line-height:1.6;color:#39424d}.brief li{padding:8px 0;border-bottom:1px solid var(--line)}.brief li:last-child{border-bottom:0}.boxnote{color:var(--muted);font-size:11px;line-height:1.6;margin:10px 0 0}.pick{font:600 15.5px/1.5 var(--serif);margin:0}
 .lower{display:grid;grid-template-columns:1.55fr .8fr;gap:34px;padding-top:34px}.feed{display:grid;grid-template-columns:1fr 145px;gap:18px;padding:18px 0;border-bottom:1px solid var(--line);cursor:pointer}.feed:first-of-type{padding-top:2px}.feed img{width:145px;height:108px;object-fit:cover}.feed h3{font:700 21px/1.18 var(--serif);margin:7px 0}.feed .meta{margin-top:8px}
 .perspective{background:#e9edf4;padding:25px;border-top:4px solid var(--blue);align-self:start}.perspective h2{font:700 29px/1.1 var(--serif);margin:10px 0}.perspective p{font-size:13px;line-height:1.7;color:#4d5865}.quote{font:700 19px/1.4 var(--serif);border-left:2px solid var(--blue);padding-left:15px;margin:22px 0}.op{border-top:1px solid #c6d0df;margin-top:20px;padding-top:18px}.op h3{font:700 19px/1.3 var(--serif);margin:0 0 8px}.op p{margin:0}.byline{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:10px}
 .newsletter{margin-top:35px;background:#172231;color:white;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}.newsletter h2{font:700 30px var(--serif);margin:8px 0}.newsletter p{font-size:12px;line-height:1.7;color:#c4cbd4}.cta{display:flex;gap:10px;flex-wrap:wrap}.nbtn{display:inline-block;background:#b9ccff;color:#14213b;padding:13px 18px;font-weight:700;font-size:10px;letter-spacing:.1em;text-transform:uppercase}.nbtn.ghost{background:transparent;border:1px solid #657181;color:#fff}
@@ -483,11 +483,11 @@ dialog#reader{border:0;padding:0;width:min(760px,94vw);max-height:92vh;backgroun
 <div class="empty hidden" id="emptyState">No stories match that search. Try a different word or clear the filter.</div>
 <div class="undergrid">
 <div class="box"><h3>Most Read</h3><ol class="mostread">
-<li data-open="32" tabindex="0"><b>1</b><span>US clears SpaceX to launch up to 1M orbital data-centre satellites</span></li>
-<li data-open="28" tabindex="0"><b>2</b><span>Huge ‘king tide’ waves batter California’s coast</span></li>
-<li data-open="35" tabindex="0"><b>3</b><span>US to hike tariffs on China, EU, Brazil and others over subsidised factories</span></li>
-<li data-open="37" tabindex="0"><b>4</b><span>New York Thanksgiving Parade postponed over storm — first time in 100 years</span></li>
-<li data-open="33" tabindex="0"><b>5</b><span>Rescuers seek missing Indonesian miners as death toll rises</span></li>
+<li data-open="36" tabindex="0"><b>1</b><span>US clears SpaceX to launch up to 1M orbital data-centre satellites</span></li>
+<li data-open="32" tabindex="0"><b>2</b><span>Huge ‘king tide’ waves batter California’s coast</span></li>
+<li data-open="39" tabindex="0"><b>3</b><span>US to hike tariffs on China, EU, Brazil and others over subsidised factories</span></li>
+<li data-open="41" tabindex="0"><b>4</b><span>New York Thanksgiving Parade postponed over storm — first time in 100 years</span></li>
+<li data-open="37" tabindex="0"><b>5</b><span>Rescuers seek missing Indonesian miners as death toll rises</span></li>
 </ol></div>
 <div class="box"><h3>Today at a glance</h3><ul class="brief">
 <li><strong>Weather &amp; coast:</strong> King tides + storm swell on the US West Coast.</li>
@@ -499,11 +499,11 @@ dialog#reader{border:0;padding:0;width:min(760px,94vw);max-height:92vh;backgroun
 </div></section>
 
 <div class="lower"><section id="world"><div class="sectionhead"><div><div class="eyebrow">Around the world</div><h2>World &amp; Politics</h2></div><a class="more" href="#latest">More coverage ↗</a></div>
-<article class="feed" data-open="36" tabindex="0" role="button"><div><div class="eyebrow">Australia</div><h3>Wildfires raze homes on Australian island</h3><p>Bushfires destroyed homes as residents were urged to leave or shelter, with crews battling fast-moving flames.</p><div class="meta">The Manila Times · 3 min read</div></div><img src="https://images.unsplash.com/photo-1502472584811-0a2f2feb8968?w=800&q=80" alt="Flames of a fire" loading="lazy" decoding="async"></article>
-<article class="feed" id="tech" data-open="184" tabindex="0" role="button"><div><div class="eyebrow">Technology · Finance</div><h3>UK FCA plans to require DeFi platforms to obtain authorisation</h3><p>Britain’s regulator adopts a stricter stance than the US and EU after the $6.3B Binance hack, citing lack of consumer protections.</p><div class="meta">Financial Times via Techmeme · 4 min read</div></div><img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=800&q=80" alt="Stock chart on a trading monitor" loading="lazy" decoding="async"></article>
-<article class="feed" id="business" data-open="185" tabindex="0" role="button"><div><div class="eyebrow">Business · Investing</div><h3>Investors sell older VC stakes at steep discounts and rush to back new AI funds</h3><p>Institutional investors are exiting 2021-vintage funds and piling into new artificial-intelligence vehicles.</p><div class="meta">Financial Times via Techmeme · 4 min read</div></div><img src="https://images.unsplash.com/photo-1528181304800-259b08848526?w=800&q=80" alt="US dollar bills laid flat" loading="lazy" decoding="async"></article>
-<article class="feed" id="sport" data-open="37" tabindex="0" role="button"><div><div class="eyebrow">United States · Culture</div><h3>New York Thanksgiving Parade postponed over storm — first time in 100 years</h3><p>Severe weather forced a historic postponement of one of America’s most-watched holiday traditions.</p><div class="meta">NDTV roundup · 3 min read</div></div><img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800&q=80" alt="Times Square, New York, at night" loading="lazy" decoding="async"></article>
-<article class="feed" id="culture" data-open="38" tabindex="0" role="button"><div><div class="eyebrow">Media &amp; Culture</div><h3>Gaza journalist killed in Israeli strike wins prestigious Rory Peck Prize</h3><p>The award honours freelance camera work in conflict — and this year, a journalist who did not live to receive it.</p><div class="meta">NDTV roundup · 3 min read</div></div><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80" alt="Camera and lens in low light" loading="lazy" decoding="async"></article></section>
+<article class="feed" data-open="40" tabindex="0" role="button"><div><div class="eyebrow">Australia</div><h3>Wildfires raze homes on Australian island</h3><p>Bushfires destroyed homes as residents were urged to leave or shelter, with crews battling fast-moving flames.</p><div class="meta">The Manila Times · 3 min read</div></div><img src="https://images.unsplash.com/photo-1502472584811-0a2f2feb8968?w=800&q=80" alt="Flames of a fire" loading="lazy" decoding="async"></article>
+<article class="feed" id="tech" data-open="188" tabindex="0" role="button"><div><div class="eyebrow">Technology · Finance</div><h3>UK FCA plans to require DeFi platforms to obtain authorisation</h3><p>Britain’s regulator adopts a stricter stance than the US and EU after the $6.3B Binance hack, citing lack of consumer protections.</p><div class="meta">Financial Times via Techmeme · 4 min read</div></div><img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=800&q=80" alt="Stock chart on a trading monitor" loading="lazy" decoding="async"></article>
+<article class="feed" id="business" data-open="189" tabindex="0" role="button"><div><div class="eyebrow">Business · Investing</div><h3>Investors sell older VC stakes at steep discounts and rush to back new AI funds</h3><p>Institutional investors are exiting 2021-vintage funds and piling into new artificial-intelligence vehicles.</p><div class="meta">Financial Times via Techmeme · 4 min read</div></div><img src="https://images.unsplash.com/photo-1528181304800-259b08848526?w=800&q=80" alt="US dollar bills laid flat" loading="lazy" decoding="async"></article>
+<article class="feed" id="sport" data-open="41" tabindex="0" role="button"><div><div class="eyebrow">United States · Culture</div><h3>New York Thanksgiving Parade postponed over storm — first time in 100 years</h3><p>Severe weather forced a historic postponement of one of America’s most-watched holiday traditions.</p><div class="meta">NDTV roundup · 3 min read</div></div><img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800&q=80" alt="Times Square, New York, at night" loading="lazy" decoding="async"></article>
+<article class="feed" id="culture" data-open="42" tabindex="0" role="button"><div><div class="eyebrow">Media &amp; Culture</div><h3>Gaza journalist killed in Israeli strike wins prestigious Rory Peck Prize</h3><p>The award honours freelance camera work in conflict — and this year, a journalist who did not live to receive it.</p><div class="meta">NDTV roundup · 3 min read</div></div><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80" alt="Camera and lens in low light" loading="lazy" decoding="async"></article></section>
 <aside class="perspective" id="opinion"><div class="eyebrow">The perspective · Opinion</div><h2>Context is the beginning of understanding.</h2><p>Headlines tell you what happened. Thoughtful journalism helps explain why it matters — views from The Daily Spark’s editorial desk.</p>
 <article class="op"><h3>When the sea reminds a city who is in charge</h3><p>King tides are predictable. Our preparation for them, too often, is not. Coastal cities know the dates years in advance — the question is whether budgets and building codes act like it.</p><div class="byline">Editorial Board · The Daily Spark</div></article>
 <article class="op"><h3>A million satellites is not just a tech story</h3><p>Clearing a million orbital data-centre satellites is an energy, astronomy and governance decision disguised as a launch licence. The sky is shared infrastructure now.</p><div class="byline">Editorial Board · The Daily Spark</div></article>
@@ -1002,6 +1002,21 @@ ARTICLES = nineSixteenUpdates.concat(ARTICLES);
       if(mt) mt.textContent=srcName(a)+' · '+a.mins;
     })(minis[k],ARTICLES[k+1],k+1);
   }
+  // Most Read — each numbered item gets a thumbnail rendered from its
+  // own story in ARTICLES, looked up by the item's data-open index, so
+  // when a future edition changes the Most Read stories the pictures
+  // follow automatically; no image is written into the list by hand.
+  var mostRead=document.querySelectorAll('.mostread li[data-open]');
+  for(var m=0;m<mostRead.length;m++){
+    (function(li){
+      var a=ARTICLES[parseInt(li.getAttribute('data-open'),10)];
+      if(!a||!a.img) return;
+      var img=document.createElement('img');
+      img.src=a.img; img.alt=a.alt||''; img.loading='lazy'; img.decoding='async';
+      var num=li.querySelector('b');
+      if(num&&num.nextSibling) li.insertBefore(img,num.nextSibling); else li.appendChild(img);
+    })(mostRead[m]);
+  }
   // Breaking ticker — the eight freshest headlines, listed twice so the
   // scrolling loop stays seamless.
   var ticker=document.getElementById('tickerInner');
@@ -1015,6 +1030,11 @@ ARTICLES = nineSixteenUpdates.concat(ARTICLES);
   }
 })();
 
+// Shared HTML escaper for the card renderer and the article reader below.
+// (The hero/ticker renderer above keeps its own copy inside its closure;
+// this top-level one is what render() and openArticle() call — without it
+// render() throws on the first card and no click handler is ever attached.)
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 var cardsEl=document.getElementById('cards');
 var currentFilter='all', currentSearch='';
 function render(){
