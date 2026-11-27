@@ -1111,8 +1111,9 @@ function pickRelated(idx){
   for(var m=0;m<ARTICLES.length && picks.length<6;m++) push(m);
   return picks.slice(0,6);
 }
-function openArticle(i){
+function showArticle(i){
   var a=ARTICLES[i]; if(!a) return;
+  skipRestoreOnce=false;
   if(articleView.hidden) frontScrollY=window.scrollY||window.pageYOffset||0;
   articleContent.innerHTML='<img src="'+esc(a.img)+'" alt="'+esc(a.alt)+'" width="1920" height="1280"><div class="eyebrow" style="margin-top:16px">'+esc(a.kicker)+'</div><h1>'+esc(a.title)+'</h1><div class="meta"><span>'+esc(a.source)+'</span><span>'+esc(a.mins)+'</span><span>'+esc(storyDateText(a))+' edition</span></div>'+a.body.map(function(p){return '<p>'+esc(p)+'</p>';}).join('')+'<p class="article-note">Photo: editorial illustration for this edition. Summary written from the cited source’s reporting in the 27 Nov 2026 snapshot.</p>';
   relatedList.innerHTML=pickRelated(i).map(function(j){
@@ -1125,17 +1126,49 @@ function openArticle(i){
   attachOpen();
   window.scrollTo(0,0);
 }
-function closeArticleView(){
+function hideArticleView(){
   if(articleView.hidden) return;
   articleView.hidden=true;
   frontMain.hidden=false;
   pageFooter.hidden=false;
+  if(skipRestoreOnce){ skipRestoreOnce=false; return; }
   window.scrollTo(0,frontScrollY);
 }
+var skipRestoreOnce=false;
+// Opening a story also pushes a browser-history entry for it, so the
+// phone's back button and the browser's back button step back through
+// the stories read (related stories included) and finally return to the
+// front page — the popstate listener below does the showing/hiding.
+// articleDepth counts how many article entries sit on top of the front
+// page; each pushed state carries its own depth so the count stays
+// right even after the reader moves with the browser buttons.
+// The on-screen "Back to all news" button (and the Escape key) are
+// different on purpose: they jump straight back to the front page in
+// one tap, however many stories were opened in a row — the article
+// view hides at once and history steps back over every article entry
+// pushed since the front page, leaving the stack on the front page.
+var articleDepth=0;
+function openArticle(i){
+  showArticle(i);
+  try{ history.pushState({tds:'article',idx:i,depth:articleDepth+1},''); articleDepth++; }catch(e){}
+}
+function closeArticleView(){
+  if(articleView.hidden) return;
+  var steps=articleDepth;
+  articleDepth=0;
+  hideArticleView();
+  if(steps>0){ try{ history.go(-steps); }catch(e){} }
+}
+window.addEventListener('popstate',function(e){
+  var st=e.state;
+  if(st&&st.tds==='article'&&ARTICLES[st.idx]){ articleDepth=(typeof st.depth==='number')?st.depth:1; showArticle(st.idx); }
+  else { articleDepth=0; hideArticleView(); }
+});
+try{ if('scrollRestoration' in history) history.scrollRestoration='manual'; }catch(e){}
 document.getElementById('backToNews').onclick=closeArticleView;
 document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeArticleView(); });
 document.querySelectorAll('nav a, a.brand').forEach(function(link){
-  link.addEventListener('click',function(){ closeArticleView(); });
+  link.addEventListener('click',function(){ if(!articleView.hidden) skipRestoreOnce=true; closeArticleView(); });
 });
 function attachOpen(){
   document.querySelectorAll('[data-open]').forEach(function(el){
@@ -1151,6 +1184,7 @@ document.getElementById('filters').addEventListener('click',function(e){
 });
 document.getElementById('searchForm').addEventListener('submit',function(e){
   e.preventDefault(); currentSearch=document.getElementById('searchInput').value.trim().toLowerCase(); render();
+  if(!articleView.hidden) skipRestoreOnce=true;
   closeArticleView();
   document.getElementById('latest').scrollIntoView({behavior:'smooth'});
 });
