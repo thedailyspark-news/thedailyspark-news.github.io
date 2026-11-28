@@ -7,6 +7,17 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T15:24:00-08:00</news:publication_date>
+      <news:title>Ireland beat Australia 38-14 to complete November clean sweep</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T15:11:00-08:00</news:publication_date>
       <news:title>Steelers crush Broncos 27-5 in first game after Aaron Rodgers release</news:title>
     </news:news>
@@ -31,6 +42,17 @@
       </news:publication>
       <news:publication_date>2026-11-27T14:31:00-08:00</news:publication_date>
       <news:title>Doha Film Festival concludes as 'A Girl Unknown' wins top prize</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T13:58:00-08:00</news:publication_date>
+      <news:title>Southampton beat Middlesbrough 2-0 in 'Spygate' grudge match</news:title>
     </news:news>
   </url>
   <url>
@@ -1076,28 +1098,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T03:40:00-08:00</news:publication_date>
       <news:title>Russian hybrid attacks could cause 'mass casualty event' in Europe, report warns</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T03:30:00-08:00</news:publication_date>
-      <news:title>Iran braces for winter gas shortages</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T03:30:00-08:00</news:publication_date>
-      <news:title>Xi hosts Oman's Sultan for rare visit to China with Hormuz shipping in focus</news:title>
     </news:news>
   </url>
 </urlset>
