@@ -7,8 +7,52 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-28T08:42:00-08:00</news:publication_date>
+      <news:title>Evidence of deepest explosive volcanic eruption found in Pacific trench</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T08:42:00-08:00</news:publication_date>
+      <news:title>Prosecutors to focus on identifying tokuryū crime group leaders</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T08:42:00-08:00</news:publication_date>
+      <news:title>Takaichi urged to address tax revenue disparities soon</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T22:42:00-08:00</news:publication_date>
       <news:title>Spurs rally to beat Lakers 99-96, advance in NBA Cup</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T22:38:00-08:00</news:publication_date>
+      <news:title>Number of births in Japan rises for the first time in 11 years</news:title>
     </news:news>
   </url>
   <url>
@@ -1054,50 +1098,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T06:00:00-08:00</news:publication_date>
       <news:title>Saudi strike kills 11, mostly children, in Yemen's Taiz</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T06:00:00-08:00</news:publication_date>
-      <news:title>Karachi building collapse death toll rises to eight; 11 still missing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T06:00:00-08:00</news:publication_date>
-      <news:title>Brent crude holds near $97, on track for first weekly gain in four weeks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T06:00:00-08:00</news:publication_date>
-      <news:title>Motorola launches AI device to cut emergency response times</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T06:00:00-08:00</news:publication_date>
-      <news:title>Rohit Sharma returns as Mumbai Indians captain for IPL 2027</news:title>
     </news:news>
   </url>
 </urlset>
