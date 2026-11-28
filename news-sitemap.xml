@@ -7,6 +7,28 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T20:45:00-08:00</news:publication_date>
+      <news:title>US and Israeli attacks damaged Isfahan's historic monuments, Iran's foreign minister says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T20:35:00-08:00</news:publication_date>
+      <news:title>Coalition air strikes hit Mocha power station in Yemen, Houthis say</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T19:13:00-08:00</news:publication_date>
       <news:title>Saudi defences destroy cruise missile heading towards Riyadh</news:title>
     </news:news>
@@ -249,6 +271,17 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T11:50:00-08:00</news:publication_date>
+      <news:title>FedEx cargo jet overruns runway at Miami airport during Thanksgiving rush</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T11:46:00-08:00</news:publication_date>
       <news:title>Los Angeles schools block Google's AI features, consider dropping tech giant's products</news:title>
     </news:news>
@@ -295,6 +328,17 @@
       </news:publication>
       <news:publication_date>2026-11-27T10:28:00-08:00</news:publication_date>
       <news:title>OpenAI countersues Apple, accusing it of stealing trade secrets</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T10:17:00-08:00</news:publication_date>
+      <news:title>Diljit Dosanjh answers Mumbai concert bomb threat with a message of love</news:title>
     </news:news>
   </url>
   <url>
@@ -1054,50 +1098,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T05:00:00-08:00</news:publication_date>
       <news:title>Nathan Lyon named in fresh ball-tampering claim after sandpapergate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:00:00-08:00</news:publication_date>
-      <news:title>Rishabh Pant turns out for Christchurch club match under fake name</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:00:00-08:00</news:publication_date>
-      <news:title>Netflix's 'Cliff Booth' limited release draws fresh criticism</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:00:00-08:00</news:publication_date>
-      <news:title>BBC weighs 'Britflix' iPlayer with ads and rival broadcasters' shows</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:00:00-08:00</news:publication_date>
-      <news:title>US pushed Venezuela, Iraq to consider leaving OPEC</news:title>
     </news:news>
   </url>
 </urlset>
