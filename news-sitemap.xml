@@ -7,6 +7,28 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T22:00:00-08:00</news:publication_date>
+      <news:title>US military repelled drones at RAF base, FT reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T21:57:00-08:00</news:publication_date>
+      <news:title>Japan expected to push for debate on nuclear subs in security document revisions</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T21:15:00-08:00</news:publication_date>
       <news:title>Iran to equip its navy with 'advanced defence systems', defence minister says</news:title>
     </news:news>
@@ -31,6 +53,17 @@
       </news:publication>
       <news:publication_date>2026-11-27T20:35:00-08:00</news:publication_date>
       <news:title>Coalition air strikes hit Mocha power station in Yemen, Houthis say</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T20:13:00-08:00</news:publication_date>
+      <news:title>US military says cyber systems secure after reports of Air Force hack</news:title>
     </news:news>
   </url>
   <url>
@@ -183,6 +216,17 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T15:23:00-08:00</news:publication_date>
+      <news:title>UK's Princess Catherine fights back tears over children's cancer support</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T15:18:00-08:00</news:publication_date>
       <news:title>Linus Ullmark makes NHL history as Senators rout Lightning 6-2</news:title>
     </news:news>
@@ -260,6 +304,17 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T14:22:00-08:00</news:publication_date>
+      <news:title>Darnold to start for Seahawks against 49ers after two-game absence</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T14:21:00-08:00</news:publication_date>
       <news:title>US-led consortium agrees to buy Lukoil's international assets in $10bn share swap</news:title>
     </news:news>
@@ -315,6 +370,17 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T12:48:00-08:00</news:publication_date>
+      <news:title>Prosecutors seek 25-year sentence for Canada suicide poison seller</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T12:39:00-08:00</news:publication_date>
       <news:title>Putin unveils new nuclear-powered submarine Perm with hypersonic missiles</news:title>
     </news:news>
@@ -339,6 +405,17 @@
       </news:publication>
       <news:publication_date>2026-11-27T12:28:00-08:00</news:publication_date>
       <news:title>Israeli strike on Gaza MSF clinic kills two guards, aid group says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T12:28:00-08:00</news:publication_date>
+      <news:title>Paraguay ex-minister arrested in latest bank failure fallout</news:title>
     </news:news>
   </url>
   <url>
@@ -460,6 +537,17 @@
       </news:publication>
       <news:publication_date>2026-11-27T09:45:00-08:00</news:publication_date>
       <news:title>Russian military flotilla bound for Libya turns around after warship sunk, sources say</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T09:42:00-08:00</news:publication_date>
+      <news:title>Man dressed as Jesus Christ interrupts Portuguese Parliament budget debate</news:title>
     </news:news>
   </url>
   <url>
@@ -1010,94 +1098,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T05:45:00-08:00</news:publication_date>
       <news:title>Dubai's benchmark stock index erases wartime losses</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:40:00-08:00</news:publication_date>
-      <news:title>Hackers breach US Air Force's flagship Cloud One platform, Reuters reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:30:00-08:00</news:publication_date>
-      <news:title>Venezuela moves to repeal law barring opposition from office</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:30:00-08:00</news:publication_date>
-      <news:title>Swiggy to cut 340 jobs in quick-commerce unit Instamart</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:30:00-08:00</news:publication_date>
-      <news:title>'Ramayana' enters Oscars 2027 race for best visual effects</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:30:00-08:00</news:publication_date>
-      <news:title>China's industrial profit surged in October despite headwinds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:15:00-08:00</news:publication_date>
-      <news:title>Russia passes record defence budget since Soviet era</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:15:00-08:00</news:publication_date>
-      <news:title>Inflation slides in France and Spain on declining fuel prices</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:05:00-08:00</news:publication_date>
-      <news:title>AFP hit by cyberattack, shuts down content platform</news:title>
     </news:news>
   </url>
 </urlset>
