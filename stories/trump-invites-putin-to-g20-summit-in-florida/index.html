@@ -139,6 +139,8 @@ main[hidden],footer[hidden]{display:none}
 :focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 @media(max-width:850px){.hero-grid,.lower{grid-template-columns:1fr}.hero{min-height:430px}.cards{grid-template-columns:repeat(2,1fr)}.undergrid{grid-template-columns:1fr}.newsletter{grid-template-columns:1fr}}
 @media(max-width:560px){.wrap{width:calc(100% - 30px)}.mast{padding:20px 0}.brand{font-size:44px}nav .wrap{display:block}.links{gap:21px}.links a{padding:14px 0}.search{width:100%;margin:0 0 8px}.hero{min-height:455px}.hero h1{font-size:37px}.cards{grid-template-columns:1fr}.card img{height:220px}.feed{grid-template-columns:1fr 100px;gap:12px}.feed img{width:100px;height:94px}.feed h3{font-size:18px}.newsletter{padding:23px 18px}.foot{align-items:flex-start;flex-direction:column}.top span:last-child{display:none}}
+.maint-banner{background:#f5c542;color:#332a00;text-align:center;font:600 12px/1.5 var(--sans);letter-spacing:.02em;padding:9px 14px;display:block}
+.maint-banner[hidden]{display:none}
 
 
 </style>
@@ -162,9 +164,15 @@ a.rel{text-decoration:none;color:inherit}
 .rel .meta{display:flex;gap:8px;flex-wrap:wrap}
 .rel:hover h4{color:var(--blue)}
 @media(max-width:850px){.article-layout{grid-template-columns:1fr}}
+
+/* Maintenance banner (user rule, 2026-11-28). */
+.maint-banner{background:#f5c542;color:#332a00;text-align:center;font:600 12px/1.5 var(--sans);letter-spacing:.02em;padding:9px 14px;display:block}
+.maint-banner[hidden]{display:none}
 </style>
 </head>
 <body>
+<div id="maintBanner" class="maint-banner" hidden>Site maintenance in progress — some pages may not open properly right now. Please check back shortly.</div>
+<script>var MAINTENANCE = true; if (window.MAINTENANCE) { var b = document.getElementById('maintBanner'); if (b) b.hidden = false; }</script>
 <header class="wrap mast"><div><a class="brand" href="https://thedailyspark-news.github.io/">THE DAILY <span>SPARK</span></a><div class="tag">A sharper view of a changing world</div><div class="edition">Los Angeles, California<br>Thursday, 26 Nov 2026, 4:30 PM PT</div></div>
 <div class="headjoin" id="account">
 <h3>Join The Daily Spark</h3>
@@ -196,10 +204,10 @@ a.rel{text-decoration:none;color:inherit}
 <h2>Related stories</h2>
 <p class="relsub">More coverage from this edition — the same section first, then the stories readers keep coming back to, however old.</p>
 <div>
+<a class="rel" href="https://thedailyspark-news.github.io/stories/kharge-accuses-modi-govt-of-pushing-delimitation-to-retain-power/"><img src="https://images.unsplash.com/photo-1583608563020-9772ff491a8c?w=800&amp;q=80" alt="Rashtrapati Bhavan, New Delhi" loading="lazy" decoding="async"><div><div class="eyebrow">World • India</div><h4>Kharge accuses Modi govt of pushing delimitation to retain power</h4><div class="meta"><span>ANI</span><span>Saturday, 28 Nov 2026</span><span>3 min read</span></div></div></a>
+<a class="rel" href="https://thedailyspark-news.github.io/stories/several-students-killed-after-blast-at-afghanistan-school/"><img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800&amp;q=80" alt="Stack of colourful school books" loading="lazy" decoding="async"><div><div class="eyebrow">World • Afghanistan</div><h4>Several students killed after blast at Afghanistan school</h4><div class="meta"><span>WION</span><span>Saturday, 28 Nov 2026</span><span>3 min read</span></div></div></a>
 <a class="rel" href="https://thedailyspark-news.github.io/stories/evidence-of-deepest-explosive-volcanic-eruption-found-in-pacific-trench/"><img src="https://images.unsplash.com/photo-1509023464722-18d996393ca8?w=800&amp;q=80" alt="Deep ocean waters of the Pacific" loading="lazy" decoding="async"><div><div class="eyebrow">World • Pacific Ocean</div><h4>Evidence of deepest explosive volcanic eruption found in Pacific trench</h4><div class="meta"><span>The Japan Times</span><span>Saturday, 28 Nov 2026</span><span>3 min read</span></div></div></a>
 <a class="rel" href="https://thedailyspark-news.github.io/stories/prosecutors-to-focus-on-identifying-tokury-crime-group-leaders/"><img src="https://images.unsplash.com/photo-1436450412740-6b988f486c6b?w=800&amp;q=80" alt="City street in Tokyo, Japan" loading="lazy" decoding="async"><div><div class="eyebrow">World • Japan</div><h4>Prosecutors to focus on identifying tokuryū crime group leaders</h4><div class="meta"><span>The Japan Times</span><span>Saturday, 28 Nov 2026</span><span>3 min read</span></div></div></a>
-<a class="rel" href="https://thedailyspark-news.github.io/stories/uk-benefits-system-offline-after-dwp-cyber-incident-services-down-into-the/"><img src="https://images.unsplash.com/photo-1614064642261-3ccbfafa481b?w=800&amp;q=80" alt="Open padlock on a laptop keyboard" loading="lazy" decoding="async"><div><div class="eyebrow">World • United Kingdom</div><h4>UK benefits system offline after DWP cyber incident; services down into the weekend</h4><div class="meta"><span>The Times</span><span>Saturday, 28 Nov 2026</span><span>4 min read</span></div></div></a>
-<a class="rel" href="https://thedailyspark-news.github.io/stories/seven-shot-including-two-teens-at-birthday-party-at-louisville-s-mellwood-art/"><img src="https://images.unsplash.com/photo-1606022831434-91293aebf25a?w=800&amp;q=80" alt="Police car with flashing red and blue lights at night" loading="lazy" decoding="async"><div><div class="eyebrow">World • United States</div><h4>Seven shot, including two teens, at birthday party at Louisville&#x27;s Mellwood Art Center</h4><div class="meta"><span>Times Now</span><span>Friday, 27 Nov 2026</span><span>3 min read</span></div></div></a>
 </div>
 </aside>
 </div>
