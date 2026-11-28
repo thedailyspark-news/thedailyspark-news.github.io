@@ -7,6 +7,28 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T22:42:00-08:00</news:publication_date>
+      <news:title>Spurs rally to beat Lakers 99-96, advance in NBA Cup</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T22:08:00-08:00</news:publication_date>
+      <news:title>Pakistan, Qatar facilitating exchange of messages between Iran and US, envoy says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T22:00:00-08:00</news:publication_date>
       <news:title>US military repelled drones at RAF base, FT reports</news:title>
     </news:news>
@@ -31,6 +53,17 @@
       </news:publication>
       <news:publication_date>2026-11-27T21:15:00-08:00</news:publication_date>
       <news:title>Iran to equip its navy with 'advanced defence systems', defence minister says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T20:57:00-08:00</news:publication_date>
+      <news:title>El Niño-linked deluges flood cities in Peru, Ecuador</news:title>
     </news:news>
   </url>
   <url>
@@ -117,6 +150,17 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T18:02:00-08:00</news:publication_date>
+      <news:title>WWE star Bronson Reed dies at 38 due to 'medical complications'</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T17:40:00-08:00</news:publication_date>
       <news:title>Euro-Med Monitor accuses Israel of 'systematic targeting' of humanitarian workers</news:title>
     </news:news>
@@ -185,6 +229,17 @@
       </news:publication>
       <news:publication_date>2026-11-27T16:21:00-08:00</news:publication_date>
       <news:title>Netanyahu weighs offering Eisenkot rotating PM deal amid coalition deadlock</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T16:06:00-08:00</news:publication_date>
+      <news:title>US Black Friday online sales to cross $13 billion, Adobe says</news:title>
     </news:news>
   </url>
   <url>
@@ -667,6 +722,17 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T08:06:00-08:00</news:publication_date>
+      <news:title>Singapore 'engaging' firms after US chip curbs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T08:03:00-08:00</news:publication_date>
       <news:title>Renée Slegers leaves Arsenal Women after poor start to season</news:title>
     </news:news>
@@ -1032,72 +1098,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T06:00:00-08:00</news:publication_date>
       <news:title>Netflix unveils JonBenét Ramsey drama starring Melissa McCarthy and Clive Owen</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T06:00:00-08:00</news:publication_date>
-      <news:title>'Line of Duty' to return for seventh season</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T06:00:00-08:00</news:publication_date>
-      <news:title>Silver jumps more than 9% as gold rallies with AI trade rebound</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T06:00:00-08:00</news:publication_date>
-      <news:title>Chinese chip stocks post record one-day gain as Beijing pledges market support</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:50:00-08:00</news:publication_date>
-      <news:title>George Russell not interested in war of words with Max Verstappen after 'amusing' spat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:45:00-08:00</news:publication_date>
-      <news:title>French and Bulgarian leaders condemn fan violence before Marseille-Levski Europa League tie</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:45:00-08:00</news:publication_date>
-      <news:title>Dubai's benchmark stock index erases wartime losses</news:title>
     </news:news>
   </url>
 </urlset>
