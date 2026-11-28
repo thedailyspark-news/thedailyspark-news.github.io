@@ -40,8 +40,52 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T14:44:00-08:00</news:publication_date>
+      <news:title>ACLU seeks court order blocking Trump administration efforts to unmask ICE critics on social media</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T14:33:00-08:00</news:publication_date>
+      <news:title>Kenyan starvation cult leader guilty of manslaughter over 123 deaths</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T14:31:00-08:00</news:publication_date>
       <news:title>Doha Film Festival concludes as 'A Girl Unknown' wins top prize</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T14:21:00-08:00</news:publication_date>
+      <news:title>US-led consortium agrees to buy Lukoil's international assets in $10bn share swap</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T14:02:00-08:00</news:publication_date>
+      <news:title>NY Senate leader Andrea Stewart-Cousins, first woman in the role, dies at 76</news:title>
     </news:news>
   </url>
   <url>
@@ -84,8 +128,30 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T12:31:00-08:00</news:publication_date>
+      <news:title>UN warns hunger to worsen in 16 global hotspots as famine threatens parts of Africa</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T12:28:00-08:00</news:publication_date>
       <news:title>Israeli strike on Gaza MSF clinic kills two guards, aid group says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T11:46:00-08:00</news:publication_date>
+      <news:title>Los Angeles schools block Google's AI features, consider dropping tech giant's products</news:title>
     </news:news>
   </url>
   <url>
@@ -251,6 +317,17 @@
       </news:publication>
       <news:publication_date>2026-11-27T08:15:00-08:00</news:publication_date>
       <news:title>Russian strikes hit railways and energy infrastructure in nine Ukrainian regions overnight, killing one</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T08:10:00-08:00</news:publication_date>
+      <news:title>Biden memoir sells about 21,000 copies in first week, far short of Obama and Clinton books</news:title>
     </news:news>
   </url>
   <url>
@@ -1021,83 +1098,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T04:00:00-08:00</news:publication_date>
       <news:title>Macron accuses 'arrogant' Le Pen of acting as if she has already won</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T04:00:00-08:00</news:publication_date>
-      <news:title>Thales in exclusive talks to buy majority stake in laser firm Lumibird</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T04:00:00-08:00</news:publication_date>
-      <news:title>Yandex releases open 80B-parameter AliceAI model</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T04:00:00-08:00</news:publication_date>
-      <news:title>England beat Australia in rain-hit third T20I to take 2-1 series lead</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T04:00:00-08:00</news:publication_date>
-      <news:title>Major Russian oil hub on fire after strike, NASA data show</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T04:00:00-08:00</news:publication_date>
-      <news:title>MiniMax launches H3 family with flagship H3 video model</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T03:53:00-08:00</news:publication_date>
-      <news:title>Iran releases AI video threatening Amazon, Microsoft, SpaceX over alleged US military links</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T03:45:00-08:00</news:publication_date>
-      <news:title>Zelenskyy warns of threats to food exports through Black Sea amid Russia war</news:title>
     </news:news>
   </url>
 </urlset>
