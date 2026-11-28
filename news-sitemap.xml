@@ -62,8 +62,30 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T13:36:00-08:00</news:publication_date>
+      <news:title>Füllkrug's late strike rescues Bremen in 3-3 thriller with Gladbach</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T12:39:00-08:00</news:publication_date>
       <news:title>Putin unveils new nuclear-powered submarine Perm with hypersonic missiles</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T12:28:00-08:00</news:publication_date>
+      <news:title>Israeli strike on Gaza MSF clinic kills two guards, aid group says</news:title>
     </news:news>
   </url>
   <url>
@@ -262,6 +284,17 @@
       </news:publication>
       <news:publication_date>2026-11-27T07:54:00-08:00</news:publication_date>
       <news:title>Activists block Berlin Amazon warehouse over Israel ties</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T07:49:00-08:00</news:publication_date>
+      <news:title>MDA Space completes $620m acquisition of Blue Canyon Technologies</news:title>
     </news:news>
   </url>
   <url>
@@ -1065,39 +1098,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T03:45:00-08:00</news:publication_date>
       <news:title>Zelenskyy warns of threats to food exports through Black Sea amid Russia war</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T03:45:00-08:00</news:publication_date>
-      <news:title>Thousands protest Czech government's public media overhaul after rushed vote</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T03:45:00-08:00</news:publication_date>
-      <news:title>Chinese AI chips to jump nearly sixfold by 2030, UBS says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T03:40:00-08:00</news:publication_date>
-      <news:title>Russian hybrid attacks could cause 'mass casualty event' in Europe, report warns</news:title>
     </news:news>
   </url>
 </urlset>
