@@ -139,6 +139,8 @@ main[hidden],footer[hidden]{display:none}
 :focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 @media(max-width:850px){.hero-grid,.lower{grid-template-columns:1fr}.hero{min-height:430px}.cards{grid-template-columns:repeat(2,1fr)}.undergrid{grid-template-columns:1fr}.newsletter{grid-template-columns:1fr}}
 @media(max-width:560px){.wrap{width:calc(100% - 30px)}.mast{padding:20px 0}.brand{font-size:44px}nav .wrap{display:block}.links{gap:21px}.links a{padding:14px 0}.search{width:100%;margin:0 0 8px}.hero{min-height:455px}.hero h1{font-size:37px}.cards{grid-template-columns:1fr}.card img{height:220px}.feed{grid-template-columns:1fr 100px;gap:12px}.feed img{width:100px;height:94px}.feed h3{font-size:18px}.newsletter{padding:23px 18px}.foot{align-items:flex-start;flex-direction:column}.top span:last-child{display:none}}
+.maint-banner{background:#f5c542;color:#332a00;text-align:center;font:600 12px/1.5 var(--sans);letter-spacing:.02em;padding:9px 14px;display:block}
+.maint-banner[hidden]{display:none}
 
 
 </style>
@@ -162,9 +164,15 @@ a.rel{text-decoration:none;color:inherit}
 .rel .meta{display:flex;gap:8px;flex-wrap:wrap}
 .rel:hover h4{color:var(--blue)}
 @media(max-width:850px){.article-layout{grid-template-columns:1fr}}
+
+/* Maintenance banner (user rule, 2026-11-28). */
+.maint-banner{background:#f5c542;color:#332a00;text-align:center;font:600 12px/1.5 var(--sans);letter-spacing:.02em;padding:9px 14px;display:block}
+.maint-banner[hidden]{display:none}
 </style>
 </head>
 <body>
+<div id="maintBanner" class="maint-banner" hidden>Site maintenance in progress — some pages may not open properly right now. Please check back shortly.</div>
+<script>var MAINTENANCE = true; if (window.MAINTENANCE) { var b = document.getElementById('maintBanner'); if (b) b.hidden = false; }</script>
 <header class="wrap mast"><div><a class="brand" href="https://thedailyspark-news.github.io/">THE DAILY <span>SPARK</span></a><div class="tag">A sharper view of a changing world</div><div class="edition">Los Angeles, California<br>Thursday, 26 Nov 2026, 9:00 PM PT</div></div>
 <div class="headjoin" id="account">
 <h3>Join The Daily Spark</h3>
@@ -196,10 +204,10 @@ a.rel{text-decoration:none;color:inherit}
 <h2>Related stories</h2>
 <p class="relsub">More coverage from this edition — the same section first, then the stories readers keep coming back to, however old.</p>
 <div>
+<a class="rel" href="https://thedailyspark-news.github.io/stories/huawei-readies-ai-memory-design-with-twice-the-data-pins-of-today-s-hbm/"><img src="https://images.unsplash.com/photo-1494083306499-e22e4a457632?w=800&amp;q=80" alt="Computer processor chip held by tweezers" loading="lazy" decoding="async"><div><div class="eyebrow">Technology • Chips</div><h4>Huawei readies AI memory design with twice the data pins of today&#x27;s HBM</h4><div class="meta"><span>Bloomberg</span><span>Saturday, 28 Nov 2026</span><span>3 min read</span></div></div></a>
+<a class="rel" href="https://thedailyspark-news.github.io/stories/south-korea-breaks-ground-on-major-ai-data-center/"><img src="https://images.unsplash.com/photo-1472696599328-db2570cd2021?w=800&amp;q=80" alt="Blue-lit server room in a data center" loading="lazy" decoding="async"><div><div class="eyebrow">Technology • South Korea</div><h4>South Korea breaks ground on major AI data center</h4><div class="meta"><span>Yonhap</span><span>Saturday, 28 Nov 2026</span><span>3 min read</span></div></div></a>
+<a class="rel" href="https://thedailyspark-news.github.io/stories/germany-and-austria-want-european-majority-ownership-of-tiktok/"><img src="https://images.unsplash.com/photo-1724862936518-ae7fcfc052c1?w=800&amp;q=80" alt="Hand holding a smartphone showing social media app icons including TikTok" loading="lazy" decoding="async"><div><div class="eyebrow">Technology • Europe</div><h4>Germany and Austria want European majority ownership of TikTok</h4><div class="meta"><span>NZZ</span><span>Saturday, 28 Nov 2026</span><span>3 min read</span></div></div></a>
 <a class="rel" href="https://thedailyspark-news.github.io/stories/los-angeles-schools-block-google-s-ai-features-consider-dropping-tech-giant-s/"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800&amp;q=80" alt="A teacher presenting to students seated at desks in a school classroom" loading="lazy" decoding="async"><div><div class="eyebrow">Technology • AI</div><h4>Los Angeles schools block Google&#x27;s AI features, consider dropping tech giant&#x27;s products</h4><div class="meta"><span>AP</span><span>Friday, 27 Nov 2026</span><span>5 min read</span></div></div></a>
-<a class="rel" href="https://thedailyspark-news.github.io/stories/openai-countersues-apple-accusing-it-of-stealing-trade-secrets/"><img src="https://images.unsplash.com/photo-1767972463877-b64ba4283cd0?w=800&amp;q=80" alt="A judge&#x27;s gavel" loading="lazy" decoding="async"><div><div class="eyebrow">Technology • AI</div><h4>OpenAI countersues Apple, accusing it of stealing trade secrets</h4><div class="meta"><span>Reuters</span><span>Friday, 27 Nov 2026</span><span>5 min read</span></div></div></a>
-<a class="rel" href="https://thedailyspark-news.github.io/stories/samsung-to-integrate-ai-into-all-its-devices-under-2026-roadmap/"><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&amp;q=80" alt="Smartphone showing its home screen beside a laptop" loading="lazy" decoding="async"><div><div class="eyebrow">Technology • Samsung</div><h4>Samsung to integrate AI into all its devices under 2026 roadmap</h4><div class="meta"><span>Gadgets 360</span><span>Friday, 27 Nov 2026</span><span>2 min read</span></div></div></a>
-<a class="rel" href="https://thedailyspark-news.github.io/stories/openai-rolls-out-chatgpt-health-on-android/"><img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&amp;q=80" alt="Hands typing on a laptop beside a stethoscope" loading="lazy" decoding="async"><div><div class="eyebrow">Technology • Health Tech</div><h4>OpenAI rolls out ChatGPT Health on Android</h4><div class="meta"><span>Gadgets 360</span><span>Friday, 27 Nov 2026</span><span>3 min read</span></div></div></a>
 </div>
 </aside>
 </div>
