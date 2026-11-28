@@ -7,8 +7,41 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T19:13:00-08:00</news:publication_date>
+      <news:title>Saudi defences destroy cruise missile heading towards Riyadh</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T19:06:00-08:00</news:publication_date>
+      <news:title>US CENTCOM rejects Iranian claims over naval operations</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T17:25:00-08:00</news:publication_date>
       <news:title>Fourteen found dead on migrant boat off Spain's Canary Islands</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T16:58:00-08:00</news:publication_date>
+      <news:title>Israel's Eisenkot vows to form new govt within eight days</news:title>
     </news:news>
   </url>
   <url>
@@ -196,6 +229,17 @@
       </news:publication>
       <news:publication_date>2026-11-27T12:28:00-08:00</news:publication_date>
       <news:title>Israeli strike on Gaza MSF clinic kills two guards, aid group says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T12:08:00-08:00</news:publication_date>
+      <news:title>Mecca Alliance nations pledge cooperation against Houthi attacks</news:title>
     </news:news>
   </url>
   <url>
@@ -1054,50 +1098,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T05:00:00-08:00</news:publication_date>
       <news:title>US pushed Venezuela, Iraq to consider leaving OPEC</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:00:00-08:00</news:publication_date>
-      <news:title>Sensex sinks 989 points as Indian equities snap four-week rally</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T04:45:00-08:00</news:publication_date>
-      <news:title>Ethiopia attacks kill civilians as WHO warns health system nears collapse</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T04:45:00-08:00</news:publication_date>
-      <news:title>EU imposes 9.5% anti-dumping duty on steel imports from India, four others</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T04:30:00-08:00</news:publication_date>
-      <news:title>Pentagon weighs $15 billion loan to AI factory startup Hadrian</news:title>
     </news:news>
   </url>
 </urlset>
