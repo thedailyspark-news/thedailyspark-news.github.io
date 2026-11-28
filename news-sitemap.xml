@@ -7,6 +7,17 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T15:11:00-08:00</news:publication_date>
+      <news:title>Steelers crush Broncos 27-5 in first game after Aaron Rodgers release</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T15:02:00-08:00</news:publication_date>
       <news:title>Nottingham Forest beat Chelsea 3-2 as Gibbs-White scores twice</news:title>
     </news:news>
@@ -227,6 +238,17 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T07:54:00-08:00</news:publication_date>
+      <news:title>Activists block Berlin Amazon warehouse over Israel ties</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T07:45:00-08:00</news:publication_date>
       <news:title>Samsung to integrate AI into all its devices under 2026 roadmap</news:title>
     </news:news>
@@ -295,6 +317,17 @@
       </news:publication>
       <news:publication_date>2026-11-27T07:00:00-08:00</news:publication_date>
       <news:title>Kuwait summons Iran's ambassador over deadly drone attack</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T06:54:00-08:00</news:publication_date>
+      <news:title>Hungary will reject EU budget deal that cuts its funding, Magyar says</news:title>
     </news:news>
   </url>
   <url>
@@ -997,6 +1030,17 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T03:53:00-08:00</news:publication_date>
+      <news:title>Iran releases AI video threatening Amazon, Microsoft, SpaceX over alleged US military links</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T03:45:00-08:00</news:publication_date>
       <news:title>Zelenskyy warns of threats to food exports through Black Sea amid Russia war</news:title>
     </news:news>
@@ -1054,50 +1098,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T03:30:00-08:00</news:publication_date>
       <news:title>Xi hosts Oman's Sultan for rare visit to China with Hormuz shipping in focus</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T03:30:00-08:00</news:publication_date>
-      <news:title>Tomlin calls Steelers a 'dumpster fire', says Rodgers was 'beloved'</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T03:15:00-08:00</news:publication_date>
-      <news:title>Poland reports sharp drop in illegal attempts to enter EU via Belarus</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T03:10:00-08:00</news:publication_date>
-      <news:title>Iran deploys troops along its borders amid rising tensions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T03:05:00-08:00</news:publication_date>
-      <news:title>Iran offers to help investigate Kuwait drone attack</news:title>
     </news:news>
   </url>
 </urlset>
