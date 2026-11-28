@@ -139,6 +139,8 @@ main[hidden],footer[hidden]{display:none}
 :focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 @media(max-width:850px){.hero-grid,.lower{grid-template-columns:1fr}.hero{min-height:430px}.cards{grid-template-columns:repeat(2,1fr)}.undergrid{grid-template-columns:1fr}.newsletter{grid-template-columns:1fr}}
 @media(max-width:560px){.wrap{width:calc(100% - 30px)}.mast{padding:20px 0}.brand{font-size:44px}nav .wrap{display:block}.links{gap:21px}.links a{padding:14px 0}.search{width:100%;margin:0 0 8px}.hero{min-height:455px}.hero h1{font-size:37px}.cards{grid-template-columns:1fr}.card img{height:220px}.feed{grid-template-columns:1fr 100px;gap:12px}.feed img{width:100px;height:94px}.feed h3{font-size:18px}.newsletter{padding:23px 18px}.foot{align-items:flex-start;flex-direction:column}.top span:last-child{display:none}}
+.maint-banner{background:#f5c542;color:#332a00;text-align:center;font:600 12px/1.5 var(--sans);letter-spacing:.02em;padding:9px 14px;display:block}
+.maint-banner[hidden]{display:none}
 
 
 </style>
@@ -162,9 +164,15 @@ a.rel{text-decoration:none;color:inherit}
 .rel .meta{display:flex;gap:8px;flex-wrap:wrap}
 .rel:hover h4{color:var(--blue)}
 @media(max-width:850px){.article-layout{grid-template-columns:1fr}}
+
+/* Maintenance banner (user rule, 2026-11-28). */
+.maint-banner{background:#f5c542;color:#332a00;text-align:center;font:600 12px/1.5 var(--sans);letter-spacing:.02em;padding:9px 14px;display:block}
+.maint-banner[hidden]{display:none}
 </style>
 </head>
 <body>
+<div id="maintBanner" class="maint-banner" hidden>Site maintenance in progress — some pages may not open properly right now. Please check back shortly.</div>
+<script>var MAINTENANCE = true; if (window.MAINTENANCE) { var b = document.getElementById('maintBanner'); if (b) b.hidden = false; }</script>
 <header class="wrap mast"><div><a class="brand" href="https://thedailyspark-news.github.io/">THE DAILY <span>SPARK</span></a><div class="tag">A sharper view of a changing world</div><div class="edition">Los Angeles, California<br>Sunday, 22 Nov 2026, 10:00 AM PT</div></div>
 <div class="headjoin" id="account">
 <h3>Join The Daily Spark</h3>
@@ -197,9 +205,9 @@ a.rel{text-decoration:none;color:inherit}
 <p class="relsub">More coverage from this edition — the same section first, then the stories readers keep coming back to, however old.</p>
 <div>
 <a class="rel" href="https://thedailyspark-news.github.io/stories/takaichi-urged-to-address-tax-revenue-disparities-soon/"><img src="https://images.unsplash.com/photo-1554224154-22dec7ec8818?w=800&amp;q=80" alt="Tax documents and a calculator" loading="lazy" decoding="async"><div><div class="eyebrow">Politics • Japan</div><h4>Takaichi urged to address tax revenue disparities soon</h4><div class="meta"><span>The Japan Times</span><span>Saturday, 28 Nov 2026</span><span>2 min read</span></div></div></a>
-<a class="rel" href="https://thedailyspark-news.github.io/stories/no-burqas-30-cap-on-foreign-students-italy-s-new-school-rules-trigger-political/"><img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800&amp;q=80" alt="Empty classroom with desks and a blackboard" loading="lazy" decoding="async"><div><div class="eyebrow">Politics • Italy</div><h4>No burqas, 30% cap on foreign students: Italy&#x27;s new school rules trigger political row</h4><div class="meta"><span>Times Now</span><span>Friday, 27 Nov 2026</span><span>3 min read</span></div></div></a>
-<a class="rel" href="https://thedailyspark-news.github.io/stories/us-senator-urges-congress-to-defund-war-on-iran/"><img src="https://images.unsplash.com/photo-1775521037295-86f750e113dd?w=800&amp;q=80" alt="US Capitol dome" loading="lazy" decoding="async"><div><div class="eyebrow">Politics • United States</div><h4>US senator urges Congress to defund war on Iran</h4><div class="meta"><span>Al Jazeera</span><span>Friday, 27 Nov 2026</span><span>3 min read</span></div></div></a>
-<a class="rel" href="https://thedailyspark-news.github.io/stories/israel-s-eisenkot-vows-to-form-new-govt-within-eight-days/"><img src="https://images.unsplash.com/photo-1608980251313-e928d75671c0?w=800&amp;q=80" alt="The golden Dome of the Rock in Jerusalem under a blue sky" loading="lazy" decoding="async"><div><div class="eyebrow">Politics • Israel</div><h4>Israel&#x27;s Eisenkot vows to form new govt within eight days</h4><div class="meta"><span>Gulf News</span><span>Friday, 27 Nov 2026</span><span>5 min read</span></div></div></a>
+<a class="rel" href="https://thedailyspark-news.github.io/stories/protect-our-neighbors-act-would-let-deportees-petition-for-green-cards/"><img src="https://images.unsplash.com/photo-1763729805496-b5dbf7f00c79?w=800&amp;q=80" alt="Hands signing a document with a blue pen" loading="lazy" decoding="async"><div><div class="eyebrow">Politics • US</div><h4>Protect Our Neighbors Act would let deportees petition for green cards</h4><div class="meta"><span>Newsbytes</span><span>Saturday, 28 Nov 2026</span><span>3 min read</span></div></div></a>
+<a class="rel" href="https://thedailyspark-news.github.io/stories/trump-s-team-holds-december-31-meeting-to-fast-track-federal-projects/"><img src="https://images.unsplash.com/photo-1719947691028-0be6e2dccddd?w=800&amp;q=80" alt="The White House in Washington, DC" loading="lazy" decoding="async"><div><div class="eyebrow">Politics • US</div><h4>Trump&#x27;s team holds December 31 meeting to fast-track federal projects</h4><div class="meta"><span>Newsbytes</span><span>Saturday, 28 Nov 2026</span><span>3 min read</span></div></div></a>
+<a class="rel" href="https://thedailyspark-news.github.io/stories/dmk-backs-centre-s-revised-delimitation-bill-stalin-calls-it-major-victory/"><img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800&amp;q=80" alt="Taj Mahal in India" loading="lazy" decoding="async"><div><div class="eyebrow">Politics • India</div><h4>DMK backs Centre&#x27;s revised delimitation Bill, Stalin calls it &#x27;major victory&#x27;</h4><div class="meta"><span>WION</span><span>Friday, 27 Nov 2026</span><span>4 min read</span></div></div></a>
 </div>
 </aside>
 </div>
