@@ -40,6 +40,17 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T11:26:00-08:00</news:publication_date>
+      <news:title>pCloud confirms password manager hack after suspicious login alerts</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T10:42:00-08:00</news:publication_date>
       <news:title>Russian strike on Nizhyn kills three and injures seven as rescue teams search rubble</news:title>
     </news:news>
@@ -95,6 +106,17 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T09:27:00-08:00</news:publication_date>
+      <news:title>Nvidia's Blackwell chips found at China data centre tied to Alice Huang</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T09:15:00-08:00</news:publication_date>
       <news:title>Israeli attack on Rafah in southern Gaza kills two</news:title>
     </news:news>
@@ -108,6 +130,17 @@
       </news:publication>
       <news:publication_date>2026-11-27T09:13:00-08:00</news:publication_date>
       <news:title>Operation Bear Trap: Ukraine frees 200 sq km and 14 settlements in Kharkiv as Russian casualties hit record</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T09:11:00-08:00</news:publication_date>
+      <news:title>Anthropic shares jump back above $83 IPO price after volatile first week</news:title>
     </news:news>
   </url>
   <url>
@@ -1065,39 +1098,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T03:05:00-08:00</news:publication_date>
       <news:title>Iran offers to help investigate Kuwait drone attack</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T03:00:00-08:00</news:publication_date>
-      <news:title>7-Eleven to end all operations in Cambodia on Dec 25 amid boycott</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T03:00:00-08:00</news:publication_date>
-      <news:title>OpenAI releases nine maths papers in VP-versus-VNP proof dispute</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T03:00:00-08:00</news:publication_date>
-      <news:title>Russia warns UK over G20 presidency after London says Putin won't come to its summit</news:title>
     </news:news>
   </url>
 </urlset>
