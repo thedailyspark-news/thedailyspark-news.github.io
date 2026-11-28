@@ -139,6 +139,8 @@ main[hidden],footer[hidden]{display:none}
 :focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 @media(max-width:850px){.hero-grid,.lower{grid-template-columns:1fr}.hero{min-height:430px}.cards{grid-template-columns:repeat(2,1fr)}.undergrid{grid-template-columns:1fr}.newsletter{grid-template-columns:1fr}}
 @media(max-width:560px){.wrap{width:calc(100% - 30px)}.mast{padding:20px 0}.brand{font-size:44px}nav .wrap{display:block}.links{gap:21px}.links a{padding:14px 0}.search{width:100%;margin:0 0 8px}.hero{min-height:455px}.hero h1{font-size:37px}.cards{grid-template-columns:1fr}.card img{height:220px}.feed{grid-template-columns:1fr 100px;gap:12px}.feed img{width:100px;height:94px}.feed h3{font-size:18px}.newsletter{padding:23px 18px}.foot{align-items:flex-start;flex-direction:column}.top span:last-child{display:none}}
+.maint-banner{background:#f5c542;color:#332a00;text-align:center;font:600 12px/1.5 var(--sans);letter-spacing:.02em;padding:9px 14px;display:block}
+.maint-banner[hidden]{display:none}
 
 
 </style>
@@ -162,9 +164,15 @@ a.rel{text-decoration:none;color:inherit}
 .rel .meta{display:flex;gap:8px;flex-wrap:wrap}
 .rel:hover h4{color:var(--blue)}
 @media(max-width:850px){.article-layout{grid-template-columns:1fr}}
+
+/* Maintenance banner (user rule, 2026-11-28). */
+.maint-banner{background:#f5c542;color:#332a00;text-align:center;font:600 12px/1.5 var(--sans);letter-spacing:.02em;padding:9px 14px;display:block}
+.maint-banner[hidden]{display:none}
 </style>
 </head>
 <body>
+<div id="maintBanner" class="maint-banner" hidden>Site maintenance in progress — some pages may not open properly right now. Please check back shortly.</div>
+<script>var MAINTENANCE = true; if (window.MAINTENANCE) { var b = document.getElementById('maintBanner'); if (b) b.hidden = false; }</script>
 <header class="wrap mast"><div><a class="brand" href="https://thedailyspark-news.github.io/">THE DAILY <span>SPARK</span></a><div class="tag">A sharper view of a changing world</div><div class="edition">Los Angeles, California<br>Friday, 27 Nov 2026, 10:42 PM PT</div></div>
 <div class="headjoin" id="account">
 <h3>Join The Daily Spark</h3>
@@ -196,10 +204,10 @@ a.rel{text-decoration:none;color:inherit}
 <h2>Related stories</h2>
 <p class="relsub">More coverage from this edition — the same section first, then the stories readers keep coming back to, however old.</p>
 <div>
+<a class="rel" href="https://thedailyspark-news.github.io/stories/b-j-davis-takes-over-in-ot-as-creighton-beats-no-22-gonzaga-97-89/"><img src="https://images.unsplash.com/photo-1771882856158-c8e083134ee3?w=800&amp;q=80" alt="Packed basketball arena during a game" loading="lazy" decoding="async"><div><div class="eyebrow">Sport • College Basketball</div><h4>B.J. Davis takes over in OT as Creighton beats No. 22 Gonzaga 97-89</h4><div class="meta"><span>AP</span><span>Saturday, 28 Nov 2026</span><span>3 min read</span></div></div></a>
 <a class="rel" href="https://thedailyspark-news.github.io/stories/columbus-eliminate-miami-and-messi-from-mls-playoffs-with-stoppage-time-winner/"><img src="https://images.unsplash.com/photo-1782355341395-78f9a62428ef?w=800&amp;q=80" alt="Packed soccer stadium with fans beside the pitch" loading="lazy" decoding="async"><div><div class="eyebrow">Sport • MLS</div><h4>Columbus eliminate Miami and Messi from MLS playoffs with stoppage-time winner</h4><div class="meta"><span>ESPN</span><span>Saturday, 28 Nov 2026</span><span>3 min read</span></div></div></a>
 <a class="rel" href="https://thedailyspark-news.github.io/stories/wichita-state-shocks-kentucky-at-rupp-as-pope-is-booed-off-the-floor/"><img src="https://images.unsplash.com/photo-1765924705648-9a0731ac5202?w=800&amp;q=80" alt="Basketball game in a crowded arena at night" loading="lazy" decoding="async"><div><div class="eyebrow">Sport • College Basketball</div><h4>Wichita State shocks Kentucky at Rupp as Pope is booed off the floor</h4><div class="meta"><span>ESPN</span><span>Saturday, 28 Nov 2026</span><span>4 min read</span></div></div></a>
 <a class="rel" href="https://thedailyspark-news.github.io/stories/arch-manning-and-no-5-texas-grind-past-texas-a-m-16-6-to-secure-sec-title-game/"><img src="https://images.unsplash.com/photo-1767584412923-f66fb341a2ce?w=800&amp;q=80" alt="Gillette Stadium with a football field below" loading="lazy" decoding="async"><div><div class="eyebrow">Sport • College Football</div><h4>Arch Manning and No. 5 Texas grind past Texas A&amp;M 16-6 to secure SEC title game spot</h4><div class="meta"><span>AP</span><span>Saturday, 28 Nov 2026</span><span>3 min read</span></div></div></a>
-<a class="rel" href="https://thedailyspark-news.github.io/stories/nba-cup-quarterfinals-set-celtics-pistons-76ers-hawks-spurs-mavericks-grizzlies/"><img src="https://images.unsplash.com/photo-1533923156502-be31530547c4?w=800&amp;q=80" alt="Crowded basketball arena with a large American flag above the court" loading="lazy" decoding="async"><div><div class="eyebrow">Sport • NBA</div><h4>NBA Cup quarterfinals set: Celtics-Pistons, 76ers-Hawks, Spurs-Mavericks, Grizzlies-Trail Blazers</h4><div class="meta"><span>AP</span><span>Saturday, 28 Nov 2026</span><span>4 min read</span></div></div></a>
 </div>
 </aside>
 </div>
