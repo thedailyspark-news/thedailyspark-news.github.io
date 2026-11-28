@@ -5,7 +5,7 @@
   <link>https://thedailyspark-news.github.io/</link>
   <description>Breaking news and top stories — World, US, Middle East, Business, Tech &amp; Sport</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 28 Nov 2026 02:32:19 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 03:03:44 GMT</lastBuildDate>
   <item>
     <title>Ireland beat Australia 38-14 to complete November clean sweep</title>
     <link>https://thedailyspark-news.github.io/</link>
@@ -45,6 +45,14 @@
     <pubDate>Fri, 27 Nov 2026 22:33:00 GMT</pubDate>
     <guid isPermaLink="false">thedailyspark:kenyan-starvation-cult-leader-guilty-of-manslaughter-over-123-deaths</guid>
     <category>World</category>
+  </item>
+  <item>
+    <title>Musetti's double sends Italy past Czechia into fourth straight Davis Cup final</title>
+    <link>https://thedailyspark-news.github.io/</link>
+    <description>Lorenzo Musetti won both his matches as defending champions Italy beat Czechia 2-1 in Bologna on Friday to reach a fourth consecutive Davis Cup final.</description>
+    <pubDate>Fri, 27 Nov 2026 22:33:00 GMT</pubDate>
+    <guid isPermaLink="false">thedailyspark:musetti-s-double-sends-italy-past-czechia-into-fourth-straight-davis-cup-final</guid>
+    <category>Sport</category>
   </item>
   <item>
     <title>Doha Film Festival concludes as 'A Girl Unknown' wins top prize</title>
@@ -268,6 +276,14 @@
     <description>About two dozen pro-Palestinian activists staged a sit-in outside an Amazon warehouse in Berlin on Friday, temporarily blocking its entrances and exits as they accused the US company of supporting Israeli military operations in Gaza.</description>
     <pubDate>Fri, 27 Nov 2026 15:54:00 GMT</pubDate>
     <guid isPermaLink="false">thedailyspark:activists-block-berlin-amazon-warehouse-over-israel-ties</guid>
+    <category>World</category>
+  </item>
+  <item>
+    <title>Iran says tanker hit mine in Strait of Hormuz and its forces fired warning shots at US F-16</title>
+    <link>https://thedailyspark-news.github.io/</link>
+    <description>Iran's Revolutionary Guard navy says a tanker hit naval mines in the Strait of Hormuz and caught fire, and that its air defences fired warning shots at a US F-16 — claims for which there is no independent confirmation.</description>
+    <pubDate>Fri, 27 Nov 2026 15:53:00 GMT</pubDate>
+    <guid isPermaLink="false">thedailyspark:iran-says-tanker-hit-mine-in-strait-of-hormuz-and-its-forces-fired-warning-shots</guid>
     <category>World</category>
   </item>
   <item>
@@ -788,22 +804,6 @@
     <description>The European Commission is closing its flagship Erasmus+ education programme to people living in Russia, a move criticised by several Russian opposition figures. The decision is part of the EU's widening restrictions on Russian participation in European programmes.</description>
     <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
     <guid isPermaLink="false">thedailyspark:eu-shuts-russians-out-of-erasmus-programme</guid>
-    <category>World</category>
-  </item>
-  <item>
-    <title>New EU sanctions plan targets Russian sport, energy and crypto</title>
-    <link>https://thedailyspark-news.github.io/</link>
-    <description>The European Union is proposing sweeping new restrictions on Russian involvement in European sport as part of its latest sanctions package linked to Moscow's full-scale invasion of Ukraine, alongside measures targeting energy and crypto.</description>
-    <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-    <guid isPermaLink="false">thedailyspark:new-eu-sanctions-plan-targets-russian-sport-energy-and-crypto</guid>
-    <category>World</category>
-  </item>
-  <item>
-    <title>Macron accuses 'arrogant' Le Pen of acting as if she has already won</title>
-    <link>https://thedailyspark-news.github.io/</link>
-    <description>French President Emmanuel Macron has accused far-right leader Marine Le Pen of arrogance, saying she is campaigning as though she has already won France's presidency.</description>
-    <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-    <guid isPermaLink="false">thedailyspark:macron-accuses-arrogant-le-pen-of-acting-as-if-she-has-already-won</guid>
     <category>World</category>
   </item>
 </channel>
