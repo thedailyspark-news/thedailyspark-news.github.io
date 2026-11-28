@@ -51,6 +51,17 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T21:27:00-08:00</news:publication_date>
+      <news:title>Eight killed as Peru military helicopter crashes during rescue mission</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T21:15:00-08:00</news:publication_date>
       <news:title>Iran to equip its navy with 'advanced defence systems', defence minister says</news:title>
     </news:news>
@@ -788,6 +799,17 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T07:47:00-08:00</news:publication_date>
+      <news:title>Zelensky calls Trump's 'friend' label for Putin 'strange' and says Patriot delays are costing lives</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T07:45:00-08:00</news:publication_date>
       <news:title>Samsung to integrate AI into all its devices under 2026 roadmap</news:title>
     </news:news>
@@ -1076,28 +1098,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T06:00:00-08:00</news:publication_date>
       <news:title>Rohit Sharma returns as Mumbai Indians captain for IPL 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T06:00:00-08:00</news:publication_date>
-      <news:title>Pankaj Advani becomes first Indian to win Crucible Cup</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T06:00:00-08:00</news:publication_date>
-      <news:title>Netflix unveils JonBenét Ramsey drama starring Melissa McCarthy and Clive Owen</news:title>
     </news:news>
   </url>
 </urlset>
