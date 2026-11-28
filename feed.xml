@@ -5,7 +5,7 @@
   <link>https://thedailyspark-news.github.io/</link>
   <description>Breaking news and top stories — World, US, Middle East, Business, Tech &amp; Sport</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 28 Nov 2026 01:24:42 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 01:58:00 GMT</lastBuildDate>
   <item>
     <title>Ireland beat Australia 38-14 to complete November clean sweep</title>
     <link>https://thedailyspark-news.github.io/</link>
@@ -47,11 +47,27 @@
     <category>Sport</category>
   </item>
   <item>
+    <title>Füllkrug's late strike rescues Bremen in 3-3 thriller with Gladbach</title>
+    <link>https://thedailyspark-news.github.io/</link>
+    <description>Werder Bremen fought back from 3-1 down to draw 3-3 with Borussia Mönchengladbach at the Weserstadion on Friday, Niclas Füllkrug's stoppage-time equaliser — his 11th goal in 11 games — rescuing a point in a six-goal Bundesliga thriller.</description>
+    <pubDate>Fri, 27 Nov 2026 21:36:00 GMT</pubDate>
+    <guid isPermaLink="false">thedailyspark:f-llkrug-s-late-strike-rescues-bremen-in-3-3-thriller-with-gladbach</guid>
+    <category>Sport</category>
+  </item>
+  <item>
     <title>Putin unveils new nuclear-powered submarine Perm with hypersonic missiles</title>
     <link>https://thedailyspark-news.github.io/</link>
     <description>President Vladimir Putin has presided over the flag-raising ceremony for the Perm, a Yasen-M class nuclear-powered submarine that is the first to carry Zircon hypersonic missiles as standard, as Russia presses ahead with modernising its navy.</description>
     <pubDate>Fri, 27 Nov 2026 20:39:00 GMT</pubDate>
     <guid isPermaLink="false">thedailyspark:putin-unveils-new-nuclear-powered-submarine-perm-with-hypersonic-missiles</guid>
+    <category>World</category>
+  </item>
+  <item>
+    <title>Israeli strike on Gaza MSF clinic kills two guards, aid group says</title>
+    <link>https://thedailyspark-news.github.io/</link>
+    <description>Two security guards at a Doctors Without Borders clinic in Gaza City have been killed in an Israeli strike, the aid group said. The Israeli military said the two men were Hamas members; MSF described them as its watchmen colleagues and said the clinic was clearly marked.</description>
+    <pubDate>Fri, 27 Nov 2026 20:28:00 GMT</pubDate>
+    <guid isPermaLink="false">thedailyspark:israeli-strike-on-gaza-msf-clinic-kills-two-guards-aid-group-says</guid>
     <category>World</category>
   </item>
   <item>
@@ -197,6 +213,14 @@
     <pubDate>Fri, 27 Nov 2026 15:54:00 GMT</pubDate>
     <guid isPermaLink="false">thedailyspark:activists-block-berlin-amazon-warehouse-over-israel-ties</guid>
     <category>World</category>
+  </item>
+  <item>
+    <title>MDA Space completes $620m acquisition of Blue Canyon Technologies</title>
+    <link>https://thedailyspark-news.github.io/</link>
+    <description>MDA Space has completed its $620 million all-cash acquisition of Blue Canyon Technologies, the US spacecraft maker formerly part of RTX, in a deal that gives the Canadian group a manufacturing base in the Denver space hub and a route into US defence contracts.</description>
+    <pubDate>Fri, 27 Nov 2026 15:49:00 GMT</pubDate>
+    <guid isPermaLink="false">thedailyspark:mda-space-completes-620m-acquisition-of-blue-canyon-technologies</guid>
+    <category>Business</category>
   </item>
   <item>
     <title>Samsung to integrate AI into all its devices under 2026 roadmap</title>
@@ -780,30 +804,6 @@
     <description>Ukrainian President Volodymyr Zelenskyy has warned of threats to agricultural exports through the Black Sea from Algeria to India, Sudan to Indonesia, as Russia's war disrupts shipping.</description>
     <pubDate>Fri, 27 Nov 2026 11:45:00 GMT</pubDate>
     <guid isPermaLink="false">thedailyspark:zelenskyy-warns-of-threats-to-food-exports-through-black-sea-amid-russia-war</guid>
-    <category>World</category>
-  </item>
-  <item>
-    <title>Thousands protest Czech government's public media overhaul after rushed vote</title>
-    <link>https://thedailyspark-news.github.io/</link>
-    <description>Thousands of people protested against the Czech government's overhaul of public media after parliament rushed through the vote.</description>
-    <pubDate>Fri, 27 Nov 2026 11:45:00 GMT</pubDate>
-    <guid isPermaLink="false">thedailyspark:thousands-protest-czech-government-s-public-media-overhaul-after-rushed-vote</guid>
-    <category>World</category>
-  </item>
-  <item>
-    <title>Chinese AI chips to jump nearly sixfold by 2030, UBS says</title>
-    <link>https://thedailyspark-news.github.io/</link>
-    <description>Chinese AI chips could jump nearly sixfold by 2030, UBS said, as Nvidia's woes mount.</description>
-    <pubDate>Fri, 27 Nov 2026 11:45:00 GMT</pubDate>
-    <guid isPermaLink="false">thedailyspark:chinese-ai-chips-to-jump-nearly-sixfold-by-2030-ubs-says</guid>
-    <category>Technology</category>
-  </item>
-  <item>
-    <title>Russian hybrid attacks could cause 'mass casualty event' in Europe, report warns</title>
-    <link>https://thedailyspark-news.github.io/</link>
-    <description>Russian hybrid attacks could cause a mass-casualty event in Europe, a report has warned, as Moscow steps up sabotage operations across the continent.</description>
-    <pubDate>Fri, 27 Nov 2026 11:40:00 GMT</pubDate>
-    <guid isPermaLink="false">thedailyspark:russian-hybrid-attacks-could-cause-mass-casualty-event-in-europe-report-warns</guid>
     <category>World</category>
   </item>
 </channel>
