@@ -62,6 +62,17 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T14:33:00-08:00</news:publication_date>
+      <news:title>Musetti's double sends Italy past Czechia into fourth straight Davis Cup final</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T14:31:00-08:00</news:publication_date>
       <news:title>Doha Film Festival concludes as 'A Girl Unknown' wins top prize</news:title>
     </news:news>
@@ -361,6 +372,17 @@
       </news:publication>
       <news:publication_date>2026-11-27T07:54:00-08:00</news:publication_date>
       <news:title>Activists block Berlin Amazon warehouse over Israel ties</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T07:53:00-08:00</news:publication_date>
+      <news:title>Iran says tanker hit mine in Strait of Hormuz and its forces fired warning shots at US F-16</news:title>
     </news:news>
   </url>
   <url>
@@ -1076,28 +1098,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T04:00:00-08:00</news:publication_date>
       <news:title>EU shuts Russians out of Erasmus+ programme</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T04:00:00-08:00</news:publication_date>
-      <news:title>New EU sanctions plan targets Russian sport, energy and crypto</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T04:00:00-08:00</news:publication_date>
-      <news:title>Macron accuses 'arrogant' Le Pen of acting as if she has already won</news:title>
     </news:news>
   </url>
 </urlset>
