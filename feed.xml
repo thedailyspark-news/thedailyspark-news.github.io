@@ -5,7 +5,7 @@
   <link>https://thedailyspark-news.github.io/</link>
   <description>Breaking news and top stories — World, US, Middle East, Business, Tech &amp; Sport</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 27 Nov 2026 23:32:58 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 00:20:12 GMT</lastBuildDate>
   <item>
     <title>Nottingham Forest beat Chelsea 3-2 as Gibbs-White scores twice</title>
     <link>https://thedailyspark-news.github.io/</link>
@@ -29,6 +29,14 @@
     <pubDate>Fri, 27 Nov 2026 20:39:00 GMT</pubDate>
     <guid isPermaLink="false">thedailyspark:putin-unveils-new-nuclear-powered-submarine-perm-with-hypersonic-missiles</guid>
     <category>World</category>
+  </item>
+  <item>
+    <title>pCloud confirms password manager hack after suspicious login alerts</title>
+    <link>https://thedailyspark-news.github.io/</link>
+    <description>pCloud has confirmed a cyberattack on its pCloud Pass password manager after users received alerts about unknown devices connecting to their accounts, even with two-factor authentication switched on.</description>
+    <pubDate>Fri, 27 Nov 2026 19:26:00 GMT</pubDate>
+    <guid isPermaLink="false">thedailyspark:pcloud-confirms-password-manager-hack-after-suspicious-login-alerts</guid>
+    <category>Technology</category>
   </item>
   <item>
     <title>Russian strike on Nizhyn kills three and injures seven as rescue teams search rubble</title>
@@ -71,6 +79,14 @@
     <category>World</category>
   </item>
   <item>
+    <title>Nvidia's Blackwell chips found at China data centre tied to Alice Huang</title>
+    <link>https://thedailyspark-news.github.io/</link>
+    <description>Nvidia's most powerful Blackwell AI chips have turned up in a Shanghai data centre linked to Alice Huang, the woman at the centre of a US chip-smuggling controversy, Bloomberg reports.</description>
+    <pubDate>Fri, 27 Nov 2026 17:27:00 GMT</pubDate>
+    <guid isPermaLink="false">thedailyspark:nvidia-s-blackwell-chips-found-at-china-data-centre-tied-to-alice-huang</guid>
+    <category>Technology</category>
+  </item>
+  <item>
     <title>Israeli attack on Rafah in southern Gaza kills two</title>
     <link>https://thedailyspark-news.github.io/</link>
     <description>Two Palestinians were killed and several wounded in an Israeli attack on Rafah in southern Gaza, according to sources at the Nasser Medical Complex, Al Jazeera's liveblog reported.</description>
@@ -85,6 +101,14 @@
     <pubDate>Fri, 27 Nov 2026 17:13:00 GMT</pubDate>
     <guid isPermaLink="false">thedailyspark:operation-bear-trap-ukraine-frees-200-sq-km-and-14-settlements-in-kharkiv-as-rus</guid>
     <category>World</category>
+  </item>
+  <item>
+    <title>Anthropic shares jump back above $83 IPO price after volatile first week</title>
+    <link>https://thedailyspark-news.github.io/</link>
+    <description>Anthropic shares climbed back above their $83 IPO price on Friday, rising nearly 10% as AI stocks rallied in the shortened post-Thanksgiving session.</description>
+    <pubDate>Fri, 27 Nov 2026 17:11:00 GMT</pubDate>
+    <guid isPermaLink="false">thedailyspark:anthropic-shares-jump-back-above-83-ipo-price-after-volatile-first-week</guid>
+    <category>Business</category>
   </item>
   <item>
     <title>Ukraine strikes missile-fuel plant in Russia's Tula region and Novoshakhtinsk refinery as Azov's 'Hell-3' destroys fuel depot</title>
@@ -780,30 +804,6 @@
     <description>Iran has offered to help probe the drone attack in Kuwait that killed two Italian technicians this week, as Tehran denies responsibility and Gulf tensions simmer.</description>
     <pubDate>Fri, 27 Nov 2026 11:05:00 GMT</pubDate>
     <guid isPermaLink="false">thedailyspark:iran-offers-to-help-investigate-kuwait-drone-attack</guid>
-    <category>World</category>
-  </item>
-  <item>
-    <title>7-Eleven to end all operations in Cambodia on Dec 25 amid boycott</title>
-    <link>https://thedailyspark-news.github.io/</link>
-    <description>Amid a Cambodian boycott of Thai products, all 7-Eleven operations in Cambodia will be terminated, effective December 25, 2026.</description>
-    <pubDate>Fri, 27 Nov 2026 11:00:00 GMT</pubDate>
-    <guid isPermaLink="false">thedailyspark:7-eleven-to-end-all-operations-in-cambodia-on-dec-25-amid-boycott</guid>
-    <category>World</category>
-  </item>
-  <item>
-    <title>OpenAI releases nine maths papers in VP-versus-VNP proof dispute</title>
-    <link>https://thedailyspark-news.github.io/</link>
-    <description>OpenAI has simultaneously released nine mathematics papers, claiming they surpass the VP-versus-VNP proof contested with Anthropic a day earlier; peer review has not yet been conducted.</description>
-    <pubDate>Fri, 27 Nov 2026 11:00:00 GMT</pubDate>
-    <guid isPermaLink="false">thedailyspark:openai-releases-nine-maths-papers-in-vp-versus-vnp-proof-dispute</guid>
-    <category>Technology</category>
-  </item>
-  <item>
-    <title>Russia warns UK over G20 presidency after London says Putin won't come to its summit</title>
-    <link>https://thedailyspark-news.github.io/</link>
-    <description>Russia warned Britain of 'serious consequences' if London curtails Moscow's rights when it assumes the G20 presidency in 2027.</description>
-    <pubDate>Fri, 27 Nov 2026 11:00:00 GMT</pubDate>
-    <guid isPermaLink="false">thedailyspark:russia-warns-uk-over-g20-presidency-after-london-says-putin-won-t-come-to-its-su</guid>
     <category>World</category>
   </item>
 </channel>
