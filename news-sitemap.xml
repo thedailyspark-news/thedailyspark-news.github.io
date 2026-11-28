@@ -7,6 +7,17 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T21:15:00-08:00</news:publication_date>
+      <news:title>Iran to equip its navy with 'advanced defence systems', defence minister says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T20:45:00-08:00</news:publication_date>
       <news:title>US and Israeli attacks damaged Isfahan's historic monuments, Iran's foreign minister says</news:title>
     </news:news>
@@ -51,6 +62,39 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T18:50:00-08:00</news:publication_date>
+      <news:title>Seoul monitoring signs of possible visit to China by North Korea's Kim</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T18:20:00-08:00</news:publication_date>
+      <news:title>US senator urges Congress to defund war on Iran</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T17:40:00-08:00</news:publication_date>
+      <news:title>Euro-Med Monitor accuses Israel of 'systematic targeting' of humanitarian workers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T17:25:00-08:00</news:publication_date>
       <news:title>Fourteen found dead on migrant boat off Spain's Canary Islands</news:title>
     </news:news>
@@ -62,8 +106,52 @@
         <news:name>The Daily Spark</news:name>
         <news:language>en</news:language>
       </news:publication>
+      <news:publication_date>2026-11-27T17:20:00-08:00</news:publication_date>
+      <news:title>Yemen's army claims 121 Houthi casualties in 726 attacks in 24 hours</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T17:00:00-08:00</news:publication_date>
+      <news:title>Israeli forces carry out wave of arrests and raids across occupied West Bank</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
       <news:publication_date>2026-11-27T16:58:00-08:00</news:publication_date>
       <news:title>Israel's Eisenkot vows to form new govt within eight days</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T16:40:00-08:00</news:publication_date>
+      <news:title>Maintaining blockade on Iran is 'least bad' option for US, says Republican congressman</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailyspark-news.github.io/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Spark</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T16:21:00-08:00</news:publication_date>
+      <news:title>Netanyahu weighs offering Eisenkot rotating PM deal amid coalition deadlock</news:title>
     </news:news>
   </url>
   <url>
@@ -1010,94 +1098,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T05:05:00-08:00</news:publication_date>
       <news:title>AFP hit by cyberattack, shuts down content platform</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:00:00-08:00</news:publication_date>
-      <news:title>DeepSeek tests per-turn usage display ahead of paid Coding Plan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:00:00-08:00</news:publication_date>
-      <news:title>DeepMind lets AI agents run part of its compute for Gemini experiments</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:00:00-08:00</news:publication_date>
-      <news:title>Apple reportedly building proactive autonomous agent to rival OpenAI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:00:00-08:00</news:publication_date>
-      <news:title>Mistral makes Studio Workflows generally available, previews Managed Agents</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:00:00-08:00</news:publication_date>
-      <news:title>Tata Trusts seeks court injunction over Tata Sons board meeting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:00:00-08:00</news:publication_date>
-      <news:title>Congress AI regulation push stalls amid committee turf fights</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:00:00-08:00</news:publication_date>
-      <news:title>Citi and JPMorgan shop AI data-centre loan portfolios to investors</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailyspark-news.github.io/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Spark</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T05:00:00-08:00</news:publication_date>
-      <news:title>Nathan Lyon named in fresh ball-tampering claim after sandpapergate</news:title>
     </news:news>
   </url>
 </urlset>
