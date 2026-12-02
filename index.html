@@ -1008,7 +1008,8 @@ main[hidden],footer[hidden]{display:none}
 <div id="maintBanner" class="maint-banner" hidden>Site maintenance in progress — some pages may not open properly right now. Please check back shortly.</div>
 <script>document.addEventListener('DOMContentLoaded',function(){if(window.MAINTENANCE){var b=document.getElementById('maintBanner');if(b)b.hidden=false;}});</script>
 
-<div class="wrap top"><span><time datetime="2026-12-01">Tuesday, December 1, 2026</time> · Global Edition</span><span>Independent journalism. Clear perspective.</span></div>
+<div class="wrap top"><span><time id="topBarDate" datetime="2026-12-02">Wednesday, December 2, 2026</time> · Global Edition</span><span>Independent journalism. Clear perspective.</span></div>
+<script>(function(){try{var el=document.getElementById('topBarDate');if(!el)return;var now=new Date();el.textContent=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'long',year:'numeric',month:'long',day:'numeric'}).format(now);el.setAttribute('datetime',new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles',year:'numeric',month:'2-digit',day:'2-digit'}).format(now));}catch(e){}})();</script>
 
 <header class="wrap mast"><div><a class="brand" href="#top">THE DAILY <span>SPARK</span></a><div class="tag">A sharper view of a changing world</div><div class="edition">Snapshot edition · Los Angeles, California<br>Wednesday, 2 Dec 2026 · 8:19 AM PT</div></div>
 <div class="headjoin" id="account">
